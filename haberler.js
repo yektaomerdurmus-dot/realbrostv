@@ -5,19 +5,77 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
-    id: "real-avila-kupa-arda-oynamadi",
+    id: "real-madrid-noel-yemegi-2026",
     kategori: "REAL MADRID",
     tarih: "2026-12-18",
-    baslik: "Kupada tur geldi, Arda kulübede kaldı",
-    ozet: "Real Madrid, Kral Kupası son 32 turunda Real Avila'yı 3-1 yendi. Arda Güler yedek başladı, hiç süre almadı.",
+    baslik: "Real Madrid'de Noel yemeği: futbol ve basketbol aynı masada",
+    ozet: "Erkek ve kadın futbol takımları ile basketbol takımı, Ciudad Real Madrid'de geleneksel Noel yemeğinde bir araya geldi.",
     yazar: "Real Bros",
     metin: [
-      "Real Madrid, Kral Kupası son 32 turunda deplasmanda Real Avila'yı 3-1 geçti ve son 16'ya yükseldi.",
-      "Golleri 5. dakikada Dumfries, 63. dakikada Carlos Espi ve 74. dakikada Vinicius Junior attı. Real Avila'nın tek golü 90. dakikada penaltıdan geldi.",
-      "Arda Güler maça kulübede başladı ve oyuna girmedi. Kulüpten bunun için bir açıklama yapılmadı.",
-      "Real Bros yorumu: Ligde maçın adamı seçilen oyuncunun kupada dinlendirilmesi anlaşılır. Ama asıl soru şu: Önemli maçlarda da bu cesaret gösterilecek mi?"
+      "Real Madrid, 18 Aralık'ta geleneksel Noel yemeğini Ciudad Real Madrid'deki basketbol salonunda yaptı.",
+      "Yemeğe erkek ve kadın futbol A takımları, basketbol takımı, onursal başkan José Martínez 'Pirri' ve yönetim kurulundan isimler katıldı.",
+      "Kulüp açıklamasında konuşmalarla ilgili bir alıntı paylaşılmadı. Sosyal medyada dolaşan 'Florentino Arda'ya şunu söyledi' haberleri ise eski yıllara ait, bu yılın yemeğiyle ilgisi yok.",
+      "Real Bros notu: Masada herkes gülüyor. Sahada da aynı huzur olsun, pazar Riazor'da görelim."
     ],
-    kaynak: { ad: "Sporx", url: "https://www.sporx.com/real-madrid-kupada-turladi-arda-guler-sure-almadi-SXHBQ1187021SXQ" },
+    kaynak: { ad: "Real Madrid (resmi)", url: "https://www.realmadrid.com/es-ES/noticias/club/actualidad/las-plantillas-de-futbol-y-baloncesto-celebran-la-comida-de-navidad-18-12-2026" },
+    video: ""
+  },
+  {
+    id: "sayi-14-deportivo-onizleme",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-18",
+    baslik: "Pazar Riazor: Deportivo – Real Madrid",
+    ozet: "LaLiga 17. hafta. 20 Aralık, Türkiye saatiyle 23:00. Biletler tükendi, Arda için beklenen yer sağ kanat.",
+    yazar: "Real Bros",
+    sayi: 14,
+    metin: [
+      "Real Madrid, LaLiga'nın 17. haftasında pazar günü Abanca-Riazor'da Deportivo'ya konuk oluyor. Maç İspanya saatiyle 21:00, Türkiye saatiyle 23:00'te. Biletler tükendi.",
+      "Sıralama: Deportivo 19 puanla 11., Real Madrid 40 puanla 2.",
+      "Real Madrid'de Huijsen, Asencio ve Rodrygo yok. Deportivo'da Giménez cezalı, Noé Carrillo yok.",
+      "FútbolFantasy'ye göre Arda Güler için beklenen yer sağ kanat.",
+      "Real Bros notu: Rotasyon olur. Ama Arda dinç kaldıysa, pazar günü ilk on birde ve kendi yerinde olmalı.",
+      "Kaynaklar: FútbolFantasy, Mundiario, DXT Campeón, El Gol Digital."
+    ],
+    video: ""
+  },
+  {
+    id: "sayi-14-avila-arda-kulubede",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-12-18",
+    baslik: "Arda 90 dakika kulübede. Pazar Riazor'da nerede?",
+    ozet: "İlk on birin büyük kısmı kadroya bile girmedi, tek istisna Arda Güler. Maç bitti, Arda bir dakika bile oynamadı.",
+    yazar: "Real Bros",
+    sayi: 14,
+    metin: [
+      "Defensa Central yazdı: Ávila maçında ilk on birin büyük kısmı kadroya bile girmedi, tek istisna Arda Güler. Maç bitti, Arda bir dakika bile oynamadı.",
+      "Mourinho tek cümle kurdu: \"Arda'yı da kulübede bıraktım.\" Nedenini söylemedi. Vinícius için: \"İşini yaptı. Şimdi dinlenme, pazar bir maç daha var.\" Endrick için: \"Bizim için iyi iş çıkardı.\"",
+      "Mbappé, Bellingham, Valverde, Konaté ve Cucurella kafilede yoktu. Courtois da kadroda değildi. Huijsen dizinden sakat. Mourinho dokuz değişiklikle çıktı.",
+      "Goller: 5' Dumfries, 63' Carlos Espí, 74' Vinícius (asist Carreras), 90+1' Lunin kendi kalesine.",
+      "Arda LaLiga 2026/27: 17 maçta 5 gol, 7 asist, ortalama reyting 8,07 (FotMob). Son lig maçı Osasuna: 79 dakika, 1 gol, 1 asist, reyting 9,3.",
+      "Real Bros notu: Rotasyon olur. Ama Arda dinç kaldıysa, pazar günü ilk on birde ve kendi yerinde olmalı.",
+      "Kaynaklar: ESPN, FotMob, Defensa Central, realmadrid.com, FútbolFantasy."
+    ],
+    video: ""
+  },
+  {
+    id: "sayi-14-ne-dinlendi-ne-oynadi",
+    kategori: "KÖŞE YAZISI",
+    tarih: "2026-12-18",
+    baslik: "Ne dinlendi, ne oynadı",
+    ozet: "Herkes \"Arda oynamadı\" diyor. Asıl soru başka: Arda neden Ávila'ya götürüldü?",
+    yazar: "Real Bros",
+    sayi: 14,
+    metin: [
+      "Herkes \"Arda oynamadı\" diyor. Asıl soru başka: Arda neden Ávila'ya götürüldü?",
+      "Dinlenecekse Bellingham gibi evde kalırdı. Oynayacaksa sahaya girerdi. İkisi de olmadı.",
+      "Futbolcu gözüyle söylüyoruz: bir oyuncu için en zor şey budur. Yola çıkarsın, 90 dakika izlersin. Ne dinlenirsin, ne ritim tutarsın.",
+      "Rakamlar: Bu sezon orta saha oyuncuları 21 gol attı. Bu, Mbappé hariç tüm forvetlerin toplamından 6 fazla. Bu takımda gol orta sahadan geliyor. O orta sahanın en üretken isimlerinden biri Ávila'da 90 dakikayı kenardan izledi.",
+      "İki isim, aynı tercih. 28 Kasım, Alavés: Mourinho \"Ya Arda'yı çıkaracaktım ya Vinícius'u\" dedi. Değişiklik Arda oldu, Real Madrid maçı 1-2 kaybetti. 17 Aralık, Ávila: Vinícius ilk 11'de başladı, gol attı. Arda kafiledeydi, 90 dakika kulübede kaldı.",
+      "Kimseyi suçlamıyoruz. Soruyoruz: tercih hep aynı yöne düşüyorsa, bunun adı tesadüf mü?",
+      "Real Bros görüşü: Arda dinç. Pazar Riazor'da ilk on birde olmalı. Oyunu, top merkezde ayağına geldiğinde büyüyor; Bellingham ile Mbappé arasındaki koridor onun yeri. Pazar 60. dakikada ilk değişiklik yine Arda olursa, bunu haksızlık olarak görürüz.",
+      "Arda'nın hakkını biz savunmayacağız da kim savunacak?",
+      "Sizce pazar Arda nerede oynamalı: 10 numarada mı, sağ kanatta mı? YouTube yorumlarına yazın."
+    ],
     video: ""
   },
   {

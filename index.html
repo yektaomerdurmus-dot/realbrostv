@@ -91,8 +91,9 @@ footer b{color:#fff}
   <div>Derleyen: <b>REAL BRO'S</b><br>© <span id="yil"></span> Tüm hakları Real Bros'a aittir.</div>
 </div></footer>
 <script src="haberler.js"></script>
+<script src="arsiv.js" onerror="window.ARSIV=[]"></script>
 <script>
-const H = window.HABERLER || [];
+const H = [...(window.HABERLER || []), ...(window.ARSIV || [])];
 const ay = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
 const tr = d => { const [y,m,g] = d.split("-"); return `${+g} ${ay[m-1]} ${y}`; };
 const e = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -110,7 +111,7 @@ function etiketler(h){
 }
 function kart(h, tur){
   const bas = tur === "buyuk" ? `<h2>${e(h.baslik)}</h2>` : `<h3>${e(h.baslik)}</h3>`;
-  return `<a class="kart" href="#/haber/${e(h.id)}">${kapak(h)}<div class="icerik"><div>${etiketler(h)}</div>${bas}<p>${e(h.ozet)}</p><div class="meta">${tr(h.tarih)} · ${e(h.yazar||"Real Bros")}</div></div></a>`;
+  return `<a class="kart" href="#/haber/${e(h.id)}">${kapak(h)}<div class="icerik"><div>${etiketler(h)}</div>${bas}<p>${e(h.ozet)}</p><div class="meta">${tr(h.tarih)}${h.sayi ? " · Sayı " + h.sayi : ""} · ${e(h.yazar||"Real Bros")}</div></div></a>`;
 }
 function anasayfa(kat){
   const liste = kat ? H.filter(h => h.kategori === kat) : H;
