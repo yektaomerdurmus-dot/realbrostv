@@ -128,7 +128,8 @@ function ytEmbed(u){
 function makale(h){
   if (!h) return `<div class="makale"><h1>Haber bulunamadı</h1><a class="btn" href="#/">Manşete dön</a></div>`;
   document.title = h.baslik + " – Real Bros Journal";
-  const kaynak = h.kaynak ? `<div class="kutu">Kaynak: <a href="${e(h.kaynak.url)}" target="_blank" rel="noopener">${e(h.kaynak.ad)}</a></div>` : "";
+  const ks = [h.kaynak, h.kaynak2].filter(Boolean).map(k => `<a href="${e(k.url)}" target="_blank" rel="noopener">${e(k.ad)}</a>`);
+  const kaynak = ks.length ? `<div class="kutu">Kaynak: ${ks.join(" · ")}</div>` : "";
   return `<article class="makale">${etiketler(h)}<h1>${e(h.baslik)}</h1><div class="ozet">${e(h.ozet)}</div>
   <div class="meta" style="margin-top:12px">${tr(h.tarih)} · ${e(h.yazar||"Real Bros")}</div>
   ${h.video ? ytEmbed(h.video) : kapak(h)}
