@@ -5,6 +5,24 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    id: "mourinho-deportivo-oncesi-arda-vinicius-diomande",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-19",
+    baslik: "Mourinho: \"Vinícius oynarsa Arda'yı soracaksınız\"",
+    ozet: "Deportivo maçı öncesi konuşan Mourinho, kanattaki rekabeti tek cümleyle anlattı. Arda Güler Riazor kadrosunda.",
+    yazar: "Real Bros",
+    metin: [
+      "José Mourinho, pazar günkü Deportivo maçı öncesi basın toplantısında Vinícius'un süresiyle ilgili soruya şöyle cevap verdi: \"Vinícius Junior oynarsa bana Arda Güler'in neden oynamadığını soracaksınız. İkisi de oynarsa Yan Diomande'yi soracaksınız. Real Madrid'de işler böyle.\"",
+      "Mourinho, oyuncularının süreleri hakkında sık konuşmadığını, her oyuncudan 90 dakika da olsa bir dakika da olsa hazır olmasını beklediğini söyledi.",
+      "Real Madrid, Deportivo maçının kadrosunu açıkladı. Arda Güler kadroda. Asencio, Rodrygo ve Huijsen sakatlıkları nedeniyle yok.",
+      "Maç pazar günü Türkiye saatiyle 23:00'te Abanca-Riazor'da.",
+      "Real Bros notu: Hocam, soruyu biz sorduralım: Arda'yı kanatta Vinícius'la yarıştırmak yerine merkeze koysanız, kimse kimseyi sormaz. Üçü de oynar.",
+      "Kaynaklar: Akşam (19.12.2026), Mynet (19.12.2026), OKDiario (19.12.2026)."
+    ],
+    kaynak: { ad: "Akşam", url: "https://www.aksam.com.tr/spor/jose-mourinhodan-arda-guler-aciklamasi-neden-oynamadigini-soracaksiniz/haber-1723803" },
+    video: ""
+  },
+  {
     id: "calhanoglu-arda-elmasimiz",
     kategori: "ARDA GÜLER",
     tarih: "2026-12-19",
@@ -24,18 +42,18 @@ window.HABERLER = [
     id: "kenan-yildiz-roma-deplasmani",
     kategori: "KENAN YILDIZ",
     tarih: "2026-12-19",
-    baslik: "103 gün sonra döndü, bu akşam Olimpico: Kenan Yıldız Roma karşısında",
-    ozet: "Ayak tabanındaki kırık yüzünden ağustostan beri yoktu. Monza maçında 86. dakikada döndü. Juventus bu akşam 22:45'te Roma deplasmanında.",
+    baslik: "Kenan Yıldız Roma kadrosunda yok: grip engeli",
+    ozet: "103 gün sonra Monza maçında dönmüştü. Ateşli bir grip geçirdiği için Juventus onu bu akşamki Roma deplasmanının kadrosuna almadı.",
     yazar: "Real Bros",
     metin: [
-      "Kenan Yıldız, sezonun ilk haftasında Frosinone maçında oynadıktan sonra sol ayak tabanındaki kırık yüzünden ameliyat oldu ve uzun süre sahalardan uzak kaldı.",
+      "Kenan Yıldız, sezonun ilk haftasındaki Frosinone maçından sonra sol ayak tabanındaki kırık yüzünden ameliyat oldu ve uzun süre sahalardan uzak kaldı.",
       "14 Aralık'taki Monza maçında 86. dakikada Cambiaso'nun yerine oyuna girdi. 103 gün sonraki ilk maçıydı. Juventus o maçı 2-1 kaybetti.",
-      "Juventus bu akşam Serie A'nın 16. haftasında Roma'ya konuk oluyor. Maç Türkiye saatiyle 22:45'te.",
+      "Corriere dello Sport'a göre Kenan maç öncesindeki günlerde ateşli bir grip geçirdi ve Juventus onu bu akşamki Roma deplasmanının kadrosuna almadı. Maç Türkiye saatiyle 22:45'te Olimpico'da.",
       "Sporx'un İtalyan basınından aktardığı rakamlara göre Kenan ilk 11'deyken Juventus maç başına 1,89 puan topluyor ve 0,84 gol yiyor. Kenan ilk 11'de değilken bu rakamlar 1,55 puan ve 1,44 gol.",
-      "Real Bros notu: Rakamlar ortada. Kenan sahadayken Juventus daha çok kazanıyor. Bu akşam dakika verilirse, gösterecek.",
-      "Kaynaklar: Fanatik (15.12.2026), Türkiye Gazetesi (13.12.2026), Sporx (18.12.2026)."
+      "Real Bros notu: Ayak iyileşti, şimdi de grip. Acele yok. Kenan tam hazır döndüğünde Juventus'un farkı yine rakamlara yansır. Geçmiş olsun Kenan.",
+      "Kaynaklar: Corriere dello Sport (19.12.2026), DirettaFanta (19.12.2026), Fanatik (15.12.2026), Sporx (18.12.2026)."
     ],
-    kaynak: { ad: "Fanatik", url: "https://www.fanatik.com.tr/en/and-kenan-yildiz-is-back-on-the-field-after-months-away-juventus-continues-to-struggle-2648210" },
+    kaynak: { ad: "Corriere dello Sport", url: "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/19-153400192/juve_ancora_senza_yildiz_il_turco_non_convocato_per_la_sfida_con_la_roma" },
     video: ""
   },
   {
