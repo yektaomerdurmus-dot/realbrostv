@@ -5,6 +5,75 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    id: "calhanoglu-arda-elmasimiz",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-12-19",
+    baslik: "Hakan Çalhanoğlu: \"Arda bizim elmasımız\"",
+    ozet: "Milli takım kaptanı Hakan Çalhanoğlu, Arda Güler için \"Böyle devam ederse Ballon d'Or'u kazanmaya çok yakın\" dedi. Kenan Yıldız'ı da unutmadı.",
+    yazar: "Real Bros",
+    metin: [
+      "Inter'in ve A Milli Takım'ın kaptanı Hakan Çalhanoğlu, Complex'e verdiği röportajda Arda Güler hakkında konuştu. Anadolu Ajansı'nın 17 Aralık'ta aktardığı sözler şöyle: \"Arda Güler, böyle devam ederse Ballon d'Or'u kazanmaya çok yakın. O bizim elmasımız.\"",
+      "Çalhanoğlu sadece Arda'yı değil, Kenan Yıldız'ı da andı: \"Arda Güler ve sakatlığını atlatan Kenan Yıldız'ın gelecekte Ballon d'Or ödülünü kazanmasını çok istiyorum.\"",
+      "Bu sözler, Arda'nın Osasuna'ya karşı gol atıp asist yaptığı ve maçın oyuncusu seçildiği haftanın hemen ardından geldi.",
+      "Real Bros notu: Milli takımın kaptanı söylüyor, biz yıllardır söylüyoruz. Elmas kasada durmaz, sahada parlar. Mourinho, sıra sende."
+    ],
+    kaynak: { ad: "Anadolu Ajansı", url: "https://www.aa.com.tr/tr/spor/hakan-calhanoglundan-arda-guler-ve-kenan-yildiz-icin-ballon-dor-beklentisi/4162452" },
+    video: ""
+  },
+  {
+    id: "kenan-yildiz-roma-deplasmani",
+    kategori: "KENAN YILDIZ",
+    tarih: "2026-12-19",
+    baslik: "103 gün sonra döndü, bu akşam Olimpico: Kenan Yıldız Roma karşısında",
+    ozet: "Ayak tabanındaki kırık yüzünden ağustostan beri yoktu. Monza maçında 86. dakikada döndü. Juventus bu akşam 22:45'te Roma deplasmanında.",
+    yazar: "Real Bros",
+    metin: [
+      "Kenan Yıldız, sezonun ilk haftasında Frosinone maçında oynadıktan sonra sol ayak tabanındaki kırık yüzünden ameliyat oldu ve uzun süre sahalardan uzak kaldı.",
+      "14 Aralık'taki Monza maçında 86. dakikada Cambiaso'nun yerine oyuna girdi. 103 gün sonraki ilk maçıydı. Juventus o maçı 2-1 kaybetti.",
+      "Juventus bu akşam Serie A'nın 16. haftasında Roma'ya konuk oluyor. Maç Türkiye saatiyle 22:45'te.",
+      "Sporx'un İtalyan basınından aktardığı rakamlara göre Kenan ilk 11'deyken Juventus maç başına 1,89 puan topluyor ve 0,84 gol yiyor. Kenan ilk 11'de değilken bu rakamlar 1,55 puan ve 1,44 gol.",
+      "Real Bros notu: Rakamlar ortada. Kenan sahadayken Juventus daha çok kazanıyor. Bu akşam dakika verilirse, gösterecek.",
+      "Kaynaklar: Fanatik (15.12.2026), Türkiye Gazetesi (13.12.2026), Sporx (18.12.2026)."
+    ],
+    kaynak: { ad: "Fanatik", url: "https://www.fanatik.com.tr/en/and-kenan-yildiz-is-back-on-the-field-after-months-away-juventus-continues-to-struggle-2648210" },
+    video: ""
+  },
+  {
+    id: "rodrygo-grupla-calisti-riazor-oncesi",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-19",
+    baslik: "Riazor öncesi son idman: Rodrygo kısmen grupla çalıştı",
+    ozet: "Real Madrid, Deportivo maçının hazırlıklarını sürdürdü. Rodrygo antrenmanın bir bölümüne takımla katıldı, Huijsen ve Asencio tedavide.",
+    yazar: "Real Bros",
+    metin: [
+      "Real Madrid, Ávila galibiyetinin ardından 18 Aralık'ta Deportivo maçının hazırlıklarına devam etti. Kupa maçında ilk 11'de oynayanlar ayrı bir program uyguladı, diğer oyuncular ısınma, pas çalışmaları, rondo ve dar alanda oyunlarla idmanı tamamladı.",
+      "Kulübün açıklamasına göre Rodrygo antrenmanın bir bölümünde takımla birlikte çalıştı. Huijsen ve Asencio ise tedavilerini sürdürüyor.",
+      "Rodrygo, 2 Mart'ta sağ dizinde ön çapraz bağ ve menisküs yırtığı yaşamıştı. Excélsior'un haberine göre kulüp onu Ocak 2027'de geri kazanmayı umuyor. Pazar günkü Deportivo maçında oynaması beklenmiyor.",
+      "Maç pazar günü Türkiye saatiyle 23:00'te Abanca-Riazor'da.",
+      "Real Bros notu: Rodrygo dönüyor, kanat kalabalıklaşıyor. Bu yüzden Arda'nın yeri kanat değil, merkez olmalı. Şimdiden söyleyelim."
+    ],
+    kaynak: { ad: "Real Madrid (resmi)", url: "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/entrenamientos/el-equipo-se-esta-entrenando-18-12-2026" },
+    video: ""
+  },
+  {
+    id: "kose-elmas-kenarda-durmaz",
+    kategori: "KÖŞE YAZISI",
+    tarih: "2026-12-19",
+    baslik: "Elmas kenarda durmaz",
+    ozet: "Ligin en çok isabetli orta yapan oyuncusu, ligin en çok oyundan alınan oyuncusu. Aynı adam. Pazar Riazor'da hangisini göreceğiz?",
+    yazar: "Real Bros",
+    metin: [
+      "Bu hafta iki cümle yan yana geldi. Hakan Çalhanoğlu dedi ki: \"O bizim elmasımız.\" Defensa Central yazdı ki: Arda Güler, LaLiga'da 16 maçta 31 isabetli orta ile ligin zirvesinde, ikinci sıradaki Denis Suárez'in 21 ortası var.",
+      "Aynı gazete bir başka gerçeği de yazdı: Arda bu sezon LaLiga'da 13 kez oyundan alındı. Bu, ligdeki en yüksek sayı.",
+      "Yani şöyle bir tablo var: Topu en iyi taşıyan, en çok fırsat yaratan, en iyi ortayı yapan adam, maçın sonunu kenardan izliyor. Kupa'da ise 90 dakika kulübede oturdu, bir dakika bile oynamadı.",
+      "Dinlendirme mantıklı olabilir. Ama dinlenen adam pazar günü Riazor'da sahada, kendi yerinde, 90 dakika olmalı. Bir elmas kenarda durursa parlamaz.",
+      "Real Bros notu: Ödül konuşmasını sonra yaparız. Önce süre. Önce mevki. Pazar 23:00, Riazor. Göreceğiz.",
+      "Kaynaklar: Defensa Central (12.12.2026), Anadolu Ajansı (17.12.2026)."
+    ],
+    kaynak: { ad: "Defensa Central", url: "https://defensacentral.com/real-madrid-noticias/arda-guler-es-mejor-centrador-liga-lleva-31-centros-buenos-9-mas-segundo_347861_102.html" },
+    video: ""
+  },
+  {
     id: "transfermarkt-arda-ofansif-orta-saha",
     kategori: "ARDA GÜLER",
     tarih: "2026-12-18",
