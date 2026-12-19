@@ -5,6 +5,21 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    id: "transfermarkt-arda-ofansif-orta-saha",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-12-18",
+    baslik: "Transfermarkt Arda'yı yerine koydu: ilk 11'de ofansif orta saha",
+    ozet: "Arda Güler artık Transfermarkt'ın Real Madrid ilk 11'inde ofansif orta saha olarak gösteriliyor. Real Bros olarak bunu istemiş, Transfermarkt'a e-posta yazmıştık.",
+    yazar: "Real Bros",
+    metin: [
+      "Büyük haber: Transfermarkt, Real Madrid'in ilk 11'inde Arda Güler'i ofansif orta saha olarak gösterdi. Yani Arda'nın asıl mevkisi, onun oynaması gereken yer.",
+      "Bunu biz yayında da konuştuk. Real Bros olarak Transfermarkt'a e-posta yazdık ve Arda'nın sahadaki gerçek rolünün doğru gösterilmesini istedik. Bu fikir yayında konuşulurken çıktı, sonra adım attık.",
+      "Bu iş tek başımıza olmadı. Bize destek veren YouTuber arkadaşlarımıza, futbolseverlere, yorum yazan, paylaşan, Transfermarkt'a bildirimde bulunan herkese teşekkür ediyoruz. Ses çıkarınca karşılığı geliyor.",
+      "Real Bros notu: Bir mevki yazısı küçük şey gibi görünür. Ama dünya Arda'yı oradan okuyor. Doğru yerde yazılırsa, doğru yerde konuşulur. Şimdi sıra Mourinho'da: kâğıtta 10 numara, sahada da 10 numara."
+    ],
+    video: ""
+  },
+  {
     id: "real-madrid-noel-yemegi-2026",
     kategori: "REAL MADRID",
     tarih: "2026-12-18",
