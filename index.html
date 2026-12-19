@@ -3,158 +3,154 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>REAL BRO'S – Real Madrid ve Arda Güler, Türkçe</title>
-<meta name="description" content="Real Madrid ve Arda Güler gündemi her gün Türkçe: haber, analiz, yorum ve maç günü canlı anlatım. Madrid'i sadece izlemiyoruz, nabzını tutuyoruz.">
+<title>Real Bros Journal – Real Madrid ve Arda Güler</title>
+<meta name="description" content="Real Bros Journal: Real Madrid ve Arda Güler gündemi her gün Türkçe. Haber, analiz, köşe yazısı. Kimseden korkmuyoruz.">
+<meta property="og:title" content="Real Bros Journal">
+<meta property="og:description" content="Madrid'in nabzı. Real Madrid ve Arda Güler gündemi her gün Türkçe.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#080C1F}
-a{color:#FFFFFF}a:hover{color:#2EC4C6}
+:root{--lacivert:#0B1438;--gece:#060B22;--kart:#111B47;--cizgi:#22306A;--mor:#7B4DFF;--mor2:#A68BFF;--beyaz:#FFFFFF;--soluk:#BFC6E6;--kirmizi:#E30A17}
+*{box-sizing:border-box}
+body{margin:0;background:var(--gece);color:var(--beyaz);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.cond{font-family:'Barlow Condensed',sans-serif;font-weight:800;text-transform:uppercase}
+/* üst şerit */
+.ust{background:var(--kirmizi);font-size:13px;font-weight:600;letter-spacing:.5px}
+.ust .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
+/* başlık (masthead) */
+.mast{background:var(--lacivert);border-bottom:4px solid var(--mor)}
+.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px}
+.amblem{width:48px;height:48px;border-radius:10px;background:var(--gece);border:2px solid var(--mor);display:flex;align-items:center;justify-content:center;font-family:'Barlow Condensed';font-weight:800;font-size:22px}
+.logo b{font-size:34px;letter-spacing:1px;line-height:1}
+.logo small{display:block;font-size:12px;letter-spacing:3px;color:var(--mor2);font-weight:700;margin-top:3px}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{padding:9px 12px;border-radius:8px;font-size:14px;font-weight:600;color:var(--soluk)}
+nav a:hover,nav a.aktif{background:var(--kart);color:#fff}
+nav a.abone{background:var(--kirmizi);color:#fff}
+/* manşet */
+.manset{display:grid;grid-template-columns:2fr 1fr;gap:20px;padding:28px 0;align-items:start}
+@media(max-width:820px){.manset{grid-template-columns:1fr}}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+.kart:hover{transform:translateY(-3px);border-color:var(--mor)}
+.kapak{aspect-ratio:16/9;position:relative;background:linear-gradient(135deg,var(--lacivert),#2A1A6B 60%,var(--mor));display:flex;align-items:flex-end;padding:18px;overflow:hidden}
+.kapak img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kapak::after{content:"RB";position:absolute;right:-10px;top:-30px;font-family:'Barlow Condensed';font-weight:800;font-size:200px;color:rgba(255,255,255,.06)}
+.kapak .kb{position:relative;z-index:1;font-size:clamp(22px,3.4vw,40px);line-height:1;font-style:italic}
+.etiket{display:inline-block;background:var(--mor);color:#fff;font-size:11px;font-weight:700;letter-spacing:1.5px;padding:5px 9px;border-radius:5px}
+.etiket.iddia{background:var(--kirmizi)}
+.icerik{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.icerik h2,.icerik h3{margin:0;font-family:'Barlow Condensed';font-weight:800;line-height:1.05}
+.icerik h2{font-size:clamp(28px,3.6vw,40px)}
+.icerik h3{font-size:24px}
+.icerik p{margin:0;color:var(--soluk);line-height:1.55;font-size:15px}
+.meta{font-size:12px;color:var(--mor2);font-weight:600;letter-spacing:.5px}
+.yan{display:flex;flex-direction:column;gap:20px}
+.yan .kapak{aspect-ratio:21/9}
+.bolum{display:flex;align-items:center;gap:12px;margin:12px 0 18px}
+.bolum span{font-size:28px}
+.bolum::after{content:"";flex:1;height:3px;background:var(--mor)}
+.izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;padding-bottom:40px}
+/* makale */
+.makale{max-width:760px;margin:0 auto;padding:28px 20px 60px}
+.makale h1{font-family:'Barlow Condensed';font-weight:800;font-size:clamp(36px,6vw,60px);line-height:1;margin:14px 0}
+.makale .ozet{font-size:19px;color:var(--soluk);line-height:1.5}
+.makale .govde p{font-family:'Source Serif 4',Georgia,serif;font-size:19px;line-height:1.75;margin:0 0 20px}
+.makale .kapak{border-radius:14px;margin:22px 0}
+.kutu{background:var(--kart);border-left:4px solid var(--kirmizi);padding:14px 16px;border-radius:8px;margin:24px 0;font-size:15px}
+.kutu a{color:var(--mor2);text-decoration:underline}
+.butonlar{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.btn{padding:12px 16px;border-radius:10px;font-weight:700;font-size:14px;background:var(--kart);border:1px solid var(--cizgi);cursor:pointer;color:#fff;font-family:inherit}
+.btn.k{background:var(--kirmizi);border-color:var(--kirmizi)}
+.video{aspect-ratio:16/9;width:100%;border:0;border-radius:14px;margin:10px 0 20px}
+footer{background:var(--lacivert);border-top:4px solid var(--kirmizi);padding:30px 0;color:var(--soluk);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:#fff}
+.slogan{font-family:'Barlow Condensed';font-weight:800;font-style:italic;font-size:22px;color:#fff;text-transform:uppercase}
 </style>
 </head>
 <body>
-<div style="background: #080C1F; color: #FFFFFF; font-family: Inter, system-ui, sans-serif; min-height: 100vh">
+<div class="ust"><div class="wrap"><span id="bugun"></span><span>Kimseden korkmuyoruz · Doğruları haykırmaktan vazgeçmeyeceğiz</span></div></div>
+<header class="mast"><div class="wrap">
+  <a href="#/" class="logo"><div class="amblem">RB</div><div><b class="cond">Real Bros Journal</b><small>MADRID'İN NABZI</small></div></a>
+  <nav id="menu">
+    <a href="#/" data-k="">Manşet</a>
+    <a href="#/k/ARDA GÜLER" data-k="ARDA GÜLER">Arda Güler</a>
+    <a href="#/k/REAL MADRID" data-k="REAL MADRID">Real Madrid</a>
+    <a href="#/k/KÖŞE YAZISI" data-k="KÖŞE YAZISI">Köşe Yazısı</a>
+    <a href="#/k/HATIRLADINIZ MI?" data-k="HATIRLADINIZ MI?">Hatırladınız mı?</a>
+    <a href="kanal.html">Kanal</a>
+    <a class="abone" href="https://www.youtube.com/@REALBROS07">YouTube</a>
+  </nav>
+</div></header>
+<main id="sayfa"></main>
+<footer><div class="wrap">
+  <div><div class="slogan">Real Madrid'i sadece izlemiyoruz.</div>Analiz yapıyoruz, yorum yapıyoruz, sizlere sunuyoruz.</div>
+  <div>Derleyen: <b>REAL BRO'S</b><br>© <span id="yil"></span> Tüm hakları Real Bros'a aittir.</div>
+</div></footer>
+<script src="haberler.js"></script>
+<script>
+const H = window.HABERLER || [];
+const ay = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+const tr = d => { const [y,m,g] = d.split("-"); return `${+g} ${ay[m-1]} ${y}`; };
+const e = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const now = new Date();
+document.getElementById("bugun").textContent = `${now.getDate()} ${ay[now.getMonth()]} ${now.getFullYear()}`;
+document.getElementById("yil").textContent = now.getFullYear();
 
-<!-- NAV -->
-<header style="border-bottom: 1px solid #1E2547">
-<nav style="max-width: 1240px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<div style="display: flex; align-items: center; gap: 14px">
-<div id="amblem" style="width: 52px; height: 52px; border-radius: 12px; background: #141B3A; border: 2px solid #2EC4C6; color: #FFFFFF; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 24px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">RB</div>
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 28px; letter-spacing: 1px">REAL BRO'S</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
-<a href="#videolar" style="text-decoration: none; color: #C9CEE6">Videolar</a>
-<a href="#canli" style="text-decoration: none; color: #C9CEE6">Canlı yayın</a>
-<a href="#uyelik" style="text-decoration: none; color: #C9CEE6">Üyelik</a>
-<a href="#magaza" style="text-decoration: none; color: #C9CEE6">Mağaza</a>
-<a href="https://www.youtube.com/@REALBROS07" style="text-decoration: none; background: #E30A17; color: #FFFFFF; padding: 12px 20px; border-radius: 10px; font-weight: 700">Abone ol</a>
-</div>
-</nav>
-</header>
-
-<!-- HERO -->
-<section style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 80px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<div style="display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; letter-spacing: 2px; color: #2EC4C6">
-<span style="width: 10px; height: 10px; border-radius: 50%; background: #E30A17"></span>REAL MADRID · ARDA GÜLER · TÜRKÇE
-</div>
-<h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-style: italic; font-size: clamp(52px, 7vw, 96px); line-height: 0.95; text-transform: uppercase">Madrid'i sadece izlemiyoruz.<br><span style="color: #8B6CFF">Nabzını tutuyoruz.</span></h1>
-<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #C9CEE6; max-width: 560px">Real Madrid ve Arda Güler'in gündemini her gün Türkçe getiriyoruz. Haber, analiz, yorum ve maç günü canlı anlatım, bir futbolcunun gözüyle.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 8px">
-<a href="https://www.youtube.com/@REALBROS07" style="text-decoration: none; background: #E30A17; color: #FFFFFF; padding: 16px 28px; border-radius: 12px; font-weight: 700; font-size: 17px">YouTube'da izle</a>
-<a href="#canli" style="text-decoration: none; border: 2px solid #3A4374; color: #FFFFFF; padding: 14px 26px; border-radius: 12px; font-weight: 700; font-size: 17px">Canlı yayın takvimi</a>
-</div>
-</div>
-<div style="flex: 1 1 420px; min-width: 0; position: relative">
-<div id="studyo" style="width: 100%; aspect-ratio: 4 / 5; border-radius: 24px; background: #141B3A; border: 2px solid #8B6CFF; display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box"><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-style: italic; font-size: clamp(120px, 18vw, 220px); color: #8B6CFF; line-height: 1">RB</span></div>
-<div style="position: absolute; left: -16px; bottom: 28px; background: #FFFFFF; color: #080C1F; padding: 14px 18px; border-radius: 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 22px; letter-spacing: 0.5px">REAL BRO'S = GERÇEK KARDEŞLİK</div>
-</div>
-</section>
-
-<!-- NE YAPIYORUZ -->
-<section id="videolar" style="background: #0E1430; border-top: 1px solid #1E2547; border-bottom: 1px solid #1E2547">
-<div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 40px">
-<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 52px; text-transform: uppercase">Kanalda neler var</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
-<div style="background: #141B3A; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 2px; color: #2EC4C6">HER SABAH</div>
-<h3 style="margin: 0; font-size: 22px">Günün haberleri</h3>
-<p style="margin: 0; color: #C9CEE6; line-height: 1.55; font-size: 15px">Marca, AS ve İspanyol basınından orijinal haberler, Türkçe çevirisiyle.</p>
-</div>
-<div style="background: #141B3A; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 2px; color: #8B6CFF">REAL BROS ANALİZ</div>
-<h3 style="margin: 0; font-size: 22px">Kimsenin görmediği detay</h3>
-<p style="margin: 0; color: #C9CEE6; line-height: 1.55; font-size: 15px">Maçları sahadan gelen bir göz okuyor: taktik, pozisyon, istatistik.</p>
-</div>
-<div style="background: #141B3A; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 2px; color: #E8414C">MAÇ GÜNÜ</div>
-<h3 style="margin: 0; font-size: 22px">Canlı anlatım</h3>
-<p style="margin: 0; color: #C9CEE6; line-height: 1.55; font-size: 15px">Maç boyunca canlı yayın, düdükten sonra maç sonu analiz. Sohbete siz de katılın.</p>
-</div>
-<div style="background: #141B3A; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 2px; color: #4F8BFF">REAL BROS SHORT</div>
-<h3 style="margin: 0; font-size: 22px">Arda'nın anları</h3>
-<p style="margin: 0; color: #C9CEE6; line-height: 1.55; font-size: 15px">Gol, asist ve günün en çok konuşulan sözleri, kısa ve hızlı.</p>
-</div>
-</div>
-
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; padding-top: 24px">
-<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 40px; text-transform: uppercase">Son videolar</h2>
-<a href="https://www.youtube.com/@REALBROS07/videos" style="font-weight: 600; font-size: 16px; color: #2EC4C6">Tümünü YouTube'da gör →</a>
-</div>
-<div style="width: 100%; aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; background: #141B3A; border: 2px solid #252D57">
-<iframe src="https://www.youtube.com/embed/videoseries?list=UUpGt9s3TsL4IZqY46GinDiA" title="REAL BRO'S son videolar" style="width: 100%; height: 100%; border: 0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-</div>
-</div>
-</section>
-
-<!-- CANLI YAYIN -->
-<section id="canli" style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
-<div style="display: inline-flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 2px; font-size: 14px; color: #E8414C"><span style="width: 10px; height: 10px; border-radius: 50%; background: #E30A17"></span>CANLI</div>
-<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 52px; line-height: 1; text-transform: uppercase">Maçı beraber izleyelim</h2>
-<p style="margin: 0; color: #C9CEE6; font-size: 17px; line-height: 1.6">Akşam yayınlarında sohbeti okuyor, sorularınızı cevaplıyoruz. Soru veya chat'e yazın, beraber cevap ve analiz edelim.</p>
-</div>
-<div style="flex: 1 1 420px; min-width: 0; background: #141B3A; border-radius: 20px; padding: 8px 24px">
-<div style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid #252D57">
-<div><div style="font-weight: 700; font-size: 17px">Real Madrid maç günü</div><div style="color: #9AA3C7; font-size: 14px; padding-top: 4px">Canlı anlatım + maç sonu analiz</div></div>
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 22px; color: #2EC4C6; white-space: nowrap">Maç saatinde</div>
-</div>
-<div style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0">
-<div><div style="font-weight: 700; font-size: 17px">Akşam yayını</div><div style="color: #9AA3C7; font-size: 14px; padding-top: 4px">Gündem, sohbet, sorular</div></div>
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 22px; color: #2EC4C6; white-space: nowrap">19:30</div>
-</div>
-</div>
-</section>
-
-<!-- ÜYELİK + ÇEKİLİŞ -->
-<section id="uyelik" style="background: #0E1430; border-top: 1px solid #1E2547; border-bottom: 1px solid #1E2547">
-<div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
-<div style="background: #FFFFFF; color: #080C1F; border-radius: 22px; padding: 36px; display: flex; flex-direction: column; gap: 16px">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; letter-spacing: 2px; font-size: 15px; color: #5B3FE0">KANALA KATIL</div>
-<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 46px; line-height: 1; text-transform: uppercase">Tribün üyeliği</h2>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A4060">Rozetin ve Pasha emojilerin seni sohbette herkesten ayırır. Ailenin çekirdeğinde yerini al.</p>
-<a href="https://www.youtube.com/@REALBROS07/join" style="text-decoration: none; background: #5B3FE0; color: #FFFFFF; padding: 16px 24px; border-radius: 12px; font-weight: 700; font-size: 17px; text-align: center">YouTube'da katıl</a>
-</div>
-<div style="background: #141B3A; border: 2px solid #8B6CFF; border-radius: 22px; padding: 36px; display: flex; flex-direction: column; gap: 16px">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; letter-spacing: 2px; font-size: 15px; color: #2EC4C6">FORMA ÇEKİLİŞİ</div>
-<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 46px; line-height: 1; text-transform: uppercase">26 bin aboneye<br>Arda Güler forması</h2>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C9CEE6">Orijinal Real Madrid forması. Abone ol, videoları izle, canlı yayınlara gel, yorumunu bırak.</p>
-<a href="https://www.youtube.com/@REALBROS07" style="text-decoration: none; border: 2px solid #8B6CFF; color: #FFFFFF; padding: 14px 24px; border-radius: 12px; font-weight: 700; font-size: 17px; text-align: center">Katılım şartları</a>
-</div>
-</div>
-</section>
-
-<!-- MAĞAZA -->
-<section id="magaza" style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
-<div id="sapka" style="flex: 1 1 380px; min-width: 0; aspect-ratio: 1 / 1; border-radius: 22px; background: #141B3A; border: 2px solid #E8414C; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; overflow: hidden; box-sizing: border-box"><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 72px; color: #FFFFFF; line-height: 1">RB</span><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; letter-spacing: 4px; font-size: 20px; color: #E8414C">ŞAPKA KOLEKSİYONU</span></div>
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; letter-spacing: 2px; font-size: 15px; color: #E8414C">ÇOK YAKINDA</div>
-<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 52px; line-height: 1; text-transform: uppercase">REAL BRO'S Mağaza</h2>
-<p style="margin: 0; color: #C9CEE6; font-size: 17px; line-height: 1.6">Şapkalar ve ailenin ürünleri burada satışa çıkacak. Açılış tarihini canlı yayında ve Instagram'da duyuracağız.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="https://www.instagram.com/realbros07" style="text-decoration: none; background: #2EC4C6; color: #080C1F; padding: 16px 26px; border-radius: 12px; font-weight: 700; font-size: 16px">Instagram'da takip et</a>
-</div>
-</div>
-</section>
-
-<!-- FOOTER -->
-<footer style="border-top: 1px solid #1E2547; background: #060918">
-<div style="max-width: 1240px; margin: 0 auto; padding: 56px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 12px; max-width: 520px">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 30px">REAL BRO'S</div>
-<p style="margin: 0; color: #C9CEE6; line-height: 1.6; font-size: 15px">Madrid'i sadece izlemiyoruz, nabzını tutuyoruz, analiz yapıyoruz, yorum yapıyoruz, sizlere sunuyoruz.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 32px; font-size: 15px">
-<div style="display: flex; flex-direction: column; gap: 10px">
-<div style="color: #9AA3C7; font-weight: 600">Takip et</div>
-<a href="https://www.youtube.com/@REALBROS07" style="text-decoration: none">YouTube · @REALBROS07</a>
-<a href="https://www.instagram.com/realbros07" style="text-decoration: none">Instagram · realbros07</a>
-</div>
-</div>
-</div>
-<div style="text-align: center; color: #9AA3C7; font-size: 13px; padding: 0 32px 28px">© 2026 REAL BRO'S · realbrostv.com</div>
-</footer>
-</div>
+function kapak(h, buyuk){
+  const img = h.gorsel ? `<img src="${e(h.gorsel)}" alt="">` : "";
+  const yazi = h.gorsel ? "" : `<div class="kb cond">${e(h.kategori)}</div>`;
+  return `<div class="kapak">${img}${yazi}</div>`;
+}
+function etiketler(h){
+  return (h.iddia ? `<span class="etiket iddia">İDDİA</span> ` : "") + `<span class="etiket">${e(h.kategori)}</span>`;
+}
+function kart(h, tur){
+  const bas = tur === "buyuk" ? `<h2>${e(h.baslik)}</h2>` : `<h3>${e(h.baslik)}</h3>`;
+  return `<a class="kart" href="#/haber/${e(h.id)}">${kapak(h)}<div class="icerik"><div>${etiketler(h)}</div>${bas}<p>${e(h.ozet)}</p><div class="meta">${tr(h.tarih)} · ${e(h.yazar||"Real Bros")}</div></div></a>`;
+}
+function anasayfa(kat){
+  const liste = kat ? H.filter(h => h.kategori === kat) : H;
+  if (!liste.length) return `<div class="wrap" style="padding:60px 20px"><div class="bolum"><span class="cond">${e(kat)}</span></div><p style="color:var(--soluk)">Bu bölümde yakında haber olacak.</p></div>`;
+  if (kat) return `<div class="wrap"><div class="bolum" style="margin-top:28px"><span class="cond">${e(kat)}</span></div><div class="izgara">${liste.map(h=>kart(h)).join("")}</div></div>`;
+  const [ilk, ...kalan] = liste;
+  const yan = kalan.slice(0,2), alt = kalan.slice(2);
+  return `<div class="wrap"><section class="manset">${kart(ilk,"buyuk")}<div class="yan">${yan.map(h=>kart(h)).join("")}</div></section>
+  ${alt.length ? `<div class="bolum"><span class="cond">Son haberler</span></div><div class="izgara">${alt.map(h=>kart(h)).join("")}</div>` : ""}</div>`;
+}
+function ytEmbed(u){
+  const m = String(u||"").match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/);
+  return m ? `<iframe class="video" src="https://www.youtube.com/embed/${m[1]}" allowfullscreen loading="lazy"></iframe>` : "";
+}
+function makale(h){
+  if (!h) return `<div class="makale"><h1>Haber bulunamadı</h1><a class="btn" href="#/">Manşete dön</a></div>`;
+  document.title = h.baslik + " – Real Bros Journal";
+  const kaynak = h.kaynak ? `<div class="kutu">Kaynak: <a href="${e(h.kaynak.url)}" target="_blank" rel="noopener">${e(h.kaynak.ad)}</a></div>` : "";
+  return `<article class="makale">${etiketler(h)}<h1>${e(h.baslik)}</h1><div class="ozet">${e(h.ozet)}</div>
+  <div class="meta" style="margin-top:12px">${tr(h.tarih)} · ${e(h.yazar||"Real Bros")}</div>
+  ${h.video ? ytEmbed(h.video) : kapak(h)}
+  <div class="govde">${(h.metin||[]).map(p=>`<p>${e(p)}</p>`).join("")}</div>${kaynak}
+  <div class="butonlar"><button class="btn k" onclick="paylas()">Paylaş</button><a class="btn" href="https://www.youtube.com/@REALBROS07/videos" target="_blank" rel="noopener">Videoları izle</a><a class="btn" href="#/">Manşete dön</a></div></article>`;
+}
+function paylas(){
+  const u = location.href;
+  if (navigator.share) navigator.share({title: document.title, url: u}).catch(()=>{});
+  else { try { navigator.clipboard.writeText(u); alertsiz("Link kopyalandı"); } catch(_){} }
+}
+function alertsiz(t){ const b=document.querySelector(".btn.k"); if(b){ b.textContent=t; setTimeout(()=>b.textContent="Paylaş",1500);} }
+function yonlendir(){
+  const yol = decodeURIComponent(location.hash.slice(1) || "/");
+  const s = document.getElementById("sayfa");
+  let kat = "";
+  if (yol.startsWith("/haber/")) s.innerHTML = makale(H.find(h => h.id === yol.slice(7)));
+  else { kat = yol.startsWith("/k/") ? yol.slice(3) : ""; document.title = "Real Bros Journal – Real Madrid ve Arda Güler"; s.innerHTML = anasayfa(kat); }
+  document.querySelectorAll("#menu a[data-k]").forEach(a => a.classList.toggle("aktif", !yol.startsWith("/haber/") && a.dataset.k === kat));
+  window.scrollTo(0,0);
+}
+addEventListener("hashchange", yonlendir); yonlendir();
+</script>
 </body>
 </html>
