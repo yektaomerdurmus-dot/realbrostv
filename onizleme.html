@@ -176,7 +176,7 @@ function makale(h){
   const kaynak = ks.length ? `<div class="kutu">Kaynak: ${ks.join(" · ")}</div>` : "";
   return `<article class="makale">${etiketler(h)}<h1>${e(h.baslik)}</h1><div class="ozet">${e(h.ozet)}</div>
   <div class="meta" style="margin-top:12px">${tr(h.tarih)} · ${e(h.yazar||"Real Bros")}</div>
-  ${h.video ? ytEmbed(h.video) : kapak(h)}
+  ${h.video ? ytEmbed(h.video) : kapak(h)}${h.fotoKredi ? `<div class="meta" style="margin-top:-12px">${e(h.fotoKredi)}</div>` : ""}
   <div class="govde">${(h.metin||[]).map(p=>`<p>${e(p)}</p>`).join("")}</div>${kaynak}
   <div class="butonlar"><button class="btn k" onclick="paylas()">Paylaş</button><a class="btn" href="https://www.youtube.com/@REALBROS07/videos" target="_blank" rel="noopener">Videoları izle</a><a class="btn" href="#/">Manşete dön</a></div></article>`;
 }

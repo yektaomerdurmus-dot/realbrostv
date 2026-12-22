@@ -6,6 +6,8 @@
 window.HABERLER = [
   {
     id: "mbappe-ceza-sinirinda-levante",
+    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_Santiago_Bernabeu_(53988637843).jpg?width=1280",
+    fotoKredi: "Fotoğraf: Daniel from Glasgow / Wikimedia Commons (CC BY 2.0)",
     kategori: "REAL MADRID",
     tarih: "2026-12-22",
     baslik: "Mbappé ceza sınırında: Getafe'de sarı görürse Levante maçında yok",
@@ -23,6 +25,8 @@ window.HABERLER = [
   },
   {
     id: "vinicius-yokken-8de-8",
+    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_de_Riazor_-_1.jpg?width=1280",
+    fotoKredi: "Fotoğraf: Pablo Herrero / Wikimedia Commons (CC BY 2.0)",
     kategori: "REAL MADRID",
     tarih: "2026-12-22",
     baslik: "Vinícius ilk 11'de yokken Real Madrid 8'de 8 yaptı: 22 gol attı, 5 yedi",
@@ -41,6 +45,8 @@ window.HABERLER = [
   },
   {
     id: "kupa-europa-real-madrid-6-ocak",
+    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/Nou_Sardenya_-_BCN_05.jpg?width=1280",
+    fotoKredi: "Fotoğraf: Nou Sardenya / Wikimedia Commons",
     kategori: "REAL MADRID",
     tarih: "2026-12-22",
     baslik: "Kupa'da tarih belli: Europa – Real Madrid 6 Ocak'ta, Nou Sardenya'da",
@@ -58,6 +64,8 @@ window.HABERLER = [
   },
   {
     id: "mourinho-9-gun-izin-31-aralik-acik-antrenman",
+    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_Santiago_Bernab%C3%A9u_39.jpg?width=1280",
+    fotoKredi: "Fotoğraf: Luis García (Zaqarbal) / Wikimedia Commons (CC BY-SA 4.0)",
     kategori: "REAL MADRID",
     tarih: "2026-12-22",
     baslik: "Mourinho'dan 9 gün izin: Takım 30 Aralık'ta dönüyor, 31 Aralık'ta açık antrenman",
@@ -198,6 +206,8 @@ window.HABERLER = [
   },
   {
     id: "rodrygo-grupla-calisti-riazor-oncesi",
+    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_de_Riazor_-_1.jpg?width=1280",
+    fotoKredi: "Fotoğraf: Pablo Herrero / Wikimedia Commons (CC BY 2.0)",
     kategori: "REAL MADRID",
     tarih: "2026-12-19",
     baslik: "Riazor öncesi son idman: Rodrygo kısmen grupla çalıştı",
@@ -248,6 +258,8 @@ window.HABERLER = [
   },
   {
     id: "real-madrid-noel-yemegi-2026",
+    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_Santiago_Bernab%C3%A9u_39.jpg?width=1280",
+    fotoKredi: "Fotoğraf: Luis García (Zaqarbal) / Wikimedia Commons (CC BY-SA 4.0)",
     kategori: "REAL MADRID",
     tarih: "2026-12-18",
     baslik: "Real Madrid'de Noel yemeği: futbol ve basketbol aynı masada",
