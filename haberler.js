@@ -170,6 +170,25 @@ window.HABERLER = [
     "video": "https://www.youtube.com/watch?v=9V7d988x1ew"
   },
   {
+    "id": "hatirladiniz-mi-u19-basketbol-abd-84-70",
+    "kategori": "HATIRLADINIZ MI?",
+    "tarih": "2026-12-22",
+    "baslik": "Temmuz 2023: U19 milli takımımız Amerika'yı 84-70 yıktı, dünya üçüncüsü oldu",
+    "ozet": "FIBA U19 Dünya Kupası'nda bronz madalya maçı. Karşıda Amerika var. Gençlerimiz 14 farkla kazandı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Hatırladınız mı dostlar? Temmuz 2023, Macaristan'ın Debrecen şehri. FIBA U19 Dünya Kupası'nda üçüncülük maçı ve rakip Amerika Birleşik Devletleri.",
+      "Gençlerimiz hiç çekinmedi. Maçı 84-70 kazandılar ve dünya üçüncüsü oldular. Basketbolun ana vatanını 14 farkla geçtiler.",
+      "Tan Yıldızoğlu 20 sayı, 8 asistle oynadı. Berke Büyüktuncel 19 sayı, 5 asist yaptı. Özgür Cengiz 11 sayı, 5 ribaund, Samet Yiğitoğlu da 10 sayı, 11 ribaundla bronz madalyaya imza attı.",
+      "Real Bros notu: Bugün NBA'de Alperen Şengün'ü konuşuyoruz. Ama bu ülkede yetenek bir kişiyle bitmiyor. Yeter ki gençlere fırsat verelim. Helal olsun kardeşlerimize."
+    ],
+    "kaynak": {
+      "ad": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/spor/genc-milliler-dunya-ucuncusu-779020.html"
+    },
+    "video": ""
+  },
+  {
     id: "globe-soccer-arda-finalde-dubai",
     kategori: "ARDA GÜLER",
     tarih: "2026-12-21",
