@@ -29,12 +29,13 @@ for(const h of H){
 <style>${css}</style></head><body>
 <div class="ust"><div class="wrap"><span>${tr(h.tarih)}</span><span>Kimseden korkmuyoruz · Doğruları haykırmaktan vazgeçmeyeceğiz</span></div></div>
 <header class="mast"><div class="wrap"><a href="/" class="logo"><img class="amblem" src="/img/realbros-logo-160.png" alt="REAL BRO'S logo"><div><b class="cond"><span class="altin">Real Bros</span> <span class="kirmizi">Journal</span></b><small>MADRID'İN NABZI</small></div></a></div></header>
-<div class="menuBar"><div class="wrap"><nav><a href="/">Manşet</a><a href="/#/k/ARDA GÜLER">Arda Güler</a><a href="/#/k/REAL MADRID">Real Madrid</a><a href="/#/k/KÖŞE YAZISI">Köşe Yazısı</a><a href="/kanal.html">Real Bros TV</a><a class="abone" href="https://www.youtube.com/@REALBROS07">YouTube</a></nav></div></div>
+<div class="menuBar"><div class="wrap"><nav><a href="/">Manşet</a><a href="/#/k/ARDA GÜLER">Arda Güler</a><a href="/#/k/REAL MADRID">Real Madrid</a><a href="/#/k/NBA">NBA</a><a href="/#/k/KÖŞE YAZISI">Köşe Yazısı</a><a href="/kanal.html">Real Bros TV</a><a class="abone" href="https://www.youtube.com/@REALBROS07">YouTube</a></nav></div></div>
 <article class="makale">${h.iddia?'<span class="etiket iddia">İDDİA</span>':""}<span class="etiket">${e(h.kategori)}</span>
 <h1>${e(h.baslik)}</h1><div class="ozet">${e(h.ozet)}</div><div class="meta">${tr(h.tarih)} · ${e(h.yazar||"Real Bros")}</div>
 ${v?`<iframe class="video" src="https://www.youtube.com/embed/${v}" allowfullscreen loading="lazy" title="${e(h.baslik)}"></iframe>`:`<img class="kapakImg" src="${e(g)}" alt="${e(h.baslik)}">`}
 ${h.fotoKredi?`<div class="meta" style="margin-top:-12px">${e(h.fotoKredi)}</div>`:""}
 <div class="govde">${(h.metin||[]).map(p=>`<p>${e(p)}</p>`).join("")}</div>
+${h.buton?`<p><a class="btn k" href="${e(h.buton.url)}" target="_blank" rel="noopener">${e(h.buton.ad)}</a></p>`:""}
 ${ks?`<div class="kutu">Kaynak: ${ks}</div>`:""}
 <div class="butonlar"><a class="btn k" href="https://www.youtube.com/@REALBROS07?sub_confirmation=1">Abone ol</a><a class="btn" href="/">Tüm haberler</a></div></article>
 <footer><div class="wrap"><div><div class="slogan">Real Madrid'i sadece izlemiyoruz.</div>Analiz yapıyoruz, yorum yapıyoruz, sizlere sunuyoruz.</div><div>Derleyen: <b>REAL BRO'S</b><br>© 2026 Tüm hakları Real Bros'a aittir.</div></div></footer>

@@ -117,6 +117,7 @@ aside .blok{margin-bottom:18px}
     <a href="#/k/ARDA GÜLER" data-k="ARDA GÜLER">Arda Güler</a>
     <a href="#/k/REAL MADRID" data-k="REAL MADRID">Real Madrid</a>
     <a href="#/k/KENAN YILDIZ" data-k="KENAN YILDIZ">Kenan Yıldız</a>
+    <a href="#/k/NBA" data-k="NBA">NBA</a>
     <a href="#/k/KÖŞE YAZISI" data-k="KÖŞE YAZISI">Köşe Yazısı</a>
     <a href="#/k/HATIRLADINIZ MI?" data-k="HATIRLADINIZ MI?">Hatırladınız mı?</a>
     <a href="kanal.html">Real Bros TV</a>
@@ -164,21 +165,32 @@ function karma(){
   const l=[...H].sort((a,b)=> b.tarih.localeCompare(a.tarih)).filter(h=>["KENAN YILDIZ","HATIRLADINIZ MI?","REAL BROS"].includes(h.kategori)).slice(0,4);
   return l.length ? `<div class="bolum"><span>Kenan Yıldız · Hatırladınız mı?</span></div><div class="izgara">${l.map(kart).join("")}</div>` : "";
 }
+// All-Star oy çağrısı: üç kat günleri kendisi bilir, oylama kapanınca kendisi kaybolur (günler ABD Doğu saatiyle).
+const UCKAT=["2026-12-22","2026-12-25","2026-12-29","2027-01-05","2027-01-12","2027-01-18"];
+function oyBant(){
+  const s=Date.now(), bas=g=>Date.parse(g+"T05:00:00Z"), gun=864e5;
+  if (s>=bas("2027-01-20")) return "";
+  const simdi=UCKAT.find(g=>s>=bas(g)&&s<bas(g)+gun), sira=UCKAT.find(g=>bas(g)>s);
+  const yazi=simdi?"Şu an oylar üç kat sayılıyor!":sira?`Oylar üç kat sayılacak: ${tr(sira)}, Türkiye saatiyle 08:00'den itibaren.`:"Son günler! Oylama 20 Ocak sabahı kapanıyor.";
+  return `<div class="tvBant" style="margin:0 0 4px"><div><h3>Alperen Şengün'e <span>oy ver</span></h3><p>NBA All-Star 2027. ${yazi} <a href="haber/alperen-sengun-all-star-oylamasi-nasil-oy-verilir.html" style="margin:0;padding:0;background:none;text-decoration:underline;font-weight:600">Nasıl oy verilir?</a></p></div><a href="https://vote.nba.com/" target="_blank" rel="noopener">Oy ver ›</a></div>`;
+}
 function anasayfa(kat){
   const sirali = [...H].sort((a,b)=> b.tarih.localeCompare(a.tarih));
   if (kat){
     const l = sirali.filter(h => h.kategori === kat);
+    const ust = kat === "NBA" ? `<div style="margin-top:22px">${oyBant()}</div>` : "";
     if (!l.length) return `<div class="wrap"><div class="bolum"><span>${e(kat)}</span></div><p style="color:var(--soluk)">Bu bölümde yakında haber olacak.</p></div>`;
-    return `<div class="wrap"><div class="bolum"><span>${e(kat)}</span></div><div class="izgara">${l.map(kart).join("")}</div></div>`;
+    return `<div class="wrap">${ust}<div class="bolum"><span>${e(kat)}</span></div><div class="izgara">${l.map(kart).join("")}</div></div>`;
   }
-  const yeni = sirali.slice(0,6); const ilk = yeni.find(h=>h.video) || sirali[0]; const kalan = sirali.filter(h=>h!==ilk);
+  const futbol = sirali.filter(h=>h.kategori!=="NBA"); const yeni = futbol.slice(0,6); const ilk = yeni.find(h=>h.video) || futbol[0]; const kalan = futbol.filter(h=>h!==ilk);
   const yan = [...kalan.filter(h=>h.video).slice(0,1), ...kalan.filter(h=>!h.video)].slice(0,2);
   const okunan = sirali.filter(h=>h.kategori==="ARDA GÜLER").slice(0,5);
   const kul = new Set([ilk,...yan].map(h=>h.id));
   const k = ad => sirali.filter(h => h.kategori === ad && !kul.has(h.id));
   return `<div class="wrap">
   <section class="ust3">${lead(ilk)}<div class="yanKol">${yan.map(kart).join("")}</div></section>
-  <section class="ust3" style="padding-top:0"><div>${bolum("ARDA GÜLER", k("ARDA GÜLER"))}${bolum("REAL MADRID", k("REAL MADRID"))}</div>
+  ${oyBant()}
+  <section class="ust3" style="padding-top:0"><div>${bolum("ARDA GÜLER", k("ARDA GÜLER"))}${bolum("NBA", k("NBA"))}${bolum("REAL MADRID", k("REAL MADRID"))}</div>
    <aside><div class="yanSticky" style="margin-top:26px">
     <div class="blok"><div class="blokBas">Arda Güler gündemi</div><div class="liste">${okunan.map(h=>`<a href="haber/${e(h.id)}.html"><b>${e(h.baslik)}</b></a>`).join("")}</div></div>
     <div class="blok"><div class="blokBas">Sıradaki maçlar</div>${MACLAR.map(m=>`<div class="mac"><div><b>${e(m.mac)}</b><br><span style="text-align:left">${e(m.tur)}</span></div><span>${e(m.tarih)}<br>${e(m.saat)}</span></div>`).join("")}</div>
@@ -206,7 +218,7 @@ function makale(h){
   return `<article class="makale">${etiketler(h)}<h1>${e(h.baslik)}</h1><div class="ozet">${e(h.ozet)}</div>
   <div class="meta" style="margin-top:12px">${tr(h.tarih)} · ${e(h.yazar||"Real Bros")}</div>
   ${h.video ? ytEmbed(h.video) : kapak(h)}${h.fotoKredi ? `<div class="meta" style="margin-top:-12px">${e(h.fotoKredi)}</div>` : ""}
-  <div class="govde">${(h.metin||[]).map(p=>`<p>${e(p)}</p>`).join("")}</div>${kaynak}
+  <div class="govde">${(h.metin||[]).map(p=>`<p>${e(p)}</p>`).join("")}</div>${h.buton?`<p><a class="btn k" href="${e(h.buton.url)}" target="_blank" rel="noopener">${e(h.buton.ad)}</a></p>`:""}${kaynak}
   <div class="butonlar"><button class="btn k" onclick="paylas()">Paylaş</button><a class="btn" href="https://www.youtube.com/@REALBROS07/videos" target="_blank" rel="noopener">Videoları izle</a><a class="btn" href="#/">Manşete dön</a></div></article>`;
 }
 function paylas(){

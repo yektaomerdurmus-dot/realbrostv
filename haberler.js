@@ -1,9 +1,39 @@
 // REAL BRO'S JOURNAL — haber listesi.
 // Yeni haber = bu listenin EN ÜSTÜNE bir blok eklemek. Tasarıma dokunulmaz.
-// kategori: "ARDA GÜLER" | "REAL MADRID" | "KÖŞE YAZISI" | "HATIRLADINIZ MI?" | "KENAN YILDIZ"
+// kategori: "ARDA GÜLER" | "REAL MADRID" | "KÖŞE YAZISI" | "HATIRLADINIZ MI?" | "KENAN YILDIZ" | "NBA"
+// buton: { ad, url } verilirse yazının altında kırmızı düğme çıkar (ör. oy linki).
 // gorsel: kendi fotoğraflarınız (ör. "img/stud.jpg"). Boş bırakılırsa kapak tasarımla oluşur.
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
+  {
+    "id": "alperen-sengun-all-star-oylamasi-nasil-oy-verilir",
+    "kategori": "NBA",
+    "tarih": "2026-12-22",
+    "baslik": "Alperen Şengün'e oy ver: All-Star oylamasında altı gün oylar üç kat sayılıyor",
+    "ozet": "Yükselen yıldızımız Alperen Şengün üçüncü kez All-Star yolunda. Oylama 19 Ocak'a kadar açık. Nereden, nasıl ve hangi günlerde oy vereceğiniz burada.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Alperen'in desteğe ihtiyacı var. NBA All-Star 2027 oylaması açık ve Türkiye saatiyle 20 Ocak sabahı 07:59'da kapanıyor. Maç 21 Şubat 2027'de Phoenix'te oynanacak.",
+      "Nasıl oy verilir? vote.nba.com adresine girin ya da NBA uygulamasını açın. Ücretsiz NBA ID hesabınızla giriş yapın. Batı Konferansı'ndan Alperen Şengün'ü seçin ve oyunuzu gönderin. Her gün bir kez oy verebilirsiniz.",
+      "Oyların üç kat sayıldığı günler: 22 Aralık, 25 Aralık, 29 Aralık, 5 Ocak, 12 Ocak ve 18 Ocak. Bu günler Amerika saatine göre. Türkiye'de o gün sabah 08:00'de başlıyor, ertesi sabah 07:59'da bitiyor. İsviçre'de iki saat geriden sayın: 06:00'dan 05:59'a.",
+      "Taraftar oyu ilk beşi tek başına belirlemiyor, ama yarısı bizde: yüzde 50 taraftar, yüzde 25 oyuncular, yüzde 25 medya. Yedekleri başantrenörler seçiyor. İlk oy sonuçları 29 Aralık'ta açıklanacak.",
+      "Karışmasın diye söyleyelim: MVP'yi taraftar değil, medya seçiyor. Alperen NBA'in resmî MVP listesinde şu an 5. sırada. Bizim oy verebildiğimiz yer All-Star.",
+      "Real Bros notu: Alperen 2025'te ve 2026'da All-Star oldu. Üçüncüsü bizim elimizde. Takip ederiz, destekleriz demek kolay. Günde bir dakika, bir oy. Hadi bakalım."
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "NBA",
+      "url": "https://www.nba.com/news/voting-for-2027-nba-all-star-game-set-to-tip-off-on-dec-15"
+    },
+    "kaynak2": {
+      "ad": "NBA oylama sayfası",
+      "url": "https://vote.nba.com/how-to"
+    },
+    "video": ""
+  },
   {
     id: "mbappe-ceza-sinirinda-levante",
     gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_Santiago_Bernabeu_(53988637843).jpg?width=1280",
@@ -80,6 +110,64 @@ window.HABERLER = [
     ],
     kaynak: { ad: "Defensa Central", url: "https://defensacentral.com/actualidad/mourinho-da-mas-vacaciones-jugadores-victoria-en-riazor-volveran-valdebebas-30-diciembre_348316_102.html" },
     video: ""
+  },
+  {
+    "id": "kose-topu-alperene-verin",
+    "kategori": "NBA",
+    "tarih": "2026-12-22",
+    "baslik": "Topu Alperen'e verin: Houston 16 sayı öndeyken nasıl dağıldı?",
+    "ozet": "Alperen 26 sayı, 10 ribaund, 7 asist yaptı, yine de yıkılmaktan kurtulamadılar. Udoka'nın tercihleri, Durant'in son çeyreği ve Alperen'in hakkı.",
+    "yazar": "Real Bros · Köşe yazısı",
+    "metin": [
+      "Alperen 26 sayı attı, 10 ribaund aldı, 7 asist yaptı. Ama Houston yıkılmaktan kurtulamadı. Toronto'da 16 sayı öndeydiler, 108-106 kaybettiler. Üstelik rakipte Scottie Barnes, Kawhi Leonard ve Jakob Poeltl yoktu.",
+      "Kırılma anına bakın. Üçüncü çeyreğin bitimine 10:05 kala Amen Thompson dördüncü faulünü aldı. Fark kısa süre sonra 16'ya çıktı, sonra her şey dağıldı. Toronto çeyreği 26-7'lik seriyle kapattı. Bir oyuncu faul sıkıntısına girince takımın gidişi bozuluyorsa, orada kenarın planı eksiktir.",
+      "Houston 19 top kaybı yaptı, Toronto bunlardan 22 sayı buldu. Antrenör Ime Udoka da maçtan sonra topu paylaşmayı bıraktıklarını, bunun bulaşıcı hale geldiğini söyledi. Doğru, hocam. Ama o topu paylaştıracak olan da sensin. Oyuncular kaliteli, ama takım içinde birlik göremiyoruz. Topu alan gidiyor.",
+      "Gelelim Durant'e. 38 yaşında, büyük oyuncu, lafımız yok. O gece 15 şutun 8'ini attı. Ama son çeyrekte ilk şutunu bitime 5.9 saniye kala kullandı. Amerika'da bu konuşuluyor: Space City Scoop, Durant'in kritik anlarda kaybolduğunu kasımda yazmıştı. Biz de soruyoruz: Durant son dakikalarda sorumluluktan mı kaçıyor, yoksa Udoka mı onu oyuna sokamıyor? Hakkını da verelim: NBA, o son şutta Durant'e faul yapıldığını ve düdüğün çalınmadığını kabul etti.",
+      "Oyun Alperen'in üstünden döndüğünde hem kendisi sayı üretiyor, hem arkadaşlarına attırıyor. Üçüncü çeyrekte Houston 59'dan 72'ye çıkarken 13 sayının hepsinde onun imzası var. Alperen sahadayken takım artı 2. Kenarda olduğu 12 dakikada eksi 4. Tam konsantre olmuşken çıkarıyorsun, yerini tutacak kimse yok. NBA'de onun yaptığını yapan kaç pivot var? Bir elin parmaklarını geçmez.",
+      "Bu kadar mücadele eden bir oyuncu MVP konuşmasını sonuna kadar hak ediyor. NBA'in listesinde 5. sırada, Jokic'in önünde. Kazanırsa bunu başaran ilk Türk olacak.",
+      "Sıra bizde dostlar. MVP'yi medya seçiyor, ama All-Star'da oy bizim. Takip ederiz, destekleriz diyenler, hadi görelim."
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261220_HOU@TOR/"
+    },
+    "kaynak2": {
+      "ad": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/rockets-kevin-durant-pushes-back-193047882.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "alperen-sengun-26-sayi-toronto-houston-108-106",
+    "kategori": "NBA",
+    "tarih": "2026-12-22",
+    "gorsel": "https://realbrostv.com/img/k_alperen-sengun-26-sayi-toronto-houston-108-106.jpg",
+    "baslik": "Alperen Şengün'den 26 sayı, 10 ribaund, 7 asist: Houston Toronto'da 108-106 kaybetti",
+    "ozet": "Milli yıldızımız son çeyrekte 12 sayı attı, bitime 49 saniye kala takımını öne geçirdi. Galibiyet yine de gelmedi. Resmî özet haberde.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Houston Rockets, 20 Aralık'ta Toronto Raptors deplasmanında 108-106 kaybetti. Alperen Şengün 36 dakikada 26 sayı, 10 ribaund, 7 asist, 2 top çalma ve 1 blokla oynadı. 14 şutun 8'ini, iki üçlüğün ikisini de attı.",
+      "Houston üçüncü çeyrekte 72-56 öne geçti. Toronto farkı kapatıp son çeyreğe 82-79 önde girdi. Alperen son bölümde 12 sayı attı ve bitime 49 saniye kala Houston'ı 103-102 öne geçirdi. Collin Murray-Boyles 28 saniye kala cevap verdi.",
+      "Houston'ın derecesi 21 galibiyet, 8 mağlubiyet oldu. Alperen sezonda 22,3 sayı, 8,8 ribaund ve 7,4 asist ortalamasıyla oynuyor.",
+      "Sıradaki maç Philadelphia deplasmanında. Türkiye saatiyle 24 Aralık Perşembe 03:30, İsviçre saatiyle 01:30."
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261220_HOU@TOR/"
+    },
+    "kaynak2": {
+      "ad": "Video: Houston Rockets (resmî kanal)",
+      "url": "https://www.youtube.com/watch?v=9V7d988x1ew"
+    },
+    "video": "https://www.youtube.com/watch?v=9V7d988x1ew"
   },
   {
     id: "globe-soccer-arda-finalde-dubai",
