@@ -5,11 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>REAL BRO'S – Real Madrid ve Arda Güler, Türkçe</title>
 <meta name="description" content="Real Madrid ve Arda Güler gündemi her gün Türkçe: haber, analiz, yorum ve maç günü canlı anlatım. Madrid'i sadece izlemiyoruz, nabzını tutuyoruz.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0B1438">
+<link rel="apple-touch-icon" href="/uygulama/ikon-180.png">
+<meta name="apple-mobile-web-app-title" content="Real Bros">
+<link href="/yazitipi/yazitipi.css" rel="stylesheet">
+<link href="/uygulama.css" rel="stylesheet">
 <style>
 body{margin:0;background:#080C1F}
 a{color:#FFFFFF}a:hover{color:#2EC4C6}
+@media(max-width:560px){nav:not(.altMenu),section,section>div,footer>div{padding-left:18px!important;padding-right:18px!important}section{padding-top:44px!important;padding-bottom:44px!important}section>div{padding-top:0!important;padding-bottom:0!important}section:not([id])>div>div,section section{padding-left:0}}
 </style>
 </head>
 <body>
@@ -20,9 +25,10 @@ a{color:#FFFFFF}a:hover{color:#2EC4C6}
 <nav style="max-width: 1240px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <div style="display: flex; align-items: center; gap: 14px">
 <img id="amblem" src="img/realbros-logo-160.png" alt="REAL BRO'S logo" style="height:72px;width:auto;display:block">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 28px; letter-spacing: 1px">REAL BRO'S</div>
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 28px; letter-spacing: 1px; color: #D4AF37">REAL BRO'S</div>
 </div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px; font-weight: 500">
+<a href="/" style="text-decoration: none; color: #FFFFFF; font-weight: 700">‹ Journal</a>
 <a href="#videolar" style="text-decoration: none; color: #C9CEE6">Videolar</a>
 <a href="#canli" style="text-decoration: none; color: #C9CEE6">Canlı yayın</a>
 <a href="#uyelik" style="text-decoration: none; color: #C9CEE6">Üyelik</a>
@@ -34,20 +40,20 @@ a{color:#FFFFFF}a:hover{color:#2EC4C6}
 
 <!-- HERO -->
 <section style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 80px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="flex: 999 1 min(520px, 100%); min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <div style="display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; letter-spacing: 2px; color: #2EC4C6">
 <span style="width: 10px; height: 10px; border-radius: 50%; background: #E30A17"></span>REAL MADRID · ARDA GÜLER · TÜRKÇE
 </div>
-<h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-style: italic; font-size: clamp(52px, 7vw, 96px); line-height: 0.95; text-transform: uppercase">Madrid'i sadece izlemiyoruz.<br><span style="color: #8B6CFF">Nabzını tutuyoruz.</span></h1>
+<h1 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-style: italic; font-size: clamp(52px, 7vw, 96px); line-height: 0.95; text-transform: uppercase">Madrid'i sadece izlemiyoruz.<br><span style="color: #14A6B8">Nabzını tutuyoruz.</span></h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #C9CEE6; max-width: 560px">Real Madrid ve Arda Güler'in gündemini her gün Türkçe getiriyoruz. Haber, analiz, yorum ve maç günü canlı anlatım, bir futbolcunun gözüyle.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 8px">
 <a href="https://www.youtube.com/@REALBROS07" style="text-decoration: none; background: #E30A17; color: #FFFFFF; padding: 16px 28px; border-radius: 12px; font-weight: 700; font-size: 17px">YouTube'da izle</a>
 <a href="#canli" style="text-decoration: none; border: 2px solid #3A4374; color: #FFFFFF; padding: 14px 26px; border-radius: 12px; font-weight: 700; font-size: 17px">Canlı yayın takvimi</a>
 </div>
 </div>
-<div style="flex: 1 1 420px; min-width: 0; position: relative">
-<div id="studyo" style="width: 100%; aspect-ratio: 4 / 5; border-radius: 24px; background: #141B3A; border: 2px solid #8B6CFF; display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box"><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-style: italic; font-size: clamp(120px, 18vw, 220px); color: #8B6CFF; line-height: 1">RB</span></div>
-<div style="position: absolute; left: -16px; bottom: 28px; background: #FFFFFF; color: #080C1F; padding: 14px 18px; border-radius: 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 22px; letter-spacing: 0.5px">REAL BRO'S = GERÇEK KARDEŞLİK</div>
+<div style="flex: 1 1 min(420px, 100%); min-width: 0; position: relative">
+<div id="studyo" style="width: 100%; aspect-ratio: 4 / 5; border-radius: 24px; background: #141B3A; border: 2px solid #14A6B8; display: flex; align-items: center; justify-content: center; overflow: hidden; box-sizing: border-box"><img src="img/realbros-logo.png" alt="REAL BRO'S logo" style="width:auto;height:86%;max-width:90%;object-fit:contain"></div>
+<div style="margin-top: 14px; text-align: center; background: #FFFFFF; color: #080C1F; padding: 14px 18px; border-radius: 14px; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 22px; letter-spacing: 0.5px">REAL BRO'S = GERÇEK KARDEŞLİK</div>
 </div>
 </section>
 
@@ -62,7 +68,7 @@ a{color:#FFFFFF}a:hover{color:#2EC4C6}
 <p style="margin: 0; color: #C9CEE6; line-height: 1.55; font-size: 15px">Marca, AS ve İspanyol basınından orijinal haberler, Türkçe çevirisiyle.</p>
 </div>
 <div style="background: #141B3A; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 2px; color: #8B6CFF">REAL BROS ANALİZ</div>
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 2px; color: #14A6B8">REAL BROS ANALİZ</div>
 <h3 style="margin: 0; font-size: 22px">Kimsenin görmediği detay</h3>
 <p style="margin: 0; color: #C9CEE6; line-height: 1.55; font-size: 15px">Maçları sahadan gelen bir göz okuyor: taktik, pozisyon, istatistik.</p>
 </div>
@@ -90,12 +96,12 @@ a{color:#FFFFFF}a:hover{color:#2EC4C6}
 
 <!-- CANLI YAYIN -->
 <section id="canli" style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div style="flex: 1 1 min(420px, 100%); min-width: 0; display: flex; flex-direction: column; gap: 18px">
 <div style="display: inline-flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 2px; font-size: 14px; color: #E8414C"><span style="width: 10px; height: 10px; border-radius: 50%; background: #E30A17"></span>CANLI</div>
 <h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 52px; line-height: 1; text-transform: uppercase">Maçı beraber izleyelim</h2>
 <p style="margin: 0; color: #C9CEE6; font-size: 17px; line-height: 1.6">Akşam yayınlarında sohbeti okuyor, sorularınızı cevaplıyoruz. Soru veya chat'e yazın, beraber cevap ve analiz edelim.</p>
 </div>
-<div style="flex: 1 1 420px; min-width: 0; background: #141B3A; border-radius: 20px; padding: 8px 24px">
+<div style="flex: 1 1 min(420px, 100%); min-width: 0; background: #141B3A; border-radius: 20px; padding: 8px 24px">
 <div style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 1px solid #252D57">
 <div><div style="font-weight: 700; font-size: 17px">Real Madrid maç günü</div><div style="color: #9AA3C7; font-size: 14px; padding-top: 4px">Canlı anlatım + maç sonu analiz</div></div>
 <div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 22px; color: #2EC4C6; white-space: nowrap">Maç saatinde</div>
@@ -109,26 +115,26 @@ a{color:#FFFFFF}a:hover{color:#2EC4C6}
 
 <!-- ÜYELİK + ÇEKİLİŞ -->
 <section id="uyelik" style="background: #0E1430; border-top: 1px solid #1E2547; border-bottom: 1px solid #1E2547">
-<div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+<div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px">
 <div style="background: #FFFFFF; color: #080C1F; border-radius: 22px; padding: 36px; display: flex; flex-direction: column; gap: 16px">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; letter-spacing: 2px; font-size: 15px; color: #5B3FE0">KANALA KATIL</div>
+<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; letter-spacing: 2px; font-size: 15px; color: #0B7285">KANALA KATIL</div>
 <h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 46px; line-height: 1; text-transform: uppercase">Tribün üyeliği</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #3A4060">Rozetin ve Pasha emojilerin seni sohbette herkesten ayırır. Ailenin çekirdeğinde yerini al.</p>
-<a href="https://www.youtube.com/@REALBROS07/join" style="text-decoration: none; background: #5B3FE0; color: #FFFFFF; padding: 16px 24px; border-radius: 12px; font-weight: 700; font-size: 17px; text-align: center">YouTube'da katıl</a>
+<a href="https://www.youtube.com/@REALBROS07/join" style="text-decoration: none; background: #0B7285; color: #FFFFFF; padding: 16px 24px; border-radius: 12px; font-weight: 700; font-size: 17px; text-align: center">YouTube'da katıl</a>
 </div>
-<div style="background: #141B3A; border: 2px solid #8B6CFF; border-radius: 22px; padding: 36px; display: flex; flex-direction: column; gap: 16px">
+<div style="background: #141B3A; border: 2px solid #14A6B8; border-radius: 22px; padding: 36px; display: flex; flex-direction: column; gap: 16px">
 <div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; letter-spacing: 2px; font-size: 15px; color: #2EC4C6">FORMA ÇEKİLİŞİ</div>
 <h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 46px; line-height: 1; text-transform: uppercase">26 bin aboneye<br>Arda Güler forması</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C9CEE6">Orijinal Real Madrid forması. Abone ol, videoları izle, canlı yayınlara gel, yorumunu bırak.</p>
-<a href="https://www.youtube.com/@REALBROS07" style="text-decoration: none; border: 2px solid #8B6CFF; color: #FFFFFF; padding: 14px 24px; border-radius: 12px; font-weight: 700; font-size: 17px; text-align: center">Katılım şartları</a>
+<a href="https://www.youtube.com/@REALBROS07" style="text-decoration: none; border: 2px solid #14A6B8; color: #FFFFFF; padding: 14px 24px; border-radius: 12px; font-weight: 700; font-size: 17px; text-align: center">Katılım şartları</a>
 </div>
 </div>
 </section>
 
 <!-- MAĞAZA -->
 <section id="magaza" style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
-<div id="sapka" style="flex: 1 1 380px; min-width: 0; aspect-ratio: 1 / 1; border-radius: 22px; background: #141B3A; border: 2px solid #E8414C; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; overflow: hidden; box-sizing: border-box"><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 72px; color: #FFFFFF; line-height: 1">RB</span><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; letter-spacing: 4px; font-size: 20px; color: #E8414C">ŞAPKA KOLEKSİYONU</span></div>
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<div id="sapka" style="flex: 1 1 min(380px, 100%); min-width: 0; aspect-ratio: 1 / 1; border-radius: 22px; background: #141B3A; border: 2px solid #E8414C; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; overflow: hidden; box-sizing: border-box"><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 72px; color: #FFFFFF; line-height: 1">RB</span><span style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; letter-spacing: 4px; font-size: 20px; color: #E8414C">ŞAPKA KOLEKSİYONU</span></div>
+<div style="flex: 1 1 min(420px, 100%); min-width: 0; display: flex; flex-direction: column; gap: 18px">
 <div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; letter-spacing: 2px; font-size: 15px; color: #E8414C">ÇOK YAKINDA</div>
 <h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 52px; line-height: 1; text-transform: uppercase">REAL BRO'S Mağaza</h2>
 <p style="margin: 0; color: #C9CEE6; font-size: 17px; line-height: 1.6">Şapkalar ve ailenin ürünleri burada satışa çıkacak. Açılış tarihini canlı yayında ve Instagram'da duyuracağız.</p>
@@ -156,5 +162,6 @@ a{color:#FFFFFF}a:hover{color:#2EC4C6}
 <div style="text-align: center; color: #9AA3C7; font-size: 13px; padding: 0 32px 28px">© 2026 REAL BRO'S · realbrostv.com</div>
 </footer>
 </div>
+<script src="/uygulama.js"></script>
 </body>
 </html>

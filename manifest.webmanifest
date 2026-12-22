@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "Real Bros Journal",
+  "short_name": "Real Bros",
+  "description": "Real Madrid ve Arda Güler gündemi her gün Türkçe: haber, analiz, köşe yazısı, maç takvimi.",
+  "lang": "tr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B1438",
+  "theme_color": "#0B1438",
+  "categories": ["sports", "news"],
+  "icons": [
+    {"src": "/uygulama/ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/uygulama/ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/uygulama/ikon-maske-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Arda Güler", "url": "/#/k/ARDA%20G%C3%9CLER"},
+    {"name": "Maçlar", "url": "/#/maclar"}
+  ]
+}

@@ -24,12 +24,17 @@ for(const h of H){
 <meta property="og:type" content="article"><meta property="og:site_name" content="Real Bros Journal"><meta property="og:title" content="${e(h.baslik)}"><meta property="og:description" content="${e(h.ozet)}"><meta property="og:image" content="${e(g)}"><meta property="og:url" content="${url}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${e(h.baslik)}"><meta name="twitter:description" content="${e(h.ozet)}"><meta name="twitter:image" content="${e(g)}">
 <link rel="icon" href="/img/realbros-logo-160.png">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0B1438">
+<link rel="apple-touch-icon" href="/uygulama/ikon-180.png">
+<meta name="apple-mobile-web-app-title" content="Real Bros">
+<link href="/yazitipi/yazitipi.css" rel="stylesheet">
+<link href="/uygulama.css" rel="stylesheet">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <style>${css}</style></head><body>
-<div class="ust"><div class="wrap"><span>${tr(h.tarih)}</span><span>Kimseden korkmuyoruz · Doğruları haykırmaktan vazgeçmeyeceğiz</span></div></div>
+<div class="ust"><div class="wrap"><span>${tr(h.tarih)}</span><span>Kimseden korkmuyoruz<span class="slg2"> · Doğruları haykırmaktan vazgeçmeyeceğiz</span></span></div></div>
 <header class="mast"><div class="wrap"><a href="/" class="logo"><img class="amblem" src="/img/realbros-logo-160.png" alt="REAL BRO'S logo"><div><b class="cond"><span class="altin">Real Bros</span> <span class="kirmizi">Journal</span></b><small>MADRID'İN NABZI</small></div></a></div></header>
-<div class="menuBar"><div class="wrap"><nav><a href="/">Manşet</a><a href="/#/k/ARDA GÜLER">Arda Güler</a><a href="/#/k/REAL MADRID">Real Madrid</a><a href="/#/k/NBA">NBA</a><a href="/#/k/KÖŞE YAZISI">Köşe Yazısı</a><a href="/kanal.html">Real Bros TV</a><a class="abone" href="https://www.youtube.com/@REALBROS07">YouTube</a></nav></div></div>
+<div class="menuBar"><div class="wrap"><nav><a href="/">Manşet</a><a href="/#/k/ARDA GÜLER">Arda Güler</a><a href="/#/k/REAL MADRID">Real Madrid</a><a href="/#/k/NBA">NBA</a><a href="/#/k/KÖŞE YAZISI">Köşe Yazısı</a><a href="/#/maclar">Maçlar</a><a href="/kanal.html">Real Bros TV</a><a class="abone" href="https://www.youtube.com/@REALBROS07">YouTube</a></nav></div></div>
 <article class="makale">${h.iddia?'<span class="etiket iddia">İDDİA</span>':""}<span class="etiket">${e(h.kategori)}</span>
 <h1>${e(h.baslik)}</h1><div class="ozet">${e(h.ozet)}</div><div class="meta">${tr(h.tarih)} · ${e(h.yazar||"Real Bros")}</div>
 ${v?`<iframe class="video" src="https://www.youtube.com/embed/${v}" allowfullscreen loading="lazy" title="${e(h.baslik)}"></iframe>`:`<img class="kapakImg" src="${e(g)}" alt="${e(h.baslik)}">`}
@@ -38,12 +43,13 @@ ${h.fotoKredi?`<div class="meta" style="margin-top:-12px">${e(h.fotoKredi)}</div
 ${h.buton?`<p><a class="btn k" href="${e(h.buton.url)}" target="_blank" rel="noopener">${e(h.buton.ad)}</a></p>`:""}
 ${ks?`<div class="kutu">Kaynak: ${ks}</div>`:""}
 <div class="butonlar"><a class="btn k" href="https://www.youtube.com/@REALBROS07?sub_confirmation=1">Abone ol</a><a class="btn" href="/">Tüm haberler</a></div></article>
-<footer><div class="wrap"><div><div class="slogan">Real Madrid'i sadece izlemiyoruz.</div>Analiz yapıyoruz, yorum yapıyoruz, sizlere sunuyoruz.</div><div>Derleyen: <b>REAL BRO'S</b><br>© 2026 Tüm hakları Real Bros'a aittir.</div></div></footer>
+<footer><div class="wrap"><div><div class="slogan">Real Madrid'i sadece izlemiyoruz.</div>Analiz yapıyoruz, yorum yapıyoruz, sizlere sunuyoruz.</div><div>Derleyen: <b>REAL BRO'S</b><br>© 2026 Tüm hakları Real Bros'a aittir.<br><a href="/gizlilik.html" style="text-decoration:underline">Gizlilik</a></div></div></footer>
+<script src="/uygulama.js"></script>
 </body></html>`;
   fs.writeFileSync(path.join(kok,"haber",h.id+".html"),html);
 }
 const bugun=new Date().toISOString().slice(0,10);
-const sm=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>${SITE}/</loc><lastmod>${bugun}</lastmod><changefreq>daily</changefreq></url>\n<url><loc>${SITE}/kanal.html</loc></url>\n`+H.map(h=>`<url><loc>${SITE}/haber/${h.id}.html</loc><lastmod>${h.tarih}</lastmod></url>`).join("\n")+"\n</urlset>\n";
+const sm=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>${SITE}/</loc><lastmod>${bugun}</lastmod><changefreq>daily</changefreq></url>\n<url><loc>${SITE}/kanal.html</loc></url>\n<url><loc>${SITE}/gizlilik.html</loc></url>\n`+H.map(h=>`<url><loc>${SITE}/haber/${h.id}.html</loc><lastmod>${h.tarih}</lastmod></url>`).join("\n")+"\n</urlset>\n";
 fs.writeFileSync(path.join(kok,"sitemap.xml"),sm);
 fs.writeFileSync(path.join(kok,"robots.txt"),`User-agent: *\nAllow: /\nDisallow: /index_ESKI_2212.html\nDisallow: /onizleme.html\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log("sayfa:",H.length);

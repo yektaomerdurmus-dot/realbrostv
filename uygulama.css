@@ -1,0 +1,17 @@
+.altMenu{display:none}
+.kurKutu{background:#0B1438;color:#fff;border-radius:6px;padding:16px;margin:0 0 22px;display:flex;gap:14px;align-items:center;font-family:Inter,system-ui,sans-serif}
+.kurKutu[hidden]{display:none}
+.kurKutu img{height:64px;width:auto;flex:none}
+.kurKutu b{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:23px;line-height:1.1}
+.kurKutu p{margin:4px 0 0;font-size:14px;line-height:1.45;color:#D5DBF0}
+.kurKutu .kurDug{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.kurKutu button{min-height:44px;padding:8px 16px;border-radius:6px;border:0;font:700 14px Inter,system-ui,sans-serif;cursor:pointer;background:#E30A17;color:#fff}
+.kurKutu button.sonra{background:transparent;border:1px solid #6B76A6}
+@media(max-width:760px){
+  body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}
+  .altMenu{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:#0B1438;border-top:3px solid #E30A17;padding-bottom:env(safe-area-inset-bottom)}
+  nav.altMenu{gap:0;overflow:visible}
+  nav.altMenu a{padding:0;margin:0;border:0;letter-spacing:0;text-transform:none;white-space:nowrap;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:59px;color:#C3CBE8;text-decoration:none;font:600 12px Inter,system-ui,sans-serif}
+  nav.altMenu a.aktif{color:#fff;border:0;box-shadow:inset 0 3px 0 #14A6B8}
+  .altMenu svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+}
