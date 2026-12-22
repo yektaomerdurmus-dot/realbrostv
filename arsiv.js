@@ -46,7 +46,7 @@ window.ARSIV = [
       "Real Bros notu: Taraftar oyunu gördü, oyunu da kullandı. Hatayı kabul etmek yetmez, düzeltmek gerekir.",
       "Kaynaklar: Transfermarkt oylama sayfası ve açıklaması (16–17.12.2026), Real Bros ekran görüntüleri."
     ],
-    video: ""
+    video: "https://youtu.be/obrX6zzUv0c"
   },
   {
     id: "sayi-12-10-numara-kimin", sayi: 12, kategori: "KÖŞE YAZISI", tarih: "2026-12-17",
@@ -203,7 +203,7 @@ window.ARSIV = [
       "Maç kartı: LaLiga 16. hafta, Real Madrid – Osasuna, Pazar 13.12, 23:00 TR, Bernabéu. Cezalı Tchouaméni, şüpheli Valverde, sakat Rodrygo ve Asencio. Osasuna 5 maçtır yenilmiyor.",
       "Kaynaklar: DHA, Jornada Perfecta, ESPN, OneFootball / ESdiario, GOAL."
     ],
-    video: ""
+    video: "https://youtu.be/fxMbh87-2t0"
   },
   {
     id: "sayi-07-dinlenme-gunu", sayi: 7, kategori: "KÖŞE YAZISI", tarih: "2026-12-12",
@@ -315,7 +315,7 @@ window.ARSIV = [
       "Real Bros görüşü: Övgü istemiyoruz. Doğru yeri istiyoruz. Avrupa'nın asist tablosunun zirvesindeki Arda Güler bunu kenarda yapıyor. Merkezde ne yapar, siz düşünün. Kibrin Real Madrid'e kazandırdığı hiçbir şey yok. Bu kulüp büyüklüğünü sahadaki gerçeklerden alır. Gerçek de tabloda yazıyor. Çok yönlü olmak bir yetenektir. Ceza değil.",
       "Kaynaklar: realmadrid.com, Estrella Digital, Sports Mole, Defensa Central, Okdiario / Diario Madridista, Managing Madrid, ElDesmarque, Infobae / EFE."
     ],
-    video: ""
+    video: "https://youtu.be/DoN_uYLfWK4"
   },
   {
     id: "sayi-03-ilk-degisiklik-yine-arda-mi", sayi: 3, kategori: "ARDA GÜLER", tarih: "2026-12-08",
@@ -346,7 +346,7 @@ window.ARSIV = [
       "Real Bros görüşü: Mbappé oynasa da oynamasa da bu maçın anahtarı Arda. Real Madrid, Arsenal'i resmi maçta hiç yenemedi. O tarihi değiştirmek istiyorsan, en yaratıcı oyuncunu 90 dakika sahada tutarsın. Mbappé hazırsa oynasın. Ama hazır olmayan birini sahada tutmak için hazır olanı kenara almayın. Skor ne olursa olsun, ilk değişiklik refleks olarak Arda olmasın. Kalite kaliteden anlar. İnşallah Emirates'te de anlaşılacak.",
       "Kaynaklar: Sözcü, El Desmarque, DHA / sondakika.com, Sports Mole, FútbolFantasy, Mundiario."
     ],
-    video: ""
+    video: "https://youtu.be/dgDQFx_HHDw"
   },
   {
     id: "sayi-02-arsenali-hic-yenemedik", sayi: 2, kategori: "ARDA GÜLER", tarih: "2026-12-08",
@@ -362,7 +362,7 @@ window.ARSIV = [
       "Maç kartı: Şampiyonlar Ligi 6. hafta, Arsenal – Real Madrid, 9 Aralık Çarşamba, Emirates, TR 23:00 / Avrupa 21:00. Hakem Sven Jablonski, VAR Bastian Dankert. Rodrygo yok. Şüpheli: Mbappé, Konaté, Asencio.",
       "Kaynaklar: ESPN, Sports Mole, beIN Sports, Yahoo Sports, CNN Türk, Türkiye Today, Milliyet."
     ],
-    video: ""
+    video: "https://youtu.be/0I60td9EyO4"
   },
   {
     id: "sayi-02-cizgide-mi-merkezde-mi", sayi: 2, kategori: "KÖŞE YAZISI", tarih: "2026-12-08",
@@ -377,7 +377,7 @@ window.ARSIV = [
       "Real Bros görüşü: Arda'yı çizgiye yapıştırma. Arda ve Bellingham birlikte, oyunun merkezinde: Mourinho ikisi için bir sistem bulmak zorunda. Mbappé hazırsa oynasın, hazır değilse rekor beklesin. 60. dakikada ilk değişiklik yine Arda olursa, bunu sormak bizim hakkımız: maçın oyuncusunu neden çıkarıyorsun? Kalite kaliteden anlar. Londra'da topu Arda'ya veren Real Madrid kazanır.",
       "Kaynaklar: ESPN, Sports Mole, beIN Sports, Yahoo Sports, CNN Türk, Türkiye Today, Milliyet (COPE, Marca, Mundo Deportivo, AS, Defensa Central aktarımı), The Football Faithful, World Soccer Talk."
     ],
-    video: ""
+    video: "https://youtu.be/d_diWOD76sU"
   },
   {
     id: "sayi-01-puani-o-getirdi", sayi: 1, kategori: "ARDA GÜLER", tarih: "2026-12-07",
@@ -408,6 +408,6 @@ window.ARSIV = [
       "Real Bros görüşü: Biz Türk olduğumuz için söylemiyoruz. Futbolu bilen herkes görüyor: Arda bulunmaz bir oyuncu. Genç bir futbolcunun bu yaşta neler yaşadığını iyi biliriz. Ancelotti iki sezon oynatmadı. Xabi oynattı, takım kazandı. Şimdi Mourinho: tam oyuna katkı verdiği anda tabela kalkıyor. Bir puan kurtuldu, fark 8 puan. Kalite kaliteden anlar. Arda'yı oyunun merkezine koyan Real Madrid kazanır.",
       "Kaynaklar: ESPN, Goal.com, Marca, CNN Brasil, AS (Tomás Roncero, 28.11.2026), El Chiringuito / ElDesmarque (Pedrerol, 30.11.2026), Hürriyet, Yeniçağ, Akşam, Anadolu Ajansı, Yahoo Sports, Türkiye Today, Sözcü, Milliyet, beIN Sports."
     ],
-    video: ""
+    video: "https://youtu.be/T664TXUMM_Q"
   }
 ];

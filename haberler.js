@@ -107,7 +107,7 @@ window.HABERLER = [
       "Kaynak: Onda Cero, Radio Estadio Noche (20.12.2026)."
     ],
     kaynak: { ad: "Onda Cero (X'te video)", url: "https://x.com/fenervekilav/status/2134899586258927887" },
-    video: ""
+    video: "https://youtu.be/XA1lWIK-lyo"
   },
   {
     id: "mourinho-vinicius-yedek-kalbim-aciyor",
@@ -125,7 +125,7 @@ window.HABERLER = [
       "Kaynak: ESPN (20.12.2026)."
     ],
     kaynak: { ad: "ESPN", url: "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win" },
-    video: ""
+    video: "https://youtu.be/dlwOHN3A4P0"
   },
   {
     id: "deportivo-0-3-real-madrid-arda-asist",
