@@ -28,7 +28,7 @@ async function basla(ad){
   if(dur){akis.getTracks().forEach(t=>t.stop());return}
   if(ctx)ctx.close();ctx=new AudioContext();ctx.resume();const a=ctx.createAnalyser();ctx.createMediaStreamSource(akis).connect(a);
   const v=new Float32Array(a.fftSize),c=ctx;(function ciz(){if(c!==ctx||dur)return;a.getFloatTimeDomainData(v);let t=0;for(const x of v)t+=x*x;
-    $('cubuk').style.width=Math.max(0,Math.min(100,(20*Math.log10(Math.sqrt(t/v.length)+1e-6)+60)*2))+'%';requestAnimationFrame(ciz)})();
+    $('cubuk').style.width=Math.max(0,Math.min(100,(20*Math.log10(Math.sqrt(t/v.length)+1e-6)+75)*1.6))+'%';requestAnimationFrame(ciz)})();
   const f=document.createElement('iframe');f.allow='microphone;autoplay';
   const isim=sec?encodeURIComponent(sec.label.replace(/[\W]+/g,'_')):'1';
   f.src='https://vdo.ninja/?push='+k+'&label=Yekta&miconly&autostart&audiodevice='+isim;
@@ -37,4 +37,5 @@ async function basla(ad){
 const hata=e=>durum(e.name==='NotAllowedError'?'Mikrofon izni verilmedi. Adres çubuğundaki kilit işaretinden mikrofona izin ver, sayfayı yenile.':'Mikrofon açılamadı: '+e.message);
 if(!/^[A-Za-z0-9]{8,40}$/.test(k||''))durum('Bu sayfa stüdyodaki düğmeyle açılır.');
 else{kanal.postMessage(ben);basla(oku()).catch(hata);$('mik').onchange=()=>{yaz($('mik').value);basla($('mik').value).catch(hata)}}
+addEventListener('pointerdown',()=>ctx&&ctx.resume());
 </script></body></html>
