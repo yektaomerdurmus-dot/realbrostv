@@ -1,0 +1,40 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Misafir sesi – Real Bros</title><link rel="icon" href="../img/realbros-logo-160.png">
+<style>*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#0B1438;color:#fff;font:19px/1.45 "Segoe UI",system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:28px 18px}h1{margin:0 0 14px;font-size:32px;line-height:1.15}
+#durum{padding:16px 18px;border-radius:8px;background:#8d1019;font-weight:700;font-size:22px}#durum.iyi{background:#0b7a45}
+label{display:block;margin:22px 0 6px;font-weight:600}select{width:100%;padding:13px;font:inherit;border-radius:6px;border:0;background:#fff;color:#0F172A}
+.kap{height:26px;border-radius:6px;background:#26315f;overflow:hidden}#cubuk{height:100%;width:0;background:#2bd67b}
+p{color:#C9D1EE}iframe{width:100%;height:150px;border:0;border-radius:8px;margin-top:18px;background:#111}</style></head><body><main>
+<h1>Misafir seni buradan duyar</h1><div id="durum">Mikrofon izni bekleniyor. Tarayıcı sorunca izin ver.</div>
+<label for="mik">Mikrofonun</label><select id="mik"></select>
+<label>Konuş, yeşil çubuk oynamalı</label><div class="kap"><div id="cubuk"></div></div>
+<p>Bu sekmeyi açık bırak. Kapatırsan misafir seni duyamaz. Mikrofonu bir kere seçmen yeter, sonra hatırlar.</p>
+<div id="yer"></div></main><script>
+const $=i=>document.getElementById(i),k=new URLSearchParams(location.hash.slice(1)).get('k');
+const durum=(t,iyi)=>{$('durum').textContent=t;$('durum').className=iyi?'iyi':''};
+let akis,ctx,dur=false;const ben=Math.random();
+const oku=()=>{try{return localStorage.getItem('rb-mik')||''}catch(e){return ''}},yaz=v=>{try{localStorage.setItem('rb-mik',v)}catch(e){}};
+const kanal=new BroadcastChannel('rb-ses');
+kanal.onmessage=e=>{if(e.data!==ben){dur=true;$('yer').replaceChildren();if(akis)akis.getTracks().forEach(t=>t.stop());durum('Ses sayfası başka sekmede açıldı. Bu sekmeyi kapatabilirsin.')}};
+async function basla(ad){
+  if(akis)akis.getTracks().forEach(t=>t.stop());
+  akis=await navigator.mediaDevices.getUserMedia({audio:true});
+  const l=(await navigator.mediaDevices.enumerateDevices()).filter(d=>d.kind==='audioinput'&&d.deviceId!=='default'&&d.deviceId!=='communications');
+  const varsayilan=akis.getAudioTracks()[0].label;
+  const sec=l.find(d=>d.label===ad)||l.find(d=>varsayilan.includes(d.label))||l[0];
+  $('mik').replaceChildren(...l.map(d=>new Option(d.label,d.label,false,d===sec)));
+  if(sec){akis.getTracks().forEach(t=>t.stop());akis=await navigator.mediaDevices.getUserMedia({audio:{deviceId:{exact:sec.deviceId}}})}
+  if(dur){akis.getTracks().forEach(t=>t.stop());return}
+  if(ctx)ctx.close();ctx=new AudioContext();ctx.resume();const a=ctx.createAnalyser();ctx.createMediaStreamSource(akis).connect(a);
+  const v=new Float32Array(a.fftSize),c=ctx;(function ciz(){if(c!==ctx||dur)return;a.getFloatTimeDomainData(v);let t=0;for(const x of v)t+=x*x;
+    $('cubuk').style.width=Math.max(0,Math.min(100,(20*Math.log10(Math.sqrt(t/v.length)+1e-6)+60)*2))+'%';requestAnimationFrame(ciz)})();
+  const f=document.createElement('iframe');f.allow='microphone;autoplay';
+  const isim=sec?encodeURIComponent(sec.label.replace(/[\W]+/g,'_')):'1';
+  f.src='https://vdo.ninja/?push='+k+'&label=Yekta&miconly&autostart&audiodevice='+isim;
+  $('yer').replaceChildren(f);durum('Mikrofon açık. Misafir bağlanınca seni duyar.',true);
+}
+const hata=e=>durum(e.name==='NotAllowedError'?'Mikrofon izni verilmedi. Adres çubuğundaki kilit işaretinden mikrofona izin ver, sayfayı yenile.':'Mikrofon açılamadı: '+e.message);
+if(!/^[A-Za-z0-9]{8,40}$/.test(k||''))durum('Bu sayfa stüdyodaki düğmeyle açılır.');
+else{kanal.postMessage(ben);basla(oku()).catch(hata);$('mik').onchange=()=>{yaz($('mik').value);basla($('mik').value).catch(hata)}}
+</script></body></html>
