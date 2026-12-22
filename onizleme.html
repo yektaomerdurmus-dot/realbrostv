@@ -110,7 +110,7 @@ footer b{color:#fff}
   <div><div class="slogan">Real Madrid'i sadece izlemiyoruz.</div>Analiz yapıyoruz, yorum yapıyoruz, sizlere sunuyoruz.</div>
   <div>Derleyen: <b>REAL BRO'S</b><br>© <span id="yil"></span> Tüm hakları Real Bros'a aittir.</div>
 </div></footer>
-<script src="haberler.js"></script>
+<script>document.write(`<script src="haberler.js?v=${Date.now()}"><\/script>`)</script>
 <script src="arsiv.js" onerror="window.ARSIV=[]"></script>
 <script>
 const H = [...(window.HABERLER || []), ...(window.ARSIV || [])];
