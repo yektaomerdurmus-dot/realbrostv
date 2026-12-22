@@ -89,7 +89,7 @@ window.HABERLER = [
       "Kaynaklar: DAZN (17.12.2026), Gulf News (08.12.2026), GOAL (19.11.2026)."
     ],
     kaynak: { ad: "DAZN", url: "https://www.dazn.com/en-GB/news/football/globe-soccer-awards-2026-nominations-kane-bellingham-yamal/1twdcjidmzgy01d2mohj1c9g9u" },
-    video: ""
+    video: "https://youtu.be/XA1lWIK-lyo"
   },
   {
     id: "miguel-torres-arda-her-yerden-cikar",
@@ -142,7 +142,7 @@ window.HABERLER = [
       "Kaynak: GOAL, Moataz Elgammal (20.12.2026)."
     ],
     kaynak: { ad: "GOAL", url: "https://www.goal.com/en-us/news/real-madrid-player-ratings-vs-deportivo-la-coruna-kylian-mbappe-double-and-brilliant-arda-guler-sink-the-hosts/blt310af51c4a717ac4" },
-    video: ""
+    video: "https://youtu.be/dlwOHN3A4P0"
   },
   {
     id: "mourinho-deportivo-oncesi-arda-vinicius-diomande",
@@ -160,7 +160,7 @@ window.HABERLER = [
       "Kaynaklar: Akşam (19.12.2026), Mynet (19.12.2026), OKDiario (19.12.2026)."
     ],
     kaynak: { ad: "Akşam", url: "https://www.aksam.com.tr/spor/jose-mourinhodan-arda-guler-aciklamasi-neden-oynamadigini-soracaksiniz/haber-1723803" },
-    video: ""
+    video: "https://youtu.be/ReJ5Bu9Diyo"
   },
   {
     id: "calhanoglu-arda-elmasimiz",
@@ -244,7 +244,7 @@ window.HABERLER = [
       "Bu iş tek başımıza olmadı. Bize destek veren YouTuber arkadaşlarımıza, futbolseverlere, yorum yazan, paylaşan, Transfermarkt'a bildirimde bulunan herkese teşekkür ediyoruz. Ses çıkarınca karşılığı geliyor.",
       "Real Bros notu: Bir mevki yazısı küçük şey gibi görünür. Ama dünya Arda'yı oradan okuyor. Doğru yerde yazılırsa, doğru yerde konuşulur. Şimdi sıra Mourinho'da: kâğıtta 10 numara, sahada da 10 numara."
     ],
-    video: ""
+    video: "https://youtu.be/obrX6zzUv0c"
   },
   {
     id: "real-madrid-noel-yemegi-2026",
@@ -351,7 +351,7 @@ window.HABERLER = [
     ],
     kaynak: { ad: "A Haber", url: "https://www.ahaber.com.tr/spor/2026/12/14/yine-yeniden-arda-guler-osasuna-maciyla-birlikte-real-madridde-6-kez-macin-oyuncusu-secildi" },
     kaynak2: { ad: "FootballTransfers", url: "https://www.footballtransfers.com/en/transfer-news/es-la-liga/2026/12/arda-guler-emerges-as-real-madrids-new-leader" },
-    video: ""
+    video: "https://youtu.be/_nj9GWCi_cU"
   },
   {
     id: "arda-sozlesme-2032",
@@ -366,7 +366,7 @@ window.HABERLER = [
       "Real Bros yorumu: Kiralık, satış, 'gidiyor' haberleri yapanlara en net cevap bu imza oldu."
     ],
     kaynak: { ad: "Vanguard", url: "https://www.vanguardngr.com/2026/11/arda-guler-signs-new-real-madrid-contract-until-2032/" },
-    video: ""
+    video: "https://youtu.be/ubYPvafzpfE"
   },
   {
     id: "real-bros-neden-var",
@@ -396,7 +396,7 @@ window.HABERLER = [
       "Real Bros olarak bizim cevabımız hep aynı: Arda'yı doğru yerde oynatın, gerisini o halleder."
     ],
     kaynak: { ad: "Real Madrid (resmi)", url: "https://www.realmadrid.com/en-US/news/club/announcements/official-announcement-arda-guler-06-07-2023" },
-    video: ""
+    video: "https://youtu.be/q5hRZdpTmy4"
   },
   {
     id: "journal-yayinda",

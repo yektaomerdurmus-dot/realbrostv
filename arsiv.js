@@ -300,7 +300,7 @@ window.ARSIV = [
       "Maç: Şampiyonlar Ligi 6. hafta, Arsenal – Real Madrid, 23:00 TR / 21:00 İsviçre, Emirates. Real Madrid 15 puanla zirvede, Arsenal 11 puan. Real Madrid'in resmi maçta Arsenal galibiyeti: 0.",
       "Kaynaklar: realmadrid.com, Estrella Digital, Sports Mole, Defensa Central, Okdiario / Diario Madridista."
     ],
-    video: ""
+    video: "https://youtu.be/ZE9nptgyC70"
   },
   {
     id: "sayi-04-iki-gazete-tek-cevap-kenar", sayi: 4, kategori: "KÖŞE YAZISI", tarih: "2026-12-09",
@@ -331,7 +331,7 @@ window.ARSIV = [
       "Maç kartı: Şampiyonlar Ligi 6. hafta, Arsenal – Real Madrid, 9 Aralık Çarşamba, Emirates, TR 23:00 / CH 21:00. Arsenal'de Saka ve Zubimendi yok.",
       "Kaynaklar: Sözcü, El Desmarque, DHA, EFE, Herqles, Sports Mole."
     ],
-    video: ""
+    video: "https://youtu.be/vdvLNnT00e8"
   },
   {
     id: "sayi-03-uc-ihtimal-tek-cevap", sayi: 3, kategori: "KÖŞE YAZISI", tarih: "2026-12-08",
@@ -393,7 +393,7 @@ window.ARSIV = [
       "LaLiga 15. hafta, Athletic 1-1 Real Madrid: 33' Tchouaméni kırmızı kart, 51' Laporte 1-0, 56' Arda'nın ortası, Huijsen 1-1, 71' maçın adamı kenara.",
       "Kaynaklar: ESPN, Goal.com, Marca, CNN Brasil, Hürriyet, Anadolu Ajansı, Sözcü, Milliyet, beIN Sports."
     ],
-    video: ""
+    video: "https://youtu.be/T664TXUMM_Q"
   },
   {
     id: "sayi-01-top-istedi-toplar-sola-gitti", sayi: 1, kategori: "KÖŞE YAZISI", tarih: "2026-12-07",
