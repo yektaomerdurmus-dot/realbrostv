@@ -5,6 +5,77 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    id: "globe-soccer-arda-finalde-dubai",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-12-21",
+    baslik: "Globe Soccer: Arda Güler finalde, ödüller 28 Aralık'ta Dubai'de",
+    ozet: "Arda Güler, Globe Soccer Ödülleri'nde \"Yükselen Oyuncu\" kategorisinin 8 finalistinden biri. Tören 28 Aralık'ta Dubai'de.",
+    yazar: "Real Bros",
+    metin: [
+      "Arda Güler, 17. Globe Soccer Ödülleri'nde \"Yükselen Oyuncu\" kategorisinde finale kaldı. Finalistler: Pau Cubarsí, Yan Diomandé, Carlos Espí, Victor Froholdt, Arda Güler, Lennart Karl, Johan Manzambi ve Nico O'Reilly.",
+      "DAZN'ın aktardığına göre tören 28 Aralık Pazartesi Dubai'de, Atlantis The Palm'da yapılacak. Başlama saati İsviçre'de 16:00, Türkiye'de 18:00.",
+      "Organizatörlere göre dünya genelinde 6 milyondan fazla taraftar oyu kullanıldı. Kazananlar taraftar oyu ile jürinin birlikte değerlendirmesiyle belirleniyor. Jüride Marcello Lippi, Francesco Totti, Iker Casillas ve Luis Figo var.",
+      "Arda'nın Elche'ye kendi yarı sahasından attığı 68 metrelik gol, LaLiga'da sezonun golü seçilmişti.",
+      "Real Bros notu: Dünya Arda'yı oyluyor. 28 Aralık'ta Dubai'de ödülü kaldıran isim Arda Güler olsun inşallah.",
+      "Kaynaklar: DAZN (17.12.2026), Gulf News (08.12.2026), GOAL (19.11.2026)."
+    ],
+    kaynak: { ad: "DAZN", url: "https://www.dazn.com/en-GB/news/football/globe-soccer-awards-2026-nominations-kane-bellingham-yamal/1twdcjidmzgy01d2mohj1c9g9u" },
+    video: ""
+  },
+  {
+    id: "miguel-torres-arda-her-yerden-cikar",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-12-21",
+    baslik: "Miguel Torres: \"Arda Güler sahanın her yerinde ortaya çıkan muhteşem bir yetenek\"",
+    ozet: "Real Madrid'in eski futbolcusu Miguel Torres, Onda Cero'da Mourinho'nun Arda ile Mbappé'yi nasıl bir arada oynattığını anlattı.",
+    yazar: "Real Bros",
+    metin: [
+      "Real Madrid'in eski futbolcusu Miguel Torres, Onda Cero radyosunun Radio Estadio Noche programında Arda Güler hakkında konuştu.",
+      "Torres'e göre Xabi Alonso, Arda Güler'i Mbappé ile bir rekabet tartışmasının içine sokuyordu; Mourinho ise ikisini bir arada oynatmayı başardı.",
+      "Torres, bunun anahtarının Valverde olduğunu söyledi: Valverde sağ koridorun tamamını tek başına kapatabildiği için sağ tarafta Arda Güler gibi sahanın her yerinde ortaya çıkabilen bir oyuncu rahatça oynayabiliyor.",
+      "Torres ayrıca Mourinho'nun Bellingham'ı daha geride oynamaya ikna ettiğini, kadro kalitesinin geçen sezonun en iyi stoperi Asencio'nun bile neredeyse hiç süre alamayacağı kadar yükseldiğini söyledi.",
+      "Real Bros notu: Arda'yı sağa sıkıştırmak değil, Arda'ya alan açmak. Torres doğru yeri görmüş.",
+      "Kaynak: Onda Cero, Radio Estadio Noche (20.12.2026)."
+    ],
+    kaynak: { ad: "Onda Cero (X'te video)", url: "https://x.com/fenervekilav/status/2134899586258927887" },
+    video: ""
+  },
+  {
+    id: "mourinho-vinicius-yedek-kalbim-aciyor",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-20",
+    baslik: "Mourinho: \"Vinícius'u yedekte bırakmak kalbimi acıtıyor\"",
+    ozet: "Deportivo galibiyetinden sonra Mourinho, Vinícius'u yine yedek bırakma kararını savundu ve kadrodaki isimleri sayarken Arda'yı da andı.",
+    yazar: "Real Bros",
+    metin: [
+      "Vinícius Júnior, Deportivo maçına yine yedek başladı ve 81. dakikada oyuna girdi. Isınırken tribünlerden \"yedek, yedek\" tezahüratı yapıldı, Vinícius da ağlama hareketiyle karşılık verdi.",
+      "Mourinho maç sonu basın toplantısında şöyle dedi: \"Dünyanın en iyi oyuncularından birini yedekte bırakmak benim için çok zor bir karar. Bunu yaptığımda kalbim acıyor.\"",
+      "Mourinho kadrodaki rekabeti de anlattı: \"Vinícius, Diomande, Arda, neredeyse hiç oynamayan Brahim, Rodrygo... Bu oyuncuları aynı kadroda sadece Real Madrid toplayabilir.\"",
+      "Real Madrid, 2026'yı lider Barcelona'nın 8 puan gerisinde kapattı. Mourinho, Atlético ve Betis maçlarında kaybedilen puanlar için \"gizli el\" ifadesini kullandı.",
+      "Real Bros notu: Hocam, Arda'yı da saydınız ama Arda o listede yedek değil, takımın oyun kurucusu. Öyle de kalmalı.",
+      "Kaynak: ESPN (20.12.2026)."
+    ],
+    kaynak: { ad: "ESPN", url: "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win" },
+    video: ""
+  },
+  {
+    id: "deportivo-0-3-real-madrid-arda-asist",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-12-20",
+    baslik: "Deportivo 0-3 Real Madrid: Mbappé'den iki gol, Arda Güler'den asist",
+    ozet: "Real Madrid yılın son maçını Riazor'da 3-0 kazandı. GOAL, Arda Güler'e 10 üzerinden 9 verdi ve onu Madrid'in baş yaratıcısı olarak gösterdi.",
+    yazar: "Real Bros",
+    metin: [
+      "Real Madrid, 2026'nın son maçında Deportivo La Coruña'yı deplasmanda 3-0 yendi. Kylian Mbappé doğum gününde iki gol attı, üçüncü golü Jude Bellingham kaydetti.",
+      "Arda Güler bir asistle maçın en etkili oyuncularından biri oldu. GOAL'un oyuncu notlarında Arda'ya 10 üzerinden 9 verildi ve Madrid'in baş yaratıcısı olarak gösterildi.",
+      "Arda bu asistle LaLiga'daki asist sayısını 9'a çıkardı.",
+      "Real Bros notu: Mbappé atıyor, Arda yaratıyor. Riazor'da maçın aklı yine 15 numaradaydı.",
+      "Kaynak: GOAL, Moataz Elgammal (20.12.2026)."
+    ],
+    kaynak: { ad: "GOAL", url: "https://www.goal.com/en-us/news/real-madrid-player-ratings-vs-deportivo-la-coruna-kylian-mbappe-double-and-brilliant-arda-guler-sink-the-hosts/blt310af51c4a717ac4" },
+    video: ""
+  },
+  {
     id: "mourinho-deportivo-oncesi-arda-vinicius-diomande",
     kategori: "REAL MADRID",
     tarih: "2026-12-19",
