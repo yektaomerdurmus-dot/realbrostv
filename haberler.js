@@ -45,8 +45,8 @@ window.HABERLER = [
   },
   {
     id: "kupa-europa-real-madrid-6-ocak",
-    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/Nou_Sardenya_-_BCN_05.jpg?width=1280",
-    fotoKredi: "Fotoğraf: Nou Sardenya / Wikimedia Commons",
+    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/CE_Europa_-_UE_Sant_Andreu_(49334591132).jpg?width=1280",
+    fotoKredi: "Fotoğraf: Marc Santaeugenia Ribas / Wikimedia Commons (Nou Sardenya)",
     kategori: "REAL MADRID",
     tarih: "2026-12-22",
     baslik: "Kupa'da tarih belli: Europa – Real Madrid 6 Ocak'ta, Nou Sardenya'da",
