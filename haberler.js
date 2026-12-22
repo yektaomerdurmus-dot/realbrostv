@@ -5,6 +5,75 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    id: "mbappe-ceza-sinirinda-levante",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-22",
+    baslik: "Mbappé ceza sınırında: Getafe'de sarı görürse Levante maçında yok",
+    ozet: "Mbappé LaLiga'da 4. sarı kartını Riazor'da gördü. 3 Ocak'ta Getafe'ye karşı bir sarı daha görürse 9 Ocak'taki Levante maçını kaçıracak. Konaté ve Camavinga da aynı durumda.",
+    yazar: "Real Bros",
+    metin: [
+      "Kylian Mbappé, Deportivo deplasmanında iki gol attı, Bellingham'ın golünde de asisti var. Ama 87. dakikada gördüğü sarı kart, ligdeki dördüncü kartı oldu. Defensa Central'in haberine göre Mbappé artık ceza sınırında.",
+      "Takvim şöyle: 3 Ocak Pazar Bernabéu'da Getafe, 9 Ocak Cumartesi Levante. Arada 6 Ocak'ta Kupa'da Europa maçı var. Mbappé Getafe'ye karşı sarı görürse Levante maçında oynayamayacak.",
+      "Aynı riskte iki isim daha var: Ibrahima Konaté ve Eduardo Camavinga da 4 sarı kartta. Yani Getafe maçında savunma, orta saha ve hücumdan birer as eksilebilir.",
+      "Real Bros notu: Mbappé 17 lig golüyle takımın yükünü çekiyor, buna lafımız yok. Ama 87. dakikada gereksiz sarı kart, profesyonel bir futbolcuya yakışmaz. Mourinho Getafe maçında bu riski nasıl yönetecek, birlikte göreceğiz.",
+      "Kaynak: Defensa Central (22.12.2026)."
+    ],
+    kaynak: { ad: "Defensa Central", url: "https://defensacentral.com/actualidad/mbappe-esta-apercibido-sancion-en-liga-suma-4-amarillas-mismas-konate-camavinga_348381_102.html" },
+    video: ""
+  },
+  {
+    id: "vinicius-yokken-8de-8",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-22",
+    baslik: "Vinícius ilk 11'de yokken Real Madrid 8'de 8 yaptı: 22 gol attı, 5 yedi",
+    ozet: "Bu sezon Vinícius'un ilk 11'de başlamadığı 8 maçın hepsini Real Madrid kazandı. Atılan 22 gole karşılık sadece 5 gol yenildi.",
+    yazar: "Real Bros",
+    metin: [
+      "Defensa Central'in derlediği verilere göre Real Madrid bu sezon Vinícius'un ilk 11'de başlamadığı 8 maçın hepsini kazandı. Bu maçlarda 22 gol atıp sadece 5 gol yedi.",
+      "Aynı 8 maçta Real Madrid'in net gol fırsatı sayısı 38, rakiplerinki 10. Takım üst üste dört maçta gol yemedi.",
+      "Son örnek Riazor'du: Mourinho Vinícius'u yedek bıraktı, Real Madrid Deportivo'yu 3-0 yendi. Haberde Mbappé, Bellingham ve Yan Diomandé'nin hücum üçlüsü \"şaşmaz\" diye anılıyor. Vinícius'un kanadında da doğal yedek olarak Diomandé gösteriliyor.",
+      "Not: Bu 8 maçın dördünde Vinícius cezalıydı. Villarreal maçında Nathan Saliba'nın yüzüne vurduğu için kırmızı kart görmüş, 4 maç ceza almıştı.",
+      "Real Bros notu: Yıllardır söylüyoruz. Vinícius iyi oynayınca alkışlarız. Ama rakamlar ortada: takım onsuz da kazanıyor, hem de dengeli kazanıyor. Mourinho'nun kararları sahada karşılığını buluyor.",
+      "Kaynak: Defensa Central (21.12.2026)."
+    ],
+    kaynak: { ad: "Defensa Central", url: "https://defensacentral.com/actualidad/madrid-ha-ganado-8-partidos-en-vinicius-no-ha-sido-titular-esta-temporada-22-goles-favor-5-en-contra_348357_102.html" },
+    video: ""
+  },
+  {
+    id: "kupa-europa-real-madrid-6-ocak",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-22",
+    baslik: "Kupa'da tarih belli: Europa – Real Madrid 6 Ocak'ta, Nou Sardenya'da",
+    ozet: "Kral Kupası son 16 turunda Real Madrid, 6 Ocak 2027 Çarşamba günü Barselona'da üçüncü lig ekibi CE Europa'ya konuk olacak. Maç tek maç eleme usulüyle oynanacak.",
+    yazar: "Real Bros",
+    metin: [
+      "İspanya Futbol Federasyonu Kral Kupası son 16 turunun programını açıkladı. CE Europa – Real Madrid maçı 6 Ocak 2027 Çarşamba günü İspanya saatiyle 21:00'de başlayacak. Bu, İsviçre'de 21:00, Türkiye'de 23:00 demek.",
+      "Maç, Barselona'nın Gràcia semtindeki Nou Sardenya'da oynanacak. Turlar tek maç üzerinden. Europa, Primera Federación'da yani İspanya'nın üçüncü liginde oynuyor.",
+      "Real Madrid kupaya Real Ávila'yı 3-1 yenerek başlamıştı. Bu turda VAR ilk kez kullanılacak.",
+      "Real Bros notu: Küçük takım deplasmanı, dar saha, kupa havası. Bu maçlar hep tehlikelidir. Mourinho'nun rotasyonunda Arda Güler'e ne kadar süre düşecek, merakla bekliyoruz.",
+      "Kaynaklar: Defensa Central (21.12.2026), realmadrid.com (18.12.2026)."
+    ],
+    kaynak: { ad: "Defensa Central", url: "https://defensacentral.com/actualidad/confirmado-europa-real-madrid-copa-se-jugara-6-enero-2100-horas_348367_102.html" },
+    video: ""
+  },
+  {
+    id: "mourinho-9-gun-izin-31-aralik-acik-antrenman",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-22",
+    baslik: "Mourinho'dan 9 gün izin: Takım 30 Aralık'ta dönüyor, 31 Aralık'ta açık antrenman",
+    ozet: "Riazor galibiyetinin ardından Mourinho oyunculara 21–29 Aralık arası tatil verdi. Takım 30 Aralık'ta Valdebebas'ta toplanacak, 31 Aralık'ta Di Stéfano'da taraftara açık antrenman yapacak.",
+    yazar: "Real Bros",
+    metin: [
+      "Real Madrid, Deportivo'yu 3-0 yenerek 2026'yı kapattı. Defensa Central'in haberine göre Mourinho, Riazor galibiyetinin ardından oyunculara 9 gün izin verdi.",
+      "Bernabéu Digital'in aktardığına göre oyuncular 21–29 Aralık arasında tatilde. 30 Aralık'ta Valdebebas'ta antrenmana dönecekler. 31 Aralık'ta Alfredo Di Stéfano Stadı'nda taraftarlara açık bir antrenman yapılacak.",
+      "Tatil dönüşü program yoğun: 3 Ocak'ta Getafe (lig), 6 Ocak'ta Europa (kupa), 9 Ocak'ta Levante (lig).",
+      "Real Bros notu: Arda Güler için dinlenme zamanı. Yeni yılda Getafe, Europa, Levante üçlüsünde forma şansını iyi değerlendirmesini bekliyoruz.",
+      "Kaynaklar: Defensa Central (21.12.2026), Bernabéu Digital."
+    ],
+    kaynak: { ad: "Defensa Central", url: "https://defensacentral.com/actualidad/mourinho-da-mas-vacaciones-jugadores-victoria-en-riazor-volveran-valdebebas-30-diciembre_348316_102.html" },
+    video: ""
+  },
+  {
     id: "globe-soccer-arda-finalde-dubai",
     kategori: "ARDA GÜLER",
     tarih: "2026-12-21",
