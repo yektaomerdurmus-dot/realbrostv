@@ -6,6 +6,11 @@
 <title>Real Bros Journal – Real Madrid ve Arda Güler</title>
 <meta name="description" content="Real Bros Journal: Real Madrid ve Arda Güler gündemi her gün Türkçe. Haber, analiz, köşe yazısı. Kimseden korkmuyoruz.">
 <meta property="og:title" content="Real Bros Journal">
+<meta property="og:image" content="https://realbrostv.com/img/realbros-logo.png">
+<meta property="og:url" content="https://realbrostv.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://realbrostv.com/">
+<link rel="icon" href="img/realbros-logo-160.png">
 <meta property="og:description" content="Madrid'in nabzı. Real Madrid ve Arda Güler gündemi her gün Türkçe.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -131,10 +136,10 @@ function etiketler(h){
 }
 const meta = h => `<div class="meta">${tr(h.tarih)} · ${e(h.yazar||"Real Bros")}</div>`;
 function kart(h){
-  return `<a class="kart" href="#/haber/${e(h.id)}"><img src="${e(gorsel(h))}" alt="" loading="lazy" onerror="yedek(this)"><div class="ic">${etiketler(h)}<h3>${e(h.baslik)}</h3>${meta(h)}</div></a>`;
+  return `<a class="kart" href="haber/${e(h.id)}.html"><img src="${e(gorsel(h))}" alt="" loading="lazy" onerror="yedek(this)"><div class="ic">${etiketler(h)}<h3>${e(h.baslik)}</h3>${meta(h)}</div></a>`;
 }
 function lead(h){
-  return `<a class="lead" href="#/haber/${e(h.id)}"><img src="${e(gorsel(h))}" alt="" onerror="yedek(this)"><div class="ic">${etiketler(h)}<h2>${e(h.baslik)}</h2><p>${e(h.ozet)}</p>${meta(h)}</div></a>`;
+  return `<a class="lead" href="haber/${e(h.id)}.html"><img src="${e(gorsel(h))}" alt="" onerror="yedek(this)"><div class="ic">${etiketler(h)}<h2>${e(h.baslik)}</h2><p>${e(h.ozet)}</p>${meta(h)}</div></a>`;
 }
 function bolum(ad, liste){
   if (!liste.length) return "";
@@ -155,14 +160,14 @@ function anasayfa(kat){
   return `<div class="wrap">
   <section class="ust3">${lead(ilk)}<div class="yanKol">${yan.map(kart).join("")}</div></section>
   <section class="ust3" style="padding-top:0"><div>${bolum("ARDA GÜLER", k("ARDA GÜLER"))}${bolum("REAL MADRID", k("REAL MADRID"))}</div>
-   <aside><div class="blok" style="margin-top:26px"><div class="blokBas">Arda Güler gündemi</div><div class="liste">${okunan.map(h=>`<a href="#/haber/${e(h.id)}"><b>${e(h.baslik)}</b></a>`).join("")}</div></div></aside></section>
+   <aside><div class="blok" style="margin-top:26px"><div class="blokBas">Arda Güler gündemi</div><div class="liste">${okunan.map(h=>`<a href="haber/${e(h.id)}.html"><b>${e(h.baslik)}</b></a>`).join("")}</div></div></aside></section>
   <div class="tvBant"><img src="img/realbros-logo-160.png" alt="" style="height:90px"><div><h3>Real Bros <span>TV</span></h3><p>Her sabah Türkiye saatiyle 08:00'de İspanya basını Türkçe. Analiz, yorum, canlı yayın.</p></div><a href="https://www.youtube.com/@REALBROS07" target="_blank" rel="noopener">Kanala git ›</a></div>
   ${bolum("KÖŞE YAZISI", k("KÖŞE YAZISI"))}${bolum("KENAN YILDIZ", k("KENAN YILDIZ"))}${bolum("HATIRLADINIZ MI?", k("HATIRLADINIZ MI?"))}
   </div>`;
 }
 function sonDakika(){
   const l=[...H].sort((a,b)=> b.tarih.localeCompare(a.tarih)).slice(0,3);
-  document.getElementById("sonDk").innerHTML = `<b>SON DAKİKA</b>` + l.map(h=>`<a href="#/haber/${e(h.id)}">${e(h.baslik)}</a>`).join(" <span style='color:#C5CBD8'>|</span> ");
+  document.getElementById("sonDk").innerHTML = `<b>SON DAKİKA</b>` + l.map(h=>`<a href="haber/${e(h.id)}.html">${e(h.baslik)}</a>`).join(" <span style='color:#C5CBD8'>|</span> ");
 }
 sonDakika();
 function ytEmbed(u){

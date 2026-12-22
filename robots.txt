@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /index_ESKI_2212.html
+Disallow: /onizleme.html
+Sitemap: https://realbrostv.com/sitemap.xml
