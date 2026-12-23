@@ -171,12 +171,14 @@ function bolum(ad, liste){
 }
 const saat=(d,z)=>d.toLocaleTimeString("tr-TR",{timeZone:z,hour:"2-digit",minute:"2-digit"});
 // Başlangıcından 3 saat sonra maç listeden düşer.
-const siradaki=()=>(window.MACLAR||[]).filter(m=>+new Date(m.bas)+108e5>Date.now()).sort((a,b)=>new Date(a.bas)-new Date(b.bas));
+const siradaki=(l=window.MACLAR)=>(l||[]).filter(m=>+new Date(m.bas)+108e5>Date.now()).sort((a,b)=>new Date(a.bas)-new Date(b.bas));
 function macSatir(m){
   const d=new Date(m.bas), g=d.toLocaleDateString("tr-TR",{timeZone:"Europe/Zurich",day:"numeric",month:"long",weekday:"long"});
   return `<div class="mac"><div><b>${e(m.mac)}</b><br><span style="text-align:left">${e(m.tur)} · ${e(m.yer)}</span></div><span>${e(g)}<br>${m.saatBelli===false?"Saat açıklanacak":`Türkiye ${saat(d,"Europe/Istanbul")}<br>Avrupa ${saat(d,"Europe/Zurich")}`}</span></div>`;
 }
-const maclar=()=>`<div class="wrap" style="max-width:780px"><div class="bolum"><span>Sıradaki maçlar</span></div><div class="blok macBuyuk">${siradaki().map(macSatir).join("")||"Takvim yakında güncellenecek."}</div></div>`;
+const maclar=()=>`<div class="wrap" style="max-width:780px"><div class="bolum"><span>Real Madrid maçları</span></div><div class="blok macBuyuk">${siradaki().map(macSatir).join("")||"Takvim yakında güncellenecek."}</div>${nbaMaclar(99)}</div>`;
+// Alperen Şengün'ün sıradaki maçları (NBA sayfası ve maç takvimi).
+function nbaMaclar(n){const l=siradaki(window.MACLAR_NBA).slice(0,n);return l.length?`<div class="bolum"><span>Alperen Şengün · Houston maçları</span></div><div class="blok macBuyuk">${l.map(macSatir).join("")}${n<99?'<a href="#/maclar" class="etiket" style="padding-top:10px">Tüm takvim ›</a>':""}</div>`:""}
 const TV=[{id:"XA1lWIK-lyo",baslik:"Arda Güler Yılın Futbolcusu Oylamasında Dünya Yıldızlarına Rakip!"},{id:"dlwOHN3A4P0",baslik:"Arda Güler'in Rekor Performansı Dünya Basınında | Deportivo 0-3"},{id:"ReJ5Bu9Diyo",baslik:"Arda Güler - Yamal Kıyaslaması Gündem Oldu!"},{id:"q5hRZdpTmy4",baslik:"Arda Güler Neden Barcelona'yı Değil Real Madrid'i Seçti?"}];
 function karma(){
   const l=[...H].sort((a,b)=> b.tarih.localeCompare(a.tarih)).filter(h=>["KENAN YILDIZ","HATIRLADINIZ MI?","REAL BROS"].includes(h.kategori)).slice(0,4);
@@ -195,7 +197,7 @@ function anasayfa(kat){
   const sirali = [...H].sort((a,b)=> b.tarih.localeCompare(a.tarih));
   if (kat){
     const l = sirali.filter(h => h.kategori === kat);
-    const ust = kat === "NBA" ? `<div style="margin-top:22px">${oyBant()}</div>` : "";
+    const ust = kat === "NBA" ? `<div style="margin-top:22px">${oyBant()}</div>${nbaMaclar(3)}` : "";
     if (!l.length) return `<div class="wrap"><div class="bolum"><span>${e(kat)}</span></div><p style="color:var(--soluk)">Bu bölümde yakında haber olacak.</p></div>`;
     return `<div class="wrap">${ust}<div class="bolum"><span>${e(kat)}</span></div><div class="izgara">${l.map(kart).join("")}</div></div>`;
   }
@@ -211,7 +213,7 @@ function anasayfa(kat){
   <section class="ust3" style="padding-top:0"><div class="iki">${bolum("ARDA GÜLER", k("ARDA GÜLER"))}${bolum("NBA", k("NBA"))}${bolum("REAL MADRID", k("REAL MADRID"))}</div>
    <aside><div class="yanSticky" style="margin-top:26px">
     <div class="blok"><div class="blokBas">Arda Güler gündemi</div><div class="liste">${okunan.map(h=>`<a href="haber/${e(h.id)}.html"><b>${e(h.baslik)}</b></a>`).join("")}</div></div>
-    <div class="blok"><div class="blokBas">Sıradaki maçlar</div>${siradaki().slice(0,4).map(macSatir).join("")}<a href="#/maclar" class="etiket" style="padding-top:10px">Tüm takvim ›</a></div>
+    <div class="blok"><div class="blokBas">Sıradaki maçlar</div>${siradaki().slice(0,3).map(macSatir).join("")}${siradaki(window.MACLAR_NBA).slice(0,1).map(macSatir).join("")}<a href="#/maclar" class="etiket" style="padding-top:10px">Tüm takvim ›</a></div>
     <div class="blok"><div class="blokBas">Real Bros TV</div><div class="tvListe">${TV.map(v=>`<a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="" loading="lazy"><b>${e(v.baslik)}</b></a>`).join("")}</div></div>
     <div class="aboneKutu"><h4>Real Bros ailesine katıl</h4>Her sabah 08:00'de (TR) İspanya basını Türkçe.<br><a href="https://www.youtube.com/@REALBROS07?sub_confirmation=1" target="_blank" rel="noopener">Abone ol</a></div>
    </div></aside></section>

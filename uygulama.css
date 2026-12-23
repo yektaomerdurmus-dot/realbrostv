@@ -9,9 +9,9 @@
 .kurKutu button.sonra{background:transparent;border:1px solid #6B76A6}
 @media(max-width:760px){
   body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}
-  .altMenu{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:#0B1438;border-top:3px solid #E30A17;padding-bottom:env(safe-area-inset-bottom)}
+  .altMenu{display:grid;grid-template-columns:repeat(6,1fr);position:fixed;left:0;right:0;bottom:0;z-index:20;background:#0B1438;border-top:3px solid #E30A17;padding-bottom:env(safe-area-inset-bottom)}
   nav.altMenu{gap:0;overflow:visible}
-  nav.altMenu a{padding:0;margin:0;border:0;letter-spacing:0;text-transform:none;white-space:nowrap;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:59px;color:#C3CBE8;text-decoration:none;font:600 12px Inter,system-ui,sans-serif}
+  nav.altMenu a{padding:0;margin:0;border:0;letter-spacing:0;text-transform:none;white-space:nowrap;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:59px;color:#C3CBE8;text-decoration:none;font:600 11px Inter,system-ui,sans-serif}
   nav.altMenu a.aktif{color:#fff;border:0;box-shadow:inset 0 3px 0 #14A6B8}
   .altMenu svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 }
