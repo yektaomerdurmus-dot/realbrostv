@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=1280"><meta name="robots" content="noindex">
+<title>Real Bros – Televizyon</title>
+<link href="/yazitipi/yazitipi.css" rel="stylesheet">
+<style>
+/* Televizyon sayfası: 3 metreden okunur, yalnız kumandanın ok tuşları + Tamam + Geri ile gezilir. Kenarlarda %5 güvenli pay var. */
+:root{--zemin:#080C1F;--lac:#0B1438;--kart:#131C46;--soluk:#C3CBE8;--turk:#2EC4C6;--kir:#E30A17}
+*{box-sizing:border-box}html{font-size:min(1.25vw,2.2222vh)}
+body{margin:0;background:var(--zemin);color:#fff;font:400 1.25rem/1.45 Inter,system-ui,sans-serif;height:100vh;overflow:hidden}
+#uyg{display:grid;grid-template-columns:16.5rem 1fr;height:100vh}
+aside{background:var(--lac);padding:2.6rem 1rem 2.4rem 3rem;display:flex;flex-direction:column;border-right:.2rem solid var(--kir)}
+aside img{height:6rem;width:auto;align-self:flex-start;margin-bottom:.7rem}
+.ad{font:800 1.75rem/1 'Barlow Condensed';text-transform:uppercase;margin-bottom:1.4rem}.ad i{font-style:normal;color:#D4AF37}.ad b{color:var(--kir)}
+button{font:inherit;color:inherit;border:0;background:none;text-align:left;cursor:pointer;outline:0}
+.m{font:600 1.45rem/1 'Barlow Condensed';padding:.72rem .8rem;border-radius:.4rem;color:var(--soluk);letter-spacing:.02em}
+.m.sec{color:#fff;box-shadow:inset .3rem 0 0 var(--turk)}.m:focus{background:#fff;color:var(--lac)}
+main{overflow:hidden;padding:2.6rem 4rem 0 2.4rem;height:100vh}
+h1{font:800 2.6rem/1 'Barlow Condensed';text-transform:uppercase;margin:0 0 1.4rem}
+.iz{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;padding:.4rem .4rem 12rem}
+.k{background:var(--kart);border-radius:.6rem;overflow:hidden;display:block;width:100%;padding:0;transition:transform .15s}
+.k img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--lac)}
+.k span{display:block;padding:.8rem 1rem 1.1rem}.k small{color:var(--turk);font-size:1rem;font-weight:700}
+.k b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font:600 1.55rem/1.15 'Barlow Condensed';margin-top:.3rem;min-height:3.45em}
+.k:focus,.d:focus{box-shadow:0 0 0 .3rem #fff}.k:focus{transform:scale(1.03)}
+.mk{display:flex;justify-content:space-between;align-items:center;width:100%;background:var(--kart);border-radius:.6rem;padding:1rem 1.4rem;margin-bottom:.8rem}
+.mk b{font:800 1.8rem/1.1 'Barlow Condensed';display:block}.mk small{font-size:1.1rem;color:var(--soluk)}.mk .z{text-align:right}.mk:focus{box-shadow:0 0 0 .3rem #fff}
+.ml{padding:.4rem .4rem 12rem}h2{font:800 1.7rem/1 'Barlow Condensed';margin:1.6rem 0 1rem;color:var(--turk);text-transform:uppercase}h2:first-child{margin-top:0}
+.hb{display:grid;grid-template-columns:25rem 1fr;gap:2.4rem;height:calc(100vh - 2.6rem)}
+.hb img{width:100%;border-radius:.6rem}.hb .kr{font-size:.95rem;color:var(--soluk)}
+.d{display:block;width:100%;background:var(--kir);border-radius:.5rem;padding:.9rem 1.2rem;margin-top:1rem;font-weight:700;text-align:center}.d.i{background:var(--kart)}
+.yz{overflow-y:auto;scrollbar-width:none;padding:.3rem .6rem 6rem .6rem;outline:0;border-radius:.6rem;scroll-behavior:smooth}.yz::-webkit-scrollbar{display:none}
+.yz:focus{box-shadow:inset .25rem 0 0 var(--turk)}
+.yz h1{text-transform:none;font-size:2.8rem;line-height:1.05}.yz p{font-size:1.45rem;line-height:1.5;margin:0 0 1.1rem}.yz .oz{font-weight:600}.yz .et,.yz h1,.yz p{margin-left:.9rem}
+.et{color:var(--turk);font-weight:700}.et em{font-style:normal;background:var(--kir);color:#fff;padding:.1rem .5rem;border-radius:.25rem;margin-right:.5rem}
+.hata{font-size:1.6rem;padding-top:20vh;text-align:center}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body><div id="uyg"><aside><img src="/img/realbros-logo-160.png" alt="REAL BRO'S"><div class="ad"><i>Real Bros</i><br><b>Journal</b></div><div id="menu"></div></aside><main id="s"></main></div>
+<script>document.write(["haberler","arsiv","maclar"].map(f=>`<script src="/${f}.js?v=${Date.now()}"><\/script>`).join(""))</script>
+<script>
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
+const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const H=[...(window.HABERLER||[]),...(window.ARSIV||[])].sort((a,b)=>b.tarih.localeCompare(a.tarih));
+const yt=u=>(String(u||"").match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/)([\w-]{11})/)||[])[1];
+const gorsel=h=>h.gorsel||(yt(h.video)?`https://i.ytimg.com/vi/${yt(h.video)}/hqdefault.jpg`:`/img/k_${h.id}.jpg`);
+document.addEventListener("error",x=>{const i=x.target;if(i.tagName==="IMG"){const y=i.dataset.yedek;if(y){delete i.dataset.yedek;i.src=y}else i.style.visibility="hidden"}},true);
+const tarih=d=>new Date(d+"T12:00:00Z").toLocaleDateString("tr-TR",{day:"numeric",month:"long",year:"numeric"});
+const M=[["Manşet",h=>h.kategori!=="NBA"],["Arda Güler","ARDA GÜLER"],["Real Madrid","REAL MADRID"],["NBA · Alperen","NBA"],["Kenan Yıldız","KENAN YILDIZ"],["Köşe Yazısı","KÖŞE YAZISI"],["Hatırladınız mı?","HATIRLADINIZ MI?"],["Maçlar",null]];
+let sec=0,sonId=null;
+$("#menu").innerHTML=M.map((m,i)=>`<button class="m" data-m="${i}" style="display:block;width:100%">${m[0]}</button>`).join("");
+const liste=i=>{const f=M[i][1];return H.filter(typeof f==="function"?f:h=>h.kategori===f).slice(0,30)};
+const kart=h=>`<button class="k" data-h="${e(h.id)}"><img src="${e(gorsel(h))}" data-yedek="/img/k_${e(h.id)}.jpg" alt="" loading="lazy"><span><small>${e(tarih(h.tarih))}</small><b>${e(h.baslik)}</b></span></button>`;
+const saat=(d,z)=>d.toLocaleTimeString("tr-TR",{timeZone:z,hour:"2-digit",minute:"2-digit"});
+function macL(l){return (l||[]).filter(m=>+new Date(m.bas)+108e5>Date.now()).sort((a,b)=>new Date(a.bas)-new Date(b.bas)).map(m=>{const d=new Date(m.bas);return `<div class="mk" tabindex="0"><div><b>${e(m.mac)}</b><small>${e(m.tur)} · ${e(m.yer)}</small></div><div class="z"><b>${d.toLocaleDateString("tr-TR",{timeZone:"Europe/Istanbul",day:"numeric",month:"long",weekday:"long"})}</b><small>${m.saatBelli===false?"Saat açıklanacak":`Türkiye ${saat(d,"Europe/Istanbul")} · Avrupa ${saat(d,"Europe/Zurich")}`}</small></div></div>`}).join("")||"<p>Takvim yakında güncellenecek.</p>"}
+function bolum(i){sec=i;$$(".m").forEach((b,j)=>b.classList.toggle("sec",i===j));
+  $("#s").innerHTML=M[i][1]===null?`<h1>Maçlar</h1><div class="ml"><h2>Real Madrid</h2>${macL(window.MACLAR)}<h2>Alperen Şengün · Houston</h2>${macL(window.MACLAR_NBA)}</div>`
+   :H.length?`<h1>${M[i][0]}</h1><div class="iz">${liste(i).map(kart).join("")||"<p>Bu bölümde yakında haber olacak.</p>"}</div>`:`<div class="hata">Haberler yüklenemedi. İnternet bağlantını kontrol et.<br><button class="d" data-y="1" style="width:auto;margin:2rem auto">Tekrar dene</button></div>`;
+  $("#s").scrollTop=0}
+function haber(id){const h=H.find(x=>x.id===id);if(!h)return;sonId=id;const v=yt(h.video);
+  $("#s").innerHTML=`<div class="hb"><div><img src="${e(gorsel(h))}" data-yedek="/img/k_${e(h.id)}.jpg" alt=""><div class="kr">${e(h.fotoKredi||"")}</div>${v?`<button class="d" data-v="${v}">Videoyu izle</button>`:""}<button class="d i" data-g="1">Geri dön</button></div><div class="yz" tabindex="0"><div class="et">${h.iddia?"<em>İDDİA</em>":""}${e(h.kategori)} · ${e(tarih(h.tarih))}</div><h1 style="margin-top:.6rem">${e(h.baslik)}</h1><p class="oz">${e(h.ozet)}</p>${[].concat(h.metin||[]).map(p=>`<p>${e(p)}</p>`).join("")}</div></div>`;
+  $("#s").scrollTop=0;$(".yz").focus()}
+function odak(x){if(!x)return;x.focus({preventScroll:true});const s=$("#s");if(s.contains(x)&&!$(".hb")){const a=x.getBoundingClientRect(),b=s.getBoundingClientRect();s.scrollTo({top:s.scrollTop+a.top-b.top-(b.height-a.height)/2,behavior:"smooth"})}}
+// Geri: haberden listeye, listeden menüye. Menüdeyken "cik" döner, uygulama kapanır.
+window.rbGeri=()=>{if($(".hb")){bolum(sec);odak($(`[data-h="${CSS.escape(sonId)}"]`)||$(".k"));return "ok"}if(!$("#menu").contains(document.activeElement)){odak($$(".m")[sec]);return "ok"}return "cik"};
+function git(y){const o=document.activeElement;if(!o||o===document.body)return odak($$(".m")[sec]);
+  if(o.className==="yz"&&(y==="ArrowDown"||y==="ArrowUp")){o.scrollBy({top:(y==="ArrowDown"?1:-1)*innerHeight*.45});return}
+  const menude=$("#menu").contains(o);if(menude&&y==="ArrowRight")return odak($("#s button,#s [tabindex]"));
+  const a=o.getBoundingClientRect(),ax=a.left+a.width/2,ay=a.top+a.height/2;let en=null,ep=1e9;
+  for(const x of $$("#uyg button,#uyg [tabindex]")){if(x===o)continue;const m=$("#menu").contains(x);if((y==="ArrowUp"||y==="ArrowDown")&&m!==menude)continue;if(m&&!menude)continue;
+    const b=x.getBoundingClientRect(),dx=b.left+b.width/2-ax,dy=b.top+b.height/2-ay;
+    const ok={ArrowRight:b.left>=a.right-9,ArrowLeft:b.right<=a.left+9,ArrowDown:b.top>=a.bottom-9,ArrowUp:b.bottom<=a.top+9}[y];if(!ok)continue;
+    const yatay=y==="ArrowLeft"||y==="ArrowRight";if(yatay&&!$(".hb")&&Math.abs(dy)>a.height/2)continue;
+    const p=yatay?Math.abs(dx)+2*Math.abs(dy):Math.abs(dy)+2*Math.abs(dx);if(p<ep){ep=p;en=x}}
+  if(!en&&y==="ArrowLeft"&&!menude&&!$(".hb"))en=$$(".m")[sec];odak(en)}
+addEventListener("keydown",x=>{if(x.key.startsWith("Arrow")){x.preventDefault();git(x.key)}else if(x.key==="Escape"||x.key==="Backspace"){x.preventDefault();rbGeri()}});
+$("#menu").addEventListener("focusin",x=>{const i=+x.target.dataset.m;if(i!==sec||$(".hb"))bolum(i)});
+document.addEventListener("click",x=>{const t=x.target.closest("button");if(!t)return;const d=t.dataset;
+  if(d.m)odak($("#s button,#s [tabindex]"));else if(d.h)haber(d.h);else if(d.g)rbGeri();else if(d.y)location.reload();
+  else if(d.v){if(window.RealBrosTV)RealBrosTV.video(d.v);else open("https://www.youtube.com/watch?v="+d.v,"_blank")}});
+bolum(0);odak($$(".m")[0]);
+</script></body></html>
