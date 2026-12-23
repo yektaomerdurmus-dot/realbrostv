@@ -1,0 +1,15 @@
+plugins { id "com.android.application" }
+android {
+  namespace "com.realbrostv.tv"
+  compileSdk 36
+  defaultConfig {
+    // Telefonla ayni uygulama (tek Play kaydi), yalniz Android TV / Google TV cihazlarina iner.
+    applicationId "com.realbrostv.app"
+    minSdk 23
+    targetSdk 36
+    versionCode 1000001
+    versionName "1.0-tv"
+  }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+  buildTypes { release { minifyEnabled false } }
+}

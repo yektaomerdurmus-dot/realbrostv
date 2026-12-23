@@ -12,10 +12,10 @@ jobs:
         with: { distribution: temurin, java-version: '17' }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.13' }
-      - run: gradle --no-daemon bundleRelease assembleRelease lintVitalRelease
+      - run: gradle --no-daemon bundleRelease lintVitalRelease
       # Imzasiz paketi ayri dala koyar; site dali (main) degismez.
       - run: |
-          mkdir /tmp/p && cp app/build/outputs/bundle/release/*.aab /tmp/p/ && cd /tmp/p
+          mkdir /tmp/p && cp app/build/outputs/bundle/release/*.aab tv/build/outputs/bundle/release/*.aab /tmp/p/ && cd /tmp/p
           git init -q -b android-paket && git add . 
           git -c user.name=paket -c user.email=paket@users.noreply.github.com commit -qm "Imzasiz paket"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" android-paket
