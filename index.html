@@ -109,6 +109,8 @@ aside .blok{margin-bottom:18px}
 .tvListe a{display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--cizgi);align-items:center}
 .tvListe a:first-child{border-top:0}
 .tvListe img{width:110px;aspect-ratio:16/9;object-fit:cover;border-radius:4px;flex-shrink:0}
+.rbBol{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:4px 0 22px}.rbBol a{background:var(--r);color:var(--y);border:1px solid #C9CEDD;border-radius:6px;padding:12px 14px;min-height:64px;font:600 15px/1.15 'Barlow Condensed',sans-serif;text-decoration:none}.rbBol b{display:block;font-weight:800;font-size:23px;white-space:nowrap}
+@media(max-width:900px){.rbBol{grid-template-columns:repeat(3,1fr)}}@media(max-width:560px){.rbBol{grid-template-columns:1fr 1fr;gap:8px}}
 .tvListe b{font-size:13px;line-height:1.3}
 .aboneKutu{background:var(--kirmizi);color:#fff;border-radius:6px;padding:18px;text-align:center}
 .aboneKutu h4{margin:0 0 6px;font-family:'Barlow Condensed';font-size:26px;text-transform:uppercase}
@@ -140,7 +142,7 @@ aside .blok{margin-bottom:18px}
 </div></footer>
 <script>document.write(`<script src="haberler.js?v=${Date.now()}"><\/script>`)</script>
 <script src="arsiv.js" onerror="window.ARSIV=[]"></script>
-<script>document.write(`<script src="maclar.js?v=${Date.now()}"><\/script>`)</script>
+<script>document.write(`<script src="maclar.js?v=${Date.now()}"><\/script><script src="videolar.js?v=${Date.now()}"><\/script>`)</script>
 <script>
 const H = [...(window.HABERLER || []), ...(window.ARSIV || [])];
 const ay = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
@@ -193,6 +195,8 @@ function oyBant(){
   const yazi=simdi?"Şu an oylar üç kat sayılıyor!":sira?`Oylar üç kat sayılacak: ${tr(sira)}, Türkiye saatiyle 08:00'den itibaren.`:"Son günler! Oylama 20 Ocak sabahı kapanıyor.";
   return `<div class="tvBant" style="margin:0 0 4px"><div><h3>Alperen Şengün'e <span>oy ver</span></h3><p>NBA All-Star 2027. ${yazi} <a href="haber/alperen-sengun-all-star-oylamasi-nasil-oy-verilir.html" style="margin:0;padding:0;background:none;text-decoration:underline;font-weight:600">Nasıl oy verilir?</a></p></div><a href="https://vote.nba.com/" target="_blank" rel="noopener">Oy ver ›</a></div>`;
 }
+// Real Bros bölümlerine yönlendirme (adlar ve renkler videolar.js'ten gelir).
+const bolumler=()=>`<nav class="rbBol" aria-label="Real Bros bölümleri">${(window.VIDEOLAR||[]).map(b=>`<a href="kanal.html#v-${b.k}" style="--r:${b.renk};--y:${b.yazi}">Real Bros <b>${e(b.ad)}</b></a>`).join("")}<a href="#/k/KÖŞE YAZISI" style="--r:#0B1438;--y:#FFFFFF">Real Bros <b>Köşe Yazısı</b></a></nav>`;
 function anasayfa(kat){
   const sirali = [...H].sort((a,b)=> b.tarih.localeCompare(a.tarih));
   if (kat){
@@ -208,13 +212,14 @@ function anasayfa(kat){
   const k = ad => sirali.filter(h => h.kategori === ad && !kul.has(h.id));
   return `<div class="wrap">
   <section class="ust3">${lead(ilk)}<div class="yanKol">${yan.map(kart).join("")}</div></section>
+  ${bolumler()}
   ${oyBant()}
   <div id="kurYeri"></div>
   <section class="ust3" style="padding-top:0"><div class="iki">${bolum("ARDA GÜLER", k("ARDA GÜLER"))}${bolum("NBA", k("NBA"))}${bolum("REAL MADRID", k("REAL MADRID"))}</div>
    <aside><div class="yanSticky" style="margin-top:26px">
     <div class="blok"><div class="blokBas">Arda Güler gündemi</div><div class="liste">${okunan.map(h=>`<a href="haber/${e(h.id)}.html"><b>${e(h.baslik)}</b></a>`).join("")}</div></div>
     <div class="blok"><div class="blokBas">Sıradaki maçlar</div>${siradaki().slice(0,3).map(macSatir).join("")}${siradaki(window.MACLAR_NBA).slice(0,1).map(macSatir).join("")}<a href="#/maclar" class="etiket" style="padding-top:10px">Tüm takvim ›</a></div>
-    <div class="blok"><div class="blokBas">Real Bros TV</div><div class="tvListe">${TV.map(v=>`<a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="" loading="lazy"><b>${e(v.baslik)}</b></a>`).join("")}</div></div>
+    <div class="blok"><div class="blokBas">Real Bros TV</div><div class="tvListe">${(window.VIDEOLAR?[...VIDEOLAR[0].v.slice(0,2),...VIDEOLAR[1].v.slice(0,2)]:TV).map(v=>`<a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="" loading="lazy"><b>${e(v.baslik)}</b></a>`).join("")}</div></div>
     <div class="aboneKutu"><h4>Real Bros ailesine katıl</h4>Her sabah 08:00'de (TR) İspanya basını Türkçe.<br><a href="https://www.youtube.com/@REALBROS07?sub_confirmation=1" target="_blank" rel="noopener">Abone ol</a></div>
    </div></aside></section>
   <div class="tvBant"><img src="img/realbros-logo-160.png" alt="" style="height:90px"><div><h3>Real Bros <span>TV</span></h3><p>Her sabah Türkiye saatiyle 08:00'de İspanya basını Türkçe. Analiz, yorum, canlı yayın.</p></div><a href="https://www.youtube.com/@REALBROS07" target="_blank" rel="noopener">Kanala git ›</a></div>
