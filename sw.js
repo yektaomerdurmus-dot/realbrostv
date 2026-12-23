@@ -1,5 +1,5 @@
 // REAL BRO'S uygulaması: önce internet (haber hep taze), internet yoksa son görülen sayfa.
-const D="rb-v1", TEMEL=["/","/cevrimdisi.html","/haberler.js","/arsiv.js","/maclar.js","/uygulama.js","/uygulama.css","/yazitipi/yazitipi.css","/img/realbros-logo-160.png"];
+const D="rb-v2", TEMEL=["/","/cevrimdisi.html","/haberler.js","/arsiv.js","/maclar.js","/videolar.js","/kanal.html","/uygulama.js","/uygulama.css","/yazitipi/yazitipi.css","/img/realbros-logo-160.png"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(D).then(c=>c.addAll(TEMEL)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==D).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{

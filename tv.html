@@ -35,7 +35,7 @@ h1{font:800 2.6rem/1 'Barlow Condensed';text-transform:uppercase;margin:0 0 1.4r
 .hata{font-size:1.6rem;padding-top:20vh;text-align:center}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body><div id="uyg"><aside><img src="/img/realbros-logo-160.png" alt="REAL BRO'S"><div class="ad"><i>Real Bros</i><br><b>Journal</b></div><div id="menu"></div></aside><main id="s"></main></div>
-<script>document.write(["haberler","arsiv","maclar"].map(f=>`<script src="/${f}.js?v=${Date.now()}"><\/script>`).join(""))</script>
+<script>document.write(["haberler","arsiv","maclar","videolar"].map(f=>`<script src="/${f}.js?v=${Date.now()}"><\/script>`).join(""))</script>
 <script>
 const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
 const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -44,7 +44,7 @@ const yt=u=>(String(u||"").match(/(?:v=|youtu\.be\/|shorts\/|embed\/|live\/)([\w
 const gorsel=h=>h.gorsel||(yt(h.video)?`https://i.ytimg.com/vi/${yt(h.video)}/hqdefault.jpg`:`/img/k_${h.id}.jpg`);
 document.addEventListener("error",x=>{const i=x.target;if(i.tagName==="IMG"){const y=i.dataset.yedek;if(y){delete i.dataset.yedek;i.src=y}else i.style.visibility="hidden"}},true);
 const tarih=d=>new Date(d+"T12:00:00Z").toLocaleDateString("tr-TR",{day:"numeric",month:"long",year:"numeric"});
-const M=[["Manşet",h=>h.kategori!=="NBA"],["Arda Güler","ARDA GÜLER"],["Real Madrid","REAL MADRID"],["NBA · Alperen","NBA"],["Kenan Yıldız","KENAN YILDIZ"],["Köşe Yazısı","KÖŞE YAZISI"],["Hatırladınız mı?","HATIRLADINIZ MI?"],["Maçlar",null]];
+const M=[["Manşet",h=>h.kategori!=="NBA"],["Arda Güler","ARDA GÜLER"],["Real Madrid","REAL MADRID"],["NBA · Alperen","NBA"],["Kenan Yıldız","KENAN YILDIZ"],["Köşe Yazısı","KÖŞE YAZISI"],["Hatırladınız mı?","HATIRLADINIZ MI?"],["Maçlar",null],["Videolar","video"]];
 let sec=0,sonId=null;
 $("#menu").innerHTML=M.map((m,i)=>`<button class="m" data-m="${i}" style="display:block;width:100%">${m[0]}</button>`).join("");
 const liste=i=>{const f=M[i][1];return H.filter(typeof f==="function"?f:h=>h.kategori===f).slice(0,30)};
@@ -52,7 +52,7 @@ const kart=h=>`<button class="k" data-h="${e(h.id)}"><img src="${e(gorsel(h))}" 
 const saat=(d,z)=>d.toLocaleTimeString("tr-TR",{timeZone:z,hour:"2-digit",minute:"2-digit"});
 function macL(l){return (l||[]).filter(m=>+new Date(m.bas)+108e5>Date.now()).sort((a,b)=>new Date(a.bas)-new Date(b.bas)).map(m=>{const d=new Date(m.bas);return `<div class="mk" tabindex="0"><div><b>${e(m.mac)}</b><small>${e(m.tur)} · ${e(m.yer)}</small></div><div class="z"><b>${d.toLocaleDateString("tr-TR",{timeZone:"Europe/Istanbul",day:"numeric",month:"long",weekday:"long"})}</b><small>${m.saatBelli===false?"Saat açıklanacak":`Türkiye ${saat(d,"Europe/Istanbul")} · Avrupa ${saat(d,"Europe/Zurich")}`}</small></div></div>`}).join("")||"<p>Takvim yakında güncellenecek.</p>"}
 function bolum(i){sec=i;$$(".m").forEach((b,j)=>b.classList.toggle("sec",i===j));
-  $("#s").innerHTML=M[i][1]===null?`<h1>Maçlar</h1><div class="ml"><h2>Real Madrid</h2>${macL(window.MACLAR)}<h2>Alperen Şengün · Houston</h2>${macL(window.MACLAR_NBA)}</div>`
+  $("#s").innerHTML=M[i][1]==="video"?`<h1>Real Bros TV</h1><div class="ml">${(window.VIDEOLAR||[]).filter(b=>b.v.length).map(b=>`<h2 style="color:${b.renk==="#2F4BB8"?"#8FA4FF":b.renk==="#E30A17"?"#FF5A64":b.renk}">Real Bros ${e(b.ad)}</h2><div class="iz" style="padding-bottom:.6rem">${b.v.slice(0,6).map(v=>`<button class="k" data-v="${v.id}"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy"><span><small>${e(v.sure||"Short")}</small><b>${e(v.baslik)}</b></span></button>`).join("")}</div>`).join("")}</div>`:M[i][1]===null?`<h1>Maçlar</h1><div class="ml"><h2>Real Madrid</h2>${macL(window.MACLAR)}<h2>Alperen Şengün · Houston</h2>${macL(window.MACLAR_NBA)}</div>`
    :H.length?`<h1>${M[i][0]}</h1><div class="iz">${liste(i).map(kart).join("")||"<p>Bu bölümde yakında haber olacak.</p>"}</div>`:`<div class="hata">Haberler yüklenemedi. İnternet bağlantını kontrol et.<br><button class="d" data-y="1" style="width:auto;margin:2rem auto">Tekrar dene</button></div>`;
   $("#s").scrollTop=0}
 function haber(id){const h=H.find(x=>x.id===id);if(!h)return;sonId=id;const v=yt(h.video);

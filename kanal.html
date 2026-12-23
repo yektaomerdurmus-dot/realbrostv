@@ -15,6 +15,23 @@
 body{margin:0;background:#080C1F}
 a{color:#FFFFFF}a:hover{color:#2EC4C6}
 @media(max-width:560px){nav:not(.altMenu),section,section>div,footer>div{padding-left:18px!important;padding-right:18px!important}section{padding-top:44px!important;padding-bottom:44px!important}section>div{padding-top:0!important;padding-bottom:0!important}section:not([id])>div>div,section section{padding-left:0}}
+/* Video bölümleri: Real Bros Gündem, Analiz, NBA, Short, Canlı Yayın */
+.vBas{margin:0;font:800 clamp(36px,5vw,52px)/1 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.vSec{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.vSec button,.vSec a{box-sizing:border-box;min-height:46px;display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border-radius:8px;border:2px solid #252D57;background:#141B3A;color:#fff;font:800 19px 'Barlow Condensed',sans-serif;cursor:pointer;text-decoration:none}
+.vSec i{width:12px;height:12px;border-radius:3px;background:var(--r)}
+.vSec button[aria-pressed=true]{background:var(--r);color:var(--y);border-color:var(--r)}.vSec button[aria-pressed=true] i{background:var(--y)}
+.vB{margin-top:44px}.vB:first-child{margin-top:0}
+.vUst{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-bottom:18px}
+.vAd{background:var(--r);color:var(--y);font:800 28px/1 'Barlow Condensed',sans-serif;padding:9px 14px;border-radius:6px}
+.vUst p{margin:0;color:#C9CEE6;font-size:15px;flex:1 1 200px}.vUst a{color:#2EC4C6;font-weight:600;font-size:15px;padding:10px 0}
+.vIz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.vIz.dik{grid-template-columns:repeat(4,minmax(0,1fr))}
+.vK{display:block;background:#141B3A;border-radius:10px;overflow:hidden;text-decoration:none;color:#fff;border-top:4px solid var(--r)}
+.vK div{position:relative}.vK img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#0B1438}.dik .vK img{aspect-ratio:9/14}
+.vK span{position:absolute;right:8px;bottom:8px;background:#080C1F;color:#fff;font-size:12px;font-weight:600;padding:3px 7px;border-radius:4px}
+.vK b{display:block;padding:12px 14px 16px;font:600 19px/1.2 'Barlow Condensed',sans-serif}
+.vK:hover,.vK:focus-visible{background:#1D2650}
+@media(max-width:760px){.vSec{display:grid;grid-template-columns:1fr 1fr;gap:8px}.vSec button,.vSec a{padding:8px 10px;font-size:17px;gap:7px}.vIz{grid-template-columns:minmax(0,1fr)}.vIz.dik{grid-template-columns:repeat(2,minmax(0,1fr))}.vIz:not(.dik) .vK{display:grid;grid-template-columns:42% 1fr;align-items:center;border-top:0;border-left:4px solid var(--r)}.vIz:not(.dik) .vK b{font-size:17px;padding:8px 12px}}
 </style>
 </head>
 <body>
@@ -60,37 +77,11 @@ a{color:#FFFFFF}a:hover{color:#2EC4C6}
 <!-- NE YAPIYORUZ -->
 <section id="videolar" style="background: #0E1430; border-top: 1px solid #1E2547; border-bottom: 1px solid #1E2547">
 <div style="max-width: 1240px; margin: 0 auto; padding: 80px 32px; display: flex; flex-direction: column; gap: 40px">
-<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 52px; text-transform: uppercase">Kanalda neler var</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
-<div style="background: #141B3A; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 2px; color: #2EC4C6">HER SABAH</div>
-<h3 style="margin: 0; font-size: 22px">Günün haberleri</h3>
-<p style="margin: 0; color: #C9CEE6; line-height: 1.55; font-size: 15px">Marca, AS ve İspanyol basınından orijinal haberler, Türkçe çevirisiyle.</p>
+<div>
+<h2 class="vBas">Ne izlemek istersin?</h2>
+<div class="vSec" id="vSec" role="group" aria-label="Video bölümleri"></div>
 </div>
-<div style="background: #141B3A; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 2px; color: #14A6B8">REAL BROS ANALİZ</div>
-<h3 style="margin: 0; font-size: 22px">Kimsenin görmediği detay</h3>
-<p style="margin: 0; color: #C9CEE6; line-height: 1.55; font-size: 15px">Maçları sahadan gelen bir göz okuyor: taktik, pozisyon, istatistik.</p>
-</div>
-<div style="background: #141B3A; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 2px; color: #E8414C">MAÇ GÜNÜ</div>
-<h3 style="margin: 0; font-size: 22px">Canlı anlatım</h3>
-<p style="margin: 0; color: #C9CEE6; line-height: 1.55; font-size: 15px">Maç boyunca canlı yayın, düdükten sonra maç sonu analiz. Sohbete siz de katılın.</p>
-</div>
-<div style="background: #141B3A; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 2px; color: #4F8BFF">REAL BROS SHORT</div>
-<h3 style="margin: 0; font-size: 22px">Arda'nın anları</h3>
-<p style="margin: 0; color: #C9CEE6; line-height: 1.55; font-size: 15px">Gol, asist ve günün en çok konuşulan sözleri, kısa ve hızlı.</p>
-</div>
-</div>
-
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; padding-top: 24px">
-<h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 40px; text-transform: uppercase">Son videolar</h2>
-<a href="https://www.youtube.com/@REALBROS07/videos" style="font-weight: 600; font-size: 16px; color: #2EC4C6">Tümünü YouTube'da gör →</a>
-</div>
-<div style="width: 100%; aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; background: #141B3A; border: 2px solid #252D57">
-<iframe src="https://www.youtube.com/embed/videoseries?list=UUpGt9s3TsL4IZqY46GinDiA" title="REAL BRO'S son videolar" style="width: 100%; height: 100%; border: 0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-</div>
+<div id="vBol"></div>
 </div>
 </section>
 
@@ -162,6 +153,27 @@ a{color:#FFFFFF}a:hover{color:#2EC4C6}
 <div style="text-align: center; color: #9AA3C7; font-size: 13px; padding: 0 32px 28px">© 2026 REAL BRO'S · realbrostv.com</div>
 </footer>
 </div>
+<script>document.write(["videolar","haberler"].map(f=>`<script src="/${f}.js?v=${Date.now()}"><\/script>`).join(""))</script>
+<script>
+(()=>{
+const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const V=window.VIDEOLAR||[], sec=document.getElementById("vSec"), bol=document.getElementById("vBol");
+const kart=(b,v)=>`<a class="vK" href="https://www.youtube.com/${b.dik?"shorts/":"watch?v="}${v.id}" target="_blank" rel="noopener"><div><img src="https://i.ytimg.com/vi/${v.id}/${b.dik?"oardefault":"hqdefault"}.jpg" data-y="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy">${v.sure?`<span>${v.sure}</span>`:""}</div><b>${e(v.baslik)}</b></a>`;
+const haber=h=>`<a class="vK" href="/haber/${e(h.id)}.html"><div><img src="/img/k_${e(h.id)}.jpg" alt="" loading="lazy"></div><b>${e(h.baslik)}</b></a>`;
+document.addEventListener("error",x=>{const i=x.target;if(i.tagName==="IMG"&&i.dataset.y){const y=i.dataset.y;delete i.dataset.y;i.src=y}},true);
+function ciz(k){
+  sec.innerHTML=`<button data-k="" aria-pressed="${!k}" style="--r:#fff;--y:#080C1F">Hepsi</button>`+V.map(b=>`<button data-k="${b.k}" aria-pressed="${k===b.k}" style="--r:${b.renk};--y:${b.yazi}"><i></i>Real Bros ${e(b.ad)}</button>`).join("")+`<a href="/">Real Bros <span style="color:#FF5A64">Journal</span></a>`;
+  bol.innerHTML=V.filter(b=>!k||b.k===k).map(b=>{
+    const bos=!b.v.length, n=k?99:b.dik?4:3;
+    const ic=bos?(window.HABERLER||[]).filter(h=>h.kategori==="NBA").slice(0,n).map(haber).join(""):b.v.slice(0,n).map(v=>kart(b,v)).join("");
+    return `<div class="vB" style="--r:${b.renk};--y:${b.yazi}"><div class="vUst"><h3 class="vAd" style="margin:0">Real Bros ${e(b.ad)}</h3><p>${e(b.alt)}${bos?". Videolar yakında, şimdilik haberler burada.":""}</p><a href="${b.tum}"${b.tum[0]==="/"?"":' target="_blank" rel="noopener"'}>${bos?"Tüm NBA haberleri":"Tümünü YouTube'da gör"} ›</a></div><div class="vIz${b.dik?" dik":""}">${ic}</div></div>`}).join("");
+}
+const oku=()=>{const m=location.hash.match(/^#v-(\w+)$/);return m&&V.some(b=>b.k===m[1])?m[1]:""};
+sec.addEventListener("click",x=>{const b=x.target.closest("button");if(!b)return;const k=b.dataset.k;history.replaceState(null,"",k?"#v-"+k:location.pathname);ciz(k);sec.querySelector(`[data-k="${k}"]`).focus()});
+addEventListener("hashchange",()=>ciz(oku()));
+ciz(oku()); if(oku()) document.getElementById("videolar").scrollIntoView();
+})();
+</script>
 <script src="/uygulama.js"></script>
 </body>
 </html>
