@@ -6,6 +6,72 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "arda-guler-21-net-firsat-ronaldo-rekoru",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-23",
+    "baslik": "Arda Güler 21 net gol fırsatı yarattı, Cristiano Ronaldo'nun 20'sini geçti",
+    "ozet": "Arda bu sezon LaLiga'da 21 net gol fırsatı hazırladı. Ronaldo 2010-11 sezonunun tamamında 20'de kalmıştı. Üstelik ligde daha 17. hafta bitti.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, bu rakama iyi bakın: Arda Güler bu sezon LaLiga'da takım arkadaşlarına 21 net gol fırsatı hazırladı. Hürriyet'in haberine göre bu, 2000'li yıllarda bir Real Madrid oyuncusunun tek lig sezonunda ulaştığı en yüksek sayı.",
+      "Eski rekor Cristiano Ronaldo'daydı: 2010-11 sezonunda 20 net fırsat. Ronaldo 2014-15'te de 19 yapmıştı. Arda ikisini de 17. haftada geçti, sezonun yarısı daha duruyor.",
+      "Deportivo maçında üç net fırsat daha yarattı, Mbappé'nin ikinci golünün asistini de yaptı. Arda'nın ligde 5 golü ve 9 asisti var. Bütün kulvarlarda 6 gol, 13 asist.",
+      "Dürüst olalım: Bu, gol rekoru değil, pozisyon hazırlama rekoru. Haberler rakamın hangi veri şirketinden geldiğini de yazmıyor.",
+      "Real Bros notu: 21 net fırsat, 9 asist. Yani Arda topu koyuyor, gerisi bitirene kalıyor. Bu adam kenara değil, oyunun ortasına yazılır."
+    ],
+    "kaynak": {
+      "ad": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/sporarena/arda-guler-cristiano-ronaldoyu-gecti-43421329"
+    },
+    "kaynak2": {
+      "ad": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/realmadrid/2026/12/22/arda-guler-tarih-yazdi"
+    },
+    "video": ""
+  },
+  {
+    "id": "real-madrid-ocak-transfer-yok-endrick-kaliyor",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-23",
+    "baslik": "Real Madrid ocakta kapıyı kapattı: Gelen yok, giden yok",
+    "ozet": "El Debate'e göre Real Madrid kış transfer döneminde ne oyuncu alacak ne satacak. Ayrılmak isteyen Endrick'e de kulüp \"hayır\" dedi.",
+    "yazar": "Real Bros",
+    "metin": [
+      "El Debate'in bugünkü haberine göre Real Madrid ocak ayında transfer yapmayacak. Kadro sezon sonuna kadar Mourinho'nun elinde böyle kalacak.",
+      "En çok konuşulan isim Endrick. Habere göre ayrılmak istediğini açıkça söyledi, Milan'ın 80 milyon euro önerdiği yazılıyor. Kulübün aralık başındaki cevabı ise net: Kalıyorsun.",
+      "Raúl Asencio şubata kadar sakat, o da kalıp kendini göstermek istiyor. Rodrygo'nun sözleşmesi 2028'e kadar. Onun geleceği de en erken yazın konuşulacak.",
+      "Kulüpten resmî bir açıklama yok, haber gazetenin kendi bilgisi. O yüzden iddia diye yazıyoruz.",
+      "Real Bros notu: Kadro kalabalık, Arda'nın bölgesinde de rekabet çok. Rodrygo dönünce daha da artacak. Ama yeri isim değil saha belirlesin, Arda'nın rakamları ortada."
+    ],
+    "kaynak": {
+      "ad": "El Debate",
+      "url": "https://www.eldebate.com/deportes/futbol/20261223/portazo-real-madrid-mercado-invierno-mourinho-frena-fichajes-bloquea-salidas_494517.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "jj-gabriel-real-madrid-manchester-united-iddia",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-23",
+    "baslik": "Real Madrid, Manchester United altyapısından J.J. Gabriel'i almaya yakın",
+    "ozet": "Gazeteci Mario Cortegana'ya göre Real Madrid, 16 yaşındaki J.J. Gabriel için zorunlu bedelin üç katından fazlasını ödeyecek. Resmî açıklama henüz yok.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Defensa Central'in aktardığına göre gazeteci Mario Cortegana, Real Madrid'in J.J. Gabriel transferini yakında bitireceğini söylüyor. Gabriel 16 yaşında ve Manchester United altyapısında yetişti.",
+      "İşin ilginç yanı para. Kurallara göre ödenmesi gereken yetiştirme bedeli yaklaşık 300 bin sterlin. Real Madrid'in ise 1 milyon eurodan fazla vermesi bekleniyor.",
+      "Cortegana'ya göre sebep basit: Kulüp, United ile arasını iyi tutmak ve hukuki bir kavgaya girmemek istiyor.",
+      "İki kulüpten de resmî açıklama gelmedi. Sözleşme süresi ve ne zaman geleceği de belli değil.",
+      "Real Bros notu: Genç yeteneğe yatırım güzel iş. Ama 16 yaşındaki bir oyuncuya hemen yıldız yükü bindirmeyelim. Arda'da gördük, sabır meyvesini veriyor."
+    ],
+    "kaynak": {
+      "ad": "Defensa Central",
+      "url": "https://defensacentral.com/actualidad/mario-cortegana-anuncia-madrid-va-pagar-mas-triple-ley-obliga-por-fichar-jj-gabriel_348374_102.html"
+    },
+    "video": ""
+  },
+  {
     "id": "alperen-sengun-all-star-oylamasi-nasil-oy-verilir",
     "kategori": "NBA",
     "tarih": "2026-12-22",
