@@ -1,7 +1,7 @@
 name: Android paketi
 on:
   push: { branches: [android-uygulama] }
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
   paket:
     runs-on: ubuntu-latest
@@ -13,10 +13,9 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.13' }
       - run: gradle --no-daemon bundleRelease assembleRelease lintVitalRelease
-      - uses: actions/upload-artifact@v4
-        with:
-          name: imzasiz-paket
-          path: |
-            app/build/outputs/bundle/release/*.aab
-            app/build/outputs/apk/release/*.apk
-          retention-days: 7
+      # Imzasiz paketi ayri dala koyar; site dali (main) degismez.
+      - run: |
+          mkdir /tmp/p && cp app/build/outputs/bundle/release/*.aab /tmp/p/ && cd /tmp/p
+          git init -q -b android-paket && git add . 
+          git -c user.name=paket -c user.email=paket@users.noreply.github.com commit -qm "Imzasiz paket"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" android-paket
