@@ -20,3 +20,7 @@
 .dilBar .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:4px;padding-bottom:4px}
 .dilBar a{flex:none;color:#C9D1EE;font:600 14px/1.2 Inter,system-ui,sans-serif;letter-spacing:0;text-transform:none;padding:9px 10px;border:0;border-radius:4px}
 .dilBar a:hover,.dilBar a.aktif{color:#fff;background:#14307A;border:0}
+/* "Real Bros TV ailesi büyüyor" şeridi */
+.aileBant{background:#0E8597;color:#fff}
+.aileBant .wrap{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;padding-top:9px;padding-bottom:9px}
+.aileBant b{font:800 22px/1.2 'Barlow Condensed',CairoAr,sans-serif}.aileBant span{font-size:14px;font-weight:600}
