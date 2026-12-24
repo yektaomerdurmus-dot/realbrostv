@@ -50,6 +50,34 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "alperen-sengun-27-sayi-philadelphia-houston-124-97",
+    "kategori": "NBA",
+    "tarih": "2026-12-24",
+    "baslik": "Alperen Şengün'den 27 sayı, 11 ribaund, 7 asist: Houston, Philadelphia'yı 124-97 dağıttı",
+    "ozet": "Milli yıldızımız deplasmanda yine sahnedeydi. Houston üçüncü çeyreği 30 sayı önde bitirdi, son çeyrek formaliteye döndü.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, güne güzel haberle başlıyoruz. Houston Rockets, Philadelphia 76ers'ı deplasmanda 124-97 yendi. Alperen Şengün 27 sayı, 11 ribaund ve 7 asistle oynadı. Helal olsun.",
+      "Maç ikinci çeyreğin sonunda koptu. Houston devrenin son 61 saniyesinde 8-0'lık seri yaptı ve soyunma odasına 65-47 önde gitti. Üçüncü çeyrek bittiğinde tabela 97-67'ydi, yani 30 sayı fark.",
+      "Alperen bu sefer yalnız kalmadı: Kevin Durant 26, Amen Thompson 20, Marcus Smart 16 sayı attı. Houston 33 üçlüğün 17'sini soktu. Philadelphia'da Joel Embiid ve LeBron James sakattı, onu da söyleyelim.",
+      "Real Bros notu: Toronto'da 16 sayılık farkı eriten takım, bu sefer farkı aldı ve bırakmadı. Alperen oynuyor, arkadaşları da sokuyor. Biz bunu istiyorduk. Yarın da sıra bizde: 25 Aralık'ta All-Star oyları üç kat sayılıyor. Türkiye'de sabah 08:00'de, İsviçre'de 06:00'da başlıyor.",
+      "Sıradaki maç evinde, Oklahoma City Thunder'a karşı. 27 Aralık Pazar, Türkiye saatiyle 23:30, İsviçre saatiyle 21:30."
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "ESPN",
+      "url": "https://www.espn.com/nba/recap?gameId=401910179"
+    },
+    "kaynak2": {
+      "ad": "The Sports Leader",
+      "url": "https://www.thesportsleader.com/2026/12/23/alperen-sengun-rockets-prolong-76ers-losing-skid/"
+    },
+    "video": ""
+  },
+  {
     "id": "arda-guler-21-net-firsat-ronaldo-rekoru",
     "kategori": "ARDA GÜLER",
     "tarih": "2026-12-23",
