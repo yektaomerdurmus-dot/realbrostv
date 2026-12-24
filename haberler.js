@@ -30,6 +30,77 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "kenan-yildiz-psg-iddia-bologna-donus",
+    "kategori": "KENAN YILDIZ",
+    "iddia": true,
+    "tarih": "2026-12-24",
+    "baslik": "Kenan Yıldız için PSG iddiası: Listeye aldılar, resmî görüşme yok",
+    "ozet": "İtalyan gazeteci Matteo Moretto'ya göre Paris, Kenan'ı izliyor. Kenan ise gribi atlattıktan sonra 3 Ocak'ta Bologna karşısında dönmeye hazırlanıyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Kenan Yıldız'ın adı bu sefer Paris Saint-Germain ile geçiyor. İtalyan gazeteci Matteo Moretto'ya göre PSG, Kvaratskhelia ve Doué'nin sakatlıkları yüzünden Kenan'ı listesine aldı ve sağlık durumunu soruyor.",
+      "Altını çizelim, bu bir iddia. Resmî bir görüşme yok. Moretto, PSG'nin ocak ayı için bastırmadığını, önce Kenan'ı izleyip sonra karar vereceğini söylüyor. Hoca Luis Enrique de aceleyle transfer yapmayacaklarını söylemişti.",
+      "Kenan'ın önce sağlığı önemli. Uzun sakatlıktan 14 Aralık'taki Monza maçında dönmüştü, ardından grip oldu ve Roma deplasmanını kaçırdı. İtalyan basınına göre 3 Ocak'taki Bologna maçının kadrosunda olması bekleniyor.",
+      "Real Bros notu: PSG kimi istediğini biliyor. Ama Kenan'ın şu an ihtiyacı olan şey transfer dedikodusu değil, üst üste maç oynamak. Geçmiş olsun Kenan, o güzel futbolunu özledik."
+    ],
+    "kaynak": {
+      "ad": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/italyaseriea/2026/12/24/dunya-devi-kenan-yildizi-istiyor-italyan-gazeteci-duyurdu"
+    },
+    "kaynak2": {
+      "ad": "CalcioMercato.it",
+      "url": "https://www.calciomercato.it/2026/12/21/juve-aggiornamenti-importanti-su-yildiz-quando-torna-in-campo/"
+    },
+    "video": ""
+  },
+  {
+    "id": "olise-haaland-real-madrid-2027-vinicius-iddia",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-24",
+    "baslik": "Olise mi, Haaland mı? Defensa Central: Vinícius gitmeden ikisi de yok",
+    "ozet": "İspanyol basınına göre Real Madrid 2027 yazı için iki dev ismi konuşuyor. Kilit nokta Vinícius'un geleceği.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Madrid'de 2027 yazının transfer dosyası şimdiden açıldı. İki isim konuşuluyor: Michael Olise ve Erling Haaland.",
+      "Defensa Central'a göre Florentino Pérez bu iki isimden birini ancak Vinícius ayrılırsa düşünecek. Kulüp, Vinícius takımdayken onunki kadar büyük bir maaş daha vermek istemiyor.",
+      "Gazeteci Carlos Carpio'ya dayandırılan bir başka iddiaya göre Madrid, Olise'yi çok beğense de önceliği Haaland'a veriyor. Ama maaşıyla birlikte toplam maliyetin 310 milyon euroyu geçebileceği yazılıyor.",
+      "Real Bros notu: İkisi de iddia, imza yok. Bizim asıl sorumuz şu: Kim gelirse gelsin, Arda Güler'e pası verecek adam mı, yoksa topu ondan alacak adam mı? Sizce Olise mi, Haaland mı?"
+    ],
+    "kaynak": {
+      "ad": "Defensa Central",
+      "url": "https://defensacentral.com/real-madrid-noticias/florentino-perez-solo-contempla-fichar-haaland-olise-si-sale-vinicius_348267_102.html"
+    },
+    "kaynak2": {
+      "ad": "Madrid Universal / Yahoo Sports",
+      "url": "https://sports.yahoo.com/soccer/articles/real-madrid-prefer-move-man-174600409.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "cristiano-ronaldo-992-gol-bin-gole-8-kaldi",
+    "kategori": "HATIRLADINIZ MI?",
+    "tarih": "2026-12-24",
+    "baslik": "Cristiano Ronaldo 992. golünü attı: Bin gole 8 kaldı",
+    "ozet": "Al-Nassr ile Suudi Süper Kupası'nı kaldırdı, finalde penaltıdan bir gol attı. Madrid'in efsanesi tarihe yürüyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Cristiano Ronaldo durmuyor. 23 Aralık'ta Kuveyt'te oynanan Suudi Süper Kupası finalinde Al-Nassr, Al-Ahli'yi yendi. Ronaldo da 72. dakikada penaltıdan golünü attı.",
+      "Bu gol kariyerinin 992. golü oldu. Yani bin gole sadece 8 kaldı. 17 Aralık'ta da Al Fayha'ya iki gol atmıştı.",
+      "Hatırladınız mı? Bu adam Real Madrid'de 9 sezonda 450 gol attı, dört Şampiyonlar Ligi kazandı. Beş yılda dört kupa, üçü üst üste. Madrid'in en altın dönemlerinden biriydi.",
+      "Real Bros notu: Efsane başka formayla da olsa efsanedir. Bininci gol geldiği gün Bernabéu'da da alkışlanır. Biz de o günü bekliyoruz."
+    ],
+    "kaynak": {
+      "ad": "Pulse Sports",
+      "url": "https://www.pulse.ng/story/ronaldo-992-goal-al-nassr-saudi-super-cup-win-2026122319173349444"
+    },
+    "kaynak2": {
+      "ad": "The National",
+      "url": "https://www.thenationalnews.com/sport/2026/12/17/cristiano-ronaldo-into-the-990s-al-nassr-star-hits-home-straight-in-race-to-1000-goals/"
+    },
+    "video": ""
+  },
+  {
     "id": "real-madrid-sampiyonlar-ligi-22-gol-arsenal",
     "kategori": "REAL MADRID",
     "tarih": "2026-12-24",

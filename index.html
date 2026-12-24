@@ -111,6 +111,7 @@ aside .blok{margin-bottom:18px}
 .tvListe a:first-child{border-top:0}
 .tvListe img{width:110px;aspect-ratio:16/9;object-fit:cover;border-radius:4px;flex-shrink:0}
 .rbBol{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:4px 0 22px}.rbBol a{background:var(--r);color:var(--y);border:1px solid #C9CEDD;border-radius:6px;padding:12px 14px;min-height:64px;font:600 15px/1.15 'Barlow Condensed',sans-serif;text-decoration:none}.rbBol b{display:block;font-weight:800;font-size:23px;white-space:nowrap}
+.yildiz{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 20px;padding-bottom:2px}.yildiz a{flex:1 0 auto;text-align:center;background:#fff;color:#0B1438;border:1px solid #C9CEDD;border-bottom:4px solid #14A6B8;border-radius:6px;padding:10px 16px;font:700 19px/1.2 'Barlow Condensed',sans-serif;text-decoration:none;white-space:nowrap}.yildiz a:hover,.yildiz a.aktif{background:#0B1438;color:#fff;border-bottom-color:#E30A17}
 @media(max-width:900px){.rbBol{grid-template-columns:repeat(3,1fr)}}@media(max-width:560px){.rbBol{grid-template-columns:1fr 1fr;gap:8px}}
 .tvListe b{font-size:13px;line-height:1.3}
 .aboneKutu{background:var(--kirmizi);color:#fff;border-radius:6px;padding:18px;text-align:center}
@@ -200,6 +201,17 @@ function oyBant(){
 }
 // Real Bros bölümlerine yönlendirme (adlar ve renkler videolar.js'ten gelir).
 const bolumler=()=>`<nav class="rbBol" aria-label="Real Bros bölümleri">${(window.VIDEOLAR||[]).map(b=>`<a href="kanal.html#v-${b.k}" style="--r:${b.renk};--y:${b.yazi}">Real Bros <b>${e(b.ad)}</b></a>`).join("")}<a href="#/k/KÖŞE YAZISI" style="--r:#0B1438;--y:#FFFFFF">Real Bros <b>Köşe Yazısı</b></a></nav>`;
+// Yıldızlar: adı geçen haberler kendiliğinden bu sayfalara düşer. Yeni isim = bu listeye bir satır.
+const YILDIZ=[["Arda Güler",/Arda/],["Kenan Yıldız",/Kenan/],["Alperen Şengün",/Alperen/],["Mbappé",/Mbapp/],["Bellingham",/Bellingham/],["Vini Jr.",/Vin[ií]/],["Mourinho",/Mourinho/],["Ronaldo",/Cristiano|Ronaldo/],["Transfer",/[Tt]ransfer(?!markt)|Olise|Haaland/]];
+const YAB=a=>/Mbapp|Belling|Vini|Mourin/.test(a)?' lang="es"':""; // Türkçe büyük harf İ olmasın
+const yildizlar=ad=>`<nav class="yildiz" aria-label="Oyuncular ve hoca">${YILDIZ.map(([a])=>`<a href="#/y/${e(a)}"${YAB(a)}${a===ad?' class="aktif" aria-current="page"':""}>${e(a)}</a>`).join("")}</nav>`;
+function yildizSayfa(ad){
+  const y=YILDIZ.find(x=>x[0]===ad); if(!y) return anasayfa("");
+  const s=[...H].sort((a,b)=>b.tarih.localeCompare(a.tarih)), l=s.filter(h=>y[1].test(h.baslik+" "+h.ozet));
+  if(l.length<4) l.push(...s.filter(h=>!l.includes(h)&&y[1].test((h.metin||[]).join(" "))).slice(0,4-l.length));
+  const nba=ad==="Alperen Şengün";
+  return `<div class="wrap"><div style="margin-top:22px">${yildizlar(ad)}</div>${nba?oyBant()+nbaMaclar(3):""}<div class="bolum"><span${YAB(ad)}>${e(ad)}</span></div><div class="izgara">${l.map(kart).join("")||"Bu bölümde yakında haber olacak."}</div></div>`;
+}
 function anasayfa(kat){
   const sirali = [...H].sort((a,b)=> b.tarih.localeCompare(a.tarih));
   if (kat){
@@ -215,7 +227,7 @@ function anasayfa(kat){
   const k = ad => sirali.filter(h => h.kategori === ad && !kul.has(h.id));
   return `<div class="wrap">
   <section class="ust3">${lead(ilk)}<div class="yanKol">${yan.map(kart).join("")}</div></section>
-  ${bolumler()}
+  ${yildizlar()}${bolumler()}
   ${oyBant()}
   <div id="kurYeri"></div>
   <section class="ust3" style="padding-top:0"><div class="iki">${bolum("ARDA GÜLER", k("ARDA GÜLER"))}${bolum("NBA", k("NBA"))}${bolum("REAL MADRID", k("REAL MADRID"))}</div>
@@ -261,6 +273,7 @@ function yonlendir(){
   let kat = "";
   if (yol.startsWith("/haber/")) s.innerHTML = makale(H.find(h => h.id === yol.slice(7)));
   else if (yol === "/maclar") { kat = "maclar"; document.title = "Maç takvimi – Real Bros Journal"; s.innerHTML = maclar(); }
+  else if (yol.startsWith("/y/")) { kat = yol; document.title = yol.slice(3) + " haberleri – Real Bros Journal"; s.innerHTML = yildizSayfa(yol.slice(3)); }
   else { kat = yol.startsWith("/k/") ? yol.slice(3) : ""; document.title = "Real Bros Journal – Real Madrid ve Arda Güler"; s.innerHTML = anasayfa(kat); }
   document.querySelectorAll("#menu a[data-k]").forEach(a => a.classList.toggle("aktif", !yol.startsWith("/haber/") && a.dataset.k === kat));
   window.rbKurKutu && rbKurKutu();
