@@ -26,14 +26,14 @@ exports.uret=(kok,H,css,gorsel)=>{
 ${exports.hreflang(id)}
 <meta property="og:type" content="${id?"article":"website"}"><meta property="og:site_name" content="Real Bros Journal"><meta property="og:title" content="${e(baslik)}"><meta property="og:description" content="${e(ozet)}"><meta property="og:image" content="${e(img)}"><meta property="og:url" content="${SITE}${yol(d,id)}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/realbros-logo-160.png"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0B1438"><link rel="apple-touch-icon" href="/uygulama/ikon-180.png">
-<link href="/yazitipi/yazitipi.css" rel="stylesheet"><link href="/uygulama.css?v=2412" rel="stylesheet">${ek}
+<link href="/yazitipi/yazitipi.css" rel="stylesheet"><link href="/uygulama.css?v=2413" rel="stylesheet">${ek}
 <style>${css}</style><link href="/diller/diller.css?v=2412" rel="stylesheet"></head><body>
 <div class="ust"><div class="wrap"><span>${e(u.slogan)}</span></div></div>${exports.dilBar(d,id)}
 <header class="mast"><div class="wrap"><a href="/${d}/" class="logo"><img class="amblem" src="/img/realbros-logo-320.png" alt="REAL BRO'S logo"><div><b class="cond" dir="ltr"><span class="altin">Real Bros</span> <span class="kirmizi">Journal</span></b><small>${e(u.nabiz)}</small></div></a></div></header>
 <div class="menuBar"><div class="wrap"><nav><a href="/${d}/">${e(u.manset)}</a><a href="/${d}/#haberler">${e(u.gundem)}</a><a href="/${d}/#maclar">${e(u.maclar)}</a><a class="abone" href="https://www.youtube.com/@REALBROS07">YouTube</a></nav></div></div>
 ${ic}
 <footer><div class="wrap"><div><div class="slogan">${e(u.alt1)}</div>${e(u.alt2)}</div><div>${e(u.derleyen)}: <b>REAL BRO'S</b><br>© 2026 ${e(u.hak)}<br><a href="/gizlilik.html" style="text-decoration:underline">${e(u.gizlilik)}</a></div></div></footer>
-<script src="/uygulama.js?v=2412"></script></body></html>`;
+<script src="/uygulama.js?v=2413"></script></body></html>`;
     const kart=(h,s="kart",b="h3")=>{const [bas,oz]=C[h.id][d];return `<a class="${s}" href="${yol(d,h.id)}"><img src="${e(gorsel(h))}" alt=""><div class="ic">${etiket(h)}<${b}>${e(bas)}</${b}>${s==="lead"?`<p>${e(oz)}</p>`:""}${meta(h)}</div></a>`};
     const klasor=path.join(kok,d,"haber");fs.mkdirSync(klasor,{recursive:true});
     const cev={"Deplasman":u.dep,"Kral Kupası":u.kupa,"Şampiyonlar Ligi":u.sl};

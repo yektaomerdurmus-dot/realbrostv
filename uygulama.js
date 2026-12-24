@@ -26,4 +26,17 @@ window.rbKurKutu=()=>{ // ana sayfa her çizildiğinde çağrılır
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();istek=e;rbKurKutu()});
 addEventListener("appinstalled",()=>kutu.remove());
 rbKurKutu();
+// Canlı yayın ve yeni video şeridi: araclar/canli_bak.py durumu "durum" dalına yazar, burada her sayfada gösterilir.
+const CY={tr:["CANLI YAYINDAYIZ","Yayına gel","YENİ VİDEO","İzle"],en:["WE ARE LIVE","Join now","NEW VIDEO","Watch"],es:["EN DIRECTO","Entrar","NUEVO VÍDEO","Ver"],ar:["نحن على الهواء","انضم الآن","فيديو جديد","شاهد"],de:["WIR SIND LIVE","Zum Stream","NEUES VIDEO","Ansehen"],ru:["МЫ В ЭФИРЕ","Смотреть эфир","НОВОЕ ВИДЕО","Смотреть"],nl:["WE ZIJN LIVE","Kijk mee","NIEUWE VIDEO","Bekijken"],fr:["EN DIRECT","Rejoindre","NOUVELLE VIDÉO","Regarder"],pt:["ESTAMOS AO VIVO","Entrar","NOVO VÍDEO","Assistir"],it:["SIAMO IN DIRETTA","Entra","NUOVO VIDEO","Guarda"]}[dk]||null;
+const serit=document.createElement("a");serit.className="canliSerit";serit.target="_blank";serit.rel="noopener";
+const canliBak=async()=>{ if(!CY||document.hidden) return; try{
+  const r=await fetch("https://raw.githubusercontent.com/yektaomerdurmus-dot/realbrostv/durum/durum.json?t="+Math.floor(Date.now()/6e4)); if(!r.ok) return;
+  const d=await r.json(),c=d.canli,v=d.video&&Date.now()-Date.parse(d.video.tarih)<432e5?d.video:null,x=c||v;
+  if(!x||!/^[\w-]{11}$/.test(x.id)){serit.remove();return}
+  serit.classList.toggle("yayinda",!!c);serit.href="https://www.youtube.com/watch?v="+x.id;
+  const b=document.createElement("b"),s=document.createElement("span"),i=document.createElement("i");
+  b.textContent=c?CY[0]:dk==="tr"&&x.tur==="short"?"YENİ SHORT":dk==="tr"&&x.tur==="analiz"?"YENİ ANALİZ":CY[2];s.textContent=x.baslik.replace(/\s*#[^\s#]+/g,"");i.textContent=CY[c?1:3];serit.replaceChildren(b,s,i);
+  if(!serit.isConnected) document.body.prepend(serit);
+}catch(_){} };
+canliBak();setInterval(canliBak,12e4);document.addEventListener("visibilitychange",canliBak);
 })();

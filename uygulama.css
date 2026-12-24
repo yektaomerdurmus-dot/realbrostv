@@ -25,3 +25,14 @@
 .aileBant .wrap{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;padding-top:9px;padding-bottom:9px}
 .aileBant b{font:800 22px/1.2 'Barlow Condensed',CairoAr,sans-serif}.aileBant span{font-size:14px;font-weight:600}
 .aileBant p{flex-basis:100%;margin:2px 0 0;font-size:15px;line-height:1.45}.aileBant p a{font-weight:800;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+
+/* Canlı yayın / yeni video şeridi */
+.canliSerit{display:flex;align-items:center;gap:12px;padding:11px 16px;background:#1B2A6B;color:#fff;text-decoration:none;font:600 16px/1.3 'Barlow',CairoAr,sans-serif}
+.canliSerit.yayinda{background:#C40812}
+.canliSerit b{flex:none;font:800 20px/1.1 'Barlow Condensed',CairoAr,sans-serif}
+.canliSerit.yayinda b::before{content:"";display:inline-block;width:11px;height:11px;margin-inline-end:8px;border-radius:50%;background:#fff;animation:rbNokta 1.4s infinite}
+.canliSerit span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.canliSerit i{flex:none;font-style:normal;font-weight:800;padding:6px 13px;border-radius:8px;background:#fff;color:#0B1438}
+@keyframes rbNokta{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.canliSerit b::before{animation:none!important}}
+@media(max-width:600px){.canliSerit{flex-wrap:wrap;gap:6px 12px}.canliSerit b{flex:1}.canliSerit span{order:3;flex-basis:100%}}
