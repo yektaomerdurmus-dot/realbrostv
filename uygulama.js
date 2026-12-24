@@ -9,6 +9,7 @@ document.body.append(n);
 const aktif=()=>{const p=location.pathname.replace(/index\.html$/,""),h=decodeURIComponent(location.hash)||"#/";
   n.querySelectorAll("a").forEach(a=>{const g=decodeURI(a.getAttribute("href"));a.classList.toggle("aktif",dy?g===p+location.hash:p==="/"?g==="/"+h:g===p)})};
 addEventListener("hashchange",aktif);aktif();
+const da=document.querySelector(".dilBar .aktif");if(da){const k=da.parentElement;k.scrollLeft+=da.getBoundingClientRect().left-k.getBoundingClientRect().left-(k.clientWidth-da.offsetWidth)/2}
 if("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(()=>{});
 const kurulu=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
 const ios=/iPhone|iPad|iPod/.test(navigator.userAgent);
