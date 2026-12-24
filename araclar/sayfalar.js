@@ -30,7 +30,7 @@ for(const h of H){
 <link rel="apple-touch-icon" href="/uygulama/ikon-180.png">
 <meta name="apple-mobile-web-app-title" content="Real Bros">
 <link href="/yazitipi/yazitipi.css" rel="stylesheet">
-<link href="/uygulama.css?v=2413" rel="stylesheet">
+<link href="/uygulama.css?v=2414" rel="stylesheet">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <style>${css}</style></head><body>
 <div class="ust"><div class="wrap"><span>${tr(h.tarih)}</span><span>Kimseden korkmuyoruz<span class="slg2"> · Doğruları haykırmaktan vazgeçmeyeceğiz</span></span></div></div>${dil.dilBar("tr",h.id)}
@@ -45,7 +45,7 @@ ${h.buton?`<p><a class="btn k" href="${e(h.buton.url)}" target="_blank" rel="noo
 ${ks?`<div class="kutu">Kaynak: ${ks}</div>`:""}
 <div class="butonlar"><a class="btn k" href="https://www.youtube.com/@REALBROS07?sub_confirmation=1">Abone ol</a><a class="btn" href="/">Tüm haberler</a></div></article>
 <footer><div class="wrap"><div><div class="slogan">Real Madrid'i sadece izlemiyoruz.</div>Analiz yapıyoruz, yorum yapıyoruz, sizlere sunuyoruz.</div><div>Derleyen: <b>REAL BRO'S</b><br>© 2026 Tüm hakları Real Bros'a aittir.<br><a href="/gizlilik.html" style="text-decoration:underline">Gizlilik</a></div></div></footer>
-<script src="/uygulama.js?v=2413"></script>
+<script src="/uygulama.js?v=2414"></script>
 </body></html>`;
   fs.writeFileSync(path.join(kok,"haber",h.id+".html"),html);
 }

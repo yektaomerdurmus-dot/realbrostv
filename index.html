@@ -18,7 +18,7 @@
 <link rel="apple-touch-icon" href="/uygulama/ikon-180.png">
 <meta name="apple-mobile-web-app-title" content="Real Bros">
 <link href="/yazitipi/yazitipi.css" rel="stylesheet">
-<link href="/uygulama.css?v=2413" rel="stylesheet">
+<link href="/uygulama.css?v=2414" rel="stylesheet">
 <style>
 :root{--lacivert:#0B1438;--gece:#060B22;--kart:#FFFFFF;--cizgi:#E3E7EF;--tur:#14A6B8;--tur2:#0E8597;--beyaz:#FFFFFF;--yazi:#0F172A;--soluk:#5B6478;--kirmizi:#E30A17;--altin:#D4AF37;--zemin:#F3F5F9}
 *{box-sizing:border-box}
@@ -202,8 +202,8 @@ function oyBant(){
 // Real Bros bölümlerine yönlendirme (adlar ve renkler videolar.js'ten gelir).
 const bolumler=()=>`<nav class="rbBol" aria-label="Real Bros bölümleri">${(window.VIDEOLAR||[]).map(b=>`<a href="kanal.html#v-${b.k}" style="--r:${b.renk};--y:${b.yazi}">Real Bros <b>${e(b.ad)}</b></a>`).join("")}<a href="#/k/KÖŞE YAZISI" style="--r:#0B1438;--y:#FFFFFF">Real Bros <b>Köşe Yazısı</b></a></nav>`;
 // Yıldızlar: adı geçen haberler kendiliğinden bu sayfalara düşer. Yeni isim = bu listeye bir satır.
-const YILDIZ=[["Arda Güler",/Arda/],["Kenan Yıldız",/Kenan/],["Alperen Şengün",/Alperen/],["Mbappé",/Mbapp/],["Bellingham",/Bellingham/],["Vini Jr.",/Vin[ií]/],["Mourinho",/Mourinho/],["Ronaldo",/Cristiano|Ronaldo/],["Transfer",/[Tt]ransfer(?!markt)|Olise|Haaland/]];
-const YAB=a=>/Mbapp|Belling|Vini|Mourin/.test(a)?' lang="es"':""; // Türkçe büyük harf İ olmasın
+const YILDIZ=[["Arda Güler",/Arda/],["Kenan Yıldız",/Kenan/],["Alperen Şengün",/Alperen/],["Mbappé",/Mbapp/],["Bellingham",/Bellingham/],["Vini Jr.",/Vin[ií]/],["Mourinho",/Mourinho/],["Ronaldo",/Cristiano|Ronaldo/],["Florentino Pérez",/Florentino|Pérez/],["Transfer",/[Tt]ransfer(?!markt)|Olise|Haaland|Diomande/]];
+const YAB=a=>/Mbapp|Belling|Vini|Mourin|Pérez/.test(a)?' lang="es"':""; // Türkçe büyük harf İ olmasın
 const yildizlar=ad=>`<nav class="yildiz" aria-label="Oyuncular ve hoca">${YILDIZ.map(([a])=>`<a href="#/y/${e(a)}"${YAB(a)}${a===ad?' class="aktif" aria-current="page"':""}>${e(a)}</a>`).join("")}</nav>`;
 function yildizSayfa(ad){
   const y=YILDIZ.find(x=>x[0]===ad); if(!y) return anasayfa("");
@@ -281,6 +281,6 @@ function yonlendir(){
 }
 addEventListener("hashchange", yonlendir); yonlendir();
 </script>
-<script src="/uygulama.js?v=2413"></script>
+<script src="/uygulama.js?v=2414"></script>
 </body>
 </html>
