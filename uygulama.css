@@ -24,3 +24,4 @@
 .aileBant{background:#0E8597;color:#fff}
 .aileBant .wrap{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;padding-top:9px;padding-bottom:9px}
 .aileBant b{font:800 22px/1.2 'Barlow Condensed',CairoAr,sans-serif}.aileBant span{font-size:14px;font-weight:600}
+.aileBant p{flex-basis:100%;margin:2px 0 0;font-size:15px;line-height:1.45}.aileBant p a{font-weight:800;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
