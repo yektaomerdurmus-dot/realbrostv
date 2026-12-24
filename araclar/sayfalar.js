@@ -5,6 +5,7 @@ const kok=path.join(__dirname,"..");global.window={};
 require(path.join(kok,"haberler.js"));try{require(path.join(kok,"arsiv.js"))}catch(_){}
 const H=[...window.HABERLER,...(window.ARSIV||[])];
 const SITE="https://realbrostv.com";
+const dil=require("./diller.js");
 const idx=fs.readFileSync(path.join(kok,"index.html"),"utf8");
 const css=idx.slice(idx.indexOf("<style>")+7,idx.indexOf("</style>"));
 const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -20,7 +21,7 @@ for(const h of H){
   const ld={"@context":"https://schema.org","@type":"NewsArticle",headline:h.baslik,description:h.ozet,image:[g],datePublished:h.tarih,author:{"@type":"Organization",name:"Real Bros"},publisher:{"@type":"Organization",name:"Real Bros Journal",logo:{"@type":"ImageObject",url:`${SITE}/img/realbros-logo.png`}},mainEntityOfPage:url};
   const html=`<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${e(h.baslik)} | Real Bros Journal</title>
-<meta name="description" content="${e(h.ozet)}"><link rel="canonical" href="${url}">
+<meta name="description" content="${e(h.ozet)}"><link rel="canonical" href="${url}">${dil.hreflang(h.id)}
 <meta property="og:type" content="article"><meta property="og:site_name" content="Real Bros Journal"><meta property="og:title" content="${e(h.baslik)}"><meta property="og:description" content="${e(h.ozet)}"><meta property="og:image" content="${e(g)}"><meta property="og:url" content="${url}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${e(h.baslik)}"><meta name="twitter:description" content="${e(h.ozet)}"><meta name="twitter:image" content="${e(g)}">
 <link rel="icon" href="/img/realbros-logo-160.png">
@@ -32,7 +33,7 @@ for(const h of H){
 <link href="/uygulama.css" rel="stylesheet">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <style>${css}</style></head><body>
-<div class="ust"><div class="wrap"><span>${tr(h.tarih)}</span><span>Kimseden korkmuyoruz<span class="slg2"> · Doğruları haykırmaktan vazgeçmeyeceğiz</span></span></div></div>
+<div class="ust"><div class="wrap"><span>${tr(h.tarih)}</span><span>Kimseden korkmuyoruz<span class="slg2"> · Doğruları haykırmaktan vazgeçmeyeceğiz</span></span></div></div>${dil.dilBar("tr",h.id)}
 <header class="mast"><div class="wrap"><a href="/" class="logo"><img class="amblem" src="/img/realbros-logo-320.png" alt="REAL BRO'S logo"><div><b class="cond"><span class="altin">Real Bros</span> <span class="kirmizi">Journal</span></b><small>MADRID'İN NABZI</small></div></a></div></header>
 <div class="menuBar"><div class="wrap"><nav><a href="/">Manşet</a><a href="/#/k/ARDA GÜLER">Arda Güler</a><a href="/#/k/REAL MADRID">Real Madrid</a><a href="/#/k/NBA">NBA</a><a href="/#/k/KÖŞE YAZISI">Köşe Yazısı</a><a href="/#/maclar">Maçlar</a><a href="/kanal.html">Real Bros TV</a><a class="abone" href="https://www.youtube.com/@REALBROS07">YouTube</a></nav></div></div>
 <article class="makale">${h.iddia?'<span class="etiket iddia">İDDİA</span>':""}<span class="etiket">${e(h.kategori)}</span>
@@ -48,8 +49,9 @@ ${ks?`<div class="kutu">Kaynak: ${ks}</div>`:""}
 </body></html>`;
   fs.writeFileSync(path.join(kok,"haber",h.id+".html"),html);
 }
+const dilAdres=dil.uret(kok,H,css,gorsel);
 const bugun=new Date().toISOString().slice(0,10);
-const sm=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>${SITE}/</loc><lastmod>${bugun}</lastmod><changefreq>daily</changefreq></url>\n<url><loc>${SITE}/kanal.html</loc></url>\n<url><loc>${SITE}/gizlilik.html</loc></url>\n`+H.map(h=>`<url><loc>${SITE}/haber/${h.id}.html</loc><lastmod>${h.tarih}</lastmod></url>`).join("\n")+"\n</urlset>\n";
+const sm=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>${SITE}/</loc><lastmod>${bugun}</lastmod><changefreq>daily</changefreq></url>\n<url><loc>${SITE}/kanal.html</loc></url>\n<url><loc>${SITE}/gizlilik.html</loc></url>\n`+H.map(h=>`<url><loc>${SITE}/haber/${h.id}.html</loc><lastmod>${h.tarih}</lastmod></url>`).join("\n")+"\n"+dilAdres.map(([y,t])=>`<url><loc>${SITE}${y}</loc>${t?`<lastmod>${t}</lastmod>`:""}</url>`).join("\n")+"\n</urlset>\n";
 fs.writeFileSync(path.join(kok,"sitemap.xml"),sm);
 fs.writeFileSync(path.join(kok,"robots.txt"),`User-agent: *\nAllow: /\nDisallow: /index_ESKI_2212.html\nDisallow: /onizleme.html\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log("sayfa:",H.length);
