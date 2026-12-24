@@ -18,7 +18,7 @@
 <link rel="apple-touch-icon" href="/uygulama/ikon-180.png">
 <meta name="apple-mobile-web-app-title" content="Real Bros">
 <link href="/yazitipi/yazitipi.css" rel="stylesheet">
-<link href="/uygulama.css?v=2414" rel="stylesheet">
+<link href="/uygulama.css?v=2415" rel="stylesheet">
 <style>
 :root{--lacivert:#0B1438;--gece:#060B22;--kart:#FFFFFF;--cizgi:#E3E7EF;--tur:#14A6B8;--tur2:#0E8597;--beyaz:#FFFFFF;--yazi:#0F172A;--soluk:#5B6478;--kirmizi:#E30A17;--altin:#D4AF37;--zemin:#F3F5F9}
 *{box-sizing:border-box}
@@ -182,9 +182,15 @@ function macSatir(m){
   const d=new Date(m.bas), g=d.toLocaleDateString("tr-TR",{timeZone:"Europe/Zurich",day:"numeric",month:"long",weekday:"long"});
   return `<div class="mac"><div><b>${e(m.mac)}</b><br><span style="text-align:left">${e(m.tur)} · ${e(m.yer)}</span></div><span>${e(g)}<br>${m.saatBelli===false?"Saat açıklanacak":`Türkiye ${saat(d,"Europe/Istanbul")}<br>Avrupa ${saat(d,"Europe/Zurich")}`}</span></div>`;
 }
-const maclar=()=>`<div class="wrap" style="max-width:780px"><div class="bolum"><span>Real Madrid maçları</span></div><div class="blok macBuyuk">${siradaki().map(macSatir).join("")||"Takvim yakında güncellenecek."}</div>${nbaMaclar(99)}</div>`;
+// Maç sayfalarındaki renkli kart: üst şerit turnuvanın rengi, saatler büyük.
+const TUR=t=>/NBA/.test(t)?"#E30A17":/Kupa/.test(t)?"#6A35D9":/Şampiyonlar/.test(t)?"#0B1438":"#2F4BB8";
+function macKart(m){
+  const d=new Date(m.bas),g=d.toLocaleDateString("tr-TR",{timeZone:"Europe/Istanbul",day:"numeric",month:"long",weekday:"long"});
+  return `<div class="macKart" style="--r:${TUR(m.tur)}"><div class="mkUst"><b>${e(m.tur)}</b><span>${e(g)}</span></div><h3>${e(m.mac)}</h3><p>${e(m.yer)}</p>${m.saatBelli===false?'<div class="mkSaat"><div>Saat açıklanacak</div></div>':`<div class="mkSaat"><div>Türkiye <b>${saat(d,"Europe/Istanbul")}</b></div><div>Avrupa <b>${saat(d,"Europe/Zurich")}</b></div></div>`}</div>`;
+}
+const maclar=()=>`<div class="wrap" style="max-width:780px"><div class="bolum"><span>Real Madrid maçları</span></div><div class="mkler">${siradaki().map(macKart).join("")||"Takvim yakında güncellenecek."}</div>${nbaMaclar(99)}</div>`;
 // Alperen Şengün'ün sıradaki maçları (NBA sayfası ve maç takvimi).
-function nbaMaclar(n){const l=siradaki(window.MACLAR_NBA).slice(0,n);return l.length?`<div class="bolum"><span>Alperen Şengün · Houston maçları</span></div><div class="blok macBuyuk">${l.map(macSatir).join("")}${n<99?'<a href="#/maclar" class="etiket" style="padding-top:10px">Tüm takvim ›</a>':""}</div>`:""}
+function nbaMaclar(n){const l=siradaki(window.MACLAR_NBA).slice(0,n);return l.length?`<div class="bolum"><span>Alperen Şengün · Houston maçları</span></div><div class="mkler">${l.map(macKart).join("")}${n<99?'<a href="#/maclar" class="etiket" style="padding-top:10px">Tüm takvim ›</a>':""}</div>`:""}
 const TV=[{id:"XA1lWIK-lyo",baslik:"Arda Güler Yılın Futbolcusu Oylamasında Dünya Yıldızlarına Rakip!"},{id:"dlwOHN3A4P0",baslik:"Arda Güler'in Rekor Performansı Dünya Basınında | Deportivo 0-3"},{id:"ReJ5Bu9Diyo",baslik:"Arda Güler - Yamal Kıyaslaması Gündem Oldu!"},{id:"q5hRZdpTmy4",baslik:"Arda Güler Neden Barcelona'yı Değil Real Madrid'i Seçti?"}];
 function karma(){
   const l=[...H].sort((a,b)=> b.tarih.localeCompare(a.tarih)).filter(h=>["KENAN YILDIZ","HATIRLADINIZ MI?","REAL BROS"].includes(h.kategori)).slice(0,4);
@@ -281,6 +287,6 @@ function yonlendir(){
 }
 addEventListener("hashchange", yonlendir); yonlendir();
 </script>
-<script src="/uygulama.js?v=2414"></script>
+<script src="/uygulama.js?v=2415"></script>
 </body>
 </html>

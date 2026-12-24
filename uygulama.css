@@ -36,3 +36,25 @@
 @keyframes rbNokta{50%{opacity:.25}}
 @media(prefers-reduced-motion:reduce){.canliSerit b::before{animation:none!important}}
 @media(max-width:600px){.canliSerit{flex-wrap:wrap;gap:6px 12px}.canliSerit b{flex:1}.canliSerit span{order:3;flex-basis:100%}}
+/* Maç saatleri: koyu, kalın ve büyük, uzaktan da okunsun */
+.mac>span{color:#0B1438!important;font-size:15px!important;font-weight:700;line-height:1.45!important}
+.mac div span{color:#3D4664!important;font-size:14px!important;font-weight:600}
+.macBuyuk .mac>span{font-size:18px!important}
+.macBuyuk .mac div span{font-size:15.5px!important}
+/* Renkli maç kartları */
+.mkler{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.macKart{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(11,20,56,.1);display:flex;flex-direction:column}
+.mkUst{background:var(--r);color:#fff;display:flex;justify-content:space-between;gap:10px;padding:9px 16px;font-size:15px;font-weight:700}
+.macKart h3{margin:14px 16px 2px;font:800 27px/1.12 'Barlow Condensed',sans-serif;color:#0B1438}
+.macKart p{margin:0 16px 14px;font-size:15px;font-weight:600;color:#3D4664}
+.mkSaat{display:flex;margin-top:auto;color:#fff;font-size:15px;font-weight:700}
+.mkSaat div{flex:1;padding:9px 16px;background:#0B1438;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.mkSaat div:first-child{background:#0B7285}
+.mkSaat b{font:800 27px/1.1 'Barlow Condensed',sans-serif}
+.bolum span::before{content:"";display:inline-block;width:8px;height:.78em;margin-inline-end:10px;border-radius:2px;background:#E30A17}
+.bolum::after{background:linear-gradient(90deg,#14A6B8,#2F4BB8)!important}
+/* Haber kartları: bölümün rengi, altta koyu turkuaz tarih */
+.kart,.lead{border-bottom:5px solid var(--k,#14A6B8)}
+.kart:nth-child(3n+2){--k:#2F4BB8}.kart:nth-child(3n){--k:#E30A17}
+.meta{color:#0B7285!important;font-size:13px;font-weight:700}
+@media(max-width:560px){.kart{border-bottom:0;border-inline-start:6px solid var(--k,#14A6B8)}.kart h3{font-size:21px}}
