@@ -6,6 +6,50 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "arda-guler-aralik-ayin-oyuncusu-adayi",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-24",
+    "baslik": "Arda Güler, LaLiga'da aralık ayının oyuncusu ödülüne aday",
+    "ozet": "LaLiga beş adayı açıkladı, Real Madrid'den tek isim Arda Güler. En güçlü rakibi ise altı gollü Raphinha.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, güzel haber geldi: Arda Güler, LaLiga'da aralık ayının en iyi oyuncusu ödülüne aday gösterildi. Beş kişilik listede Real Madrid'den başka kimse yok.",
+      "Arda'nın ayı dolu dolu geçti. Real Sociedad'a karşı bir gol, iki asist yaptı ve maçın oyuncusu seçildi. Osasuna'ya karşı bir gol, bir asist ekledi. Deportivo deplasmanında da bir asisti var.",
+      "Rakipler Raphinha, Isco, Toni Martínez ve Aymeric Laporte. Dürüst olalım, Raphinha'nın eli güçlü: Barcelonalı oyuncu bu ay dört lig maçında altı gol attı, iki de asist yaptı.",
+      "LaLiga, adayları duyurduğu paylaşıma oylama linkini de koydu. Oy vermek isteyen LaLiga'nın resmî hesabına baksın. Kazanan henüz belli değil.",
+      "Real Bros notu: Gol sayısına bakarsan Raphinha önde. Ama oyunu kuran, pası veren, takımı oynatan adama bakarsan bizim oyumuz belli. Arda bu listeye torpille değil, sahada yaptığıyla girdi."
+    ],
+    "kaynak": {
+      "ad": "Get Spanish Football News",
+      "url": "https://getfootballnewsspain.com/official-barcelona-real-madrid-stars-nominated-for-la-liga-player-of-the-month-2"
+    },
+    "kaynak2": {
+      "ad": "Haber Aktüel",
+      "url": "https://www.haberaktuel.com/arda-guler-la-ligada-ayin-oyuncusu-adayi-oldu-3550716"
+    },
+    "video": ""
+  },
+  {
+    "id": "real-madrid-sampiyonlar-ligi-22-gol-arsenal",
+    "kategori": "REAL MADRID",
+    "tarih": "2026-12-24",
+    "baslik": "Real Madrid Şampiyonlar Ligi'nde 6'da 6 yaptı, Arsenal'i geçmesine 2 gol kaldı",
+    "ozet": "Mourinho'nun takımı lig aşamasında altı maçta 22 gol attı. Arsenal geçen sezon aynı aşamayı sekiz maçta 23 golle bitirmişti.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Real Madrid, Şampiyonlar Ligi'nin lig aşamasında altı maçın altısını da kazandı. Defensa Central'in haberine göre bu maçlarda 22 gol attı. Maç başına neredeyse dört gol demek.",
+      "Kıyas için Arsenal'e bakalım: Geçen sezon sekiz maçın sekizini de kazandılar ve 23 gol attılar. Real Madrid'in onları geçmesi için iki gol yeterli, önünde de iki maç var.",
+      "O maçlar ocakta: 19 Ocak'ta Bernabéu'da LASK, 27 Ocak'ta deplasmanda Shakhtar Donetsk. İkisini de kazanırsa Arsenal gibi sekizde sekiz yapacak.",
+      "Ama işin bir de arka tarafı var. Real Madrid bu altı maçta 10 gol yedi, Courtois Avrupa'da kalesini hiç gole kapatamadı. Arsenal ise sekiz maçta sadece dört gol yemişti.",
+      "Real Bros notu: Hücum şahane, buna laf yok. Ama her maç gol yiyerek kupa kaldırmak zor iş. Mourinho'nun ocak ödevi belli: Arkayı kapat, öndekiler zaten atıyor."
+    ],
+    "kaynak": {
+      "ad": "Defensa Central",
+      "url": "https://defensacentral.com/actualidad/madrid-mourinho-esta-2-goles-superar-record-arsenal-gano-8-partidos-fase-liga-champions_348473_102.html"
+    },
+    "video": ""
+  },
+  {
     "id": "arda-guler-21-net-firsat-ronaldo-rekoru",
     "kategori": "ARDA GÜLER",
     "tarih": "2026-12-23",
