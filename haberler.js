@@ -7,6 +7,8 @@
 window.HABERLER = [
   {
     "id": "arda-guler-radio-marca-aralik-en-iyi-11",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg?width=1280",
+    "fotoKredi": "Santiago Bernabéu (arşiv). Fotoğraf: Zoser / Wikimedia Commons (CC BY 4.0)",
     "kategori": "ARDA GÜLER",
     "tarih": "2026-12-25",
     "baslik": "Arda Güler, Radio Marca'nın aralık ayı en iyi 11'inde",
@@ -31,6 +33,8 @@ window.HABERLER = [
   },
   {
     "id": "arda-guler-olise-karsilastirma-asist-anahtar-pas",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_Santiago_Bernabeu_(53988716884).jpg?width=1280",
+    "fotoKredi": "Santiago Bernabéu (arşiv). Fotoğraf: Daniel from Glasgow / Wikimedia Commons (CC BY 2.0)",
     "kategori": "ARDA GÜLER",
     "tarih": "2026-12-25",
     "baslik": "Arda Güler mi, Olise mi? Fırsat yaratmada Arda açık ara önde",
@@ -51,6 +55,8 @@ window.HABERLER = [
   },
   {
     "id": "vinicius-psg-2027-transfer-iddia",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/PSG_Barca_Parc_des_princes_11.jpg?width=1280",
+    "fotoKredi": "Parc des Princes, Paris (arşiv). Fotoğraf: Zakarie Faibis / Wikimedia Commons (CC BY-SA 4.0)",
     "kategori": "REAL MADRID",
     "iddia": true,
     "tarih": "2026-12-25",
@@ -71,6 +77,8 @@ window.HABERLER = [
   },
   {
     "id": "arda-guler-guardian-2026-en-iyi-38",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/M-estadio-santiago-bernabeu-diciembre-2024-c.jpg?width=1280",
+    "fotoKredi": "Santiago Bernabéu (arşiv). Fotoğraf: MottaW / Wikimedia Commons (CC BY 4.0)",
     "kategori": "ARDA GÜLER",
     "tarih": "2026-12-25",
     "baslik": "Arda Güler, Guardian'ın 2026 listesinde dünyanın en iyi 38. futbolcusu",
@@ -95,6 +103,8 @@ window.HABERLER = [
   },
   {
     "id": "kenan-yildiz-kolo-muani-woltemade-uclu-iddia",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Inside_Juventus_Stadium.jpg?width=1280",
+    "fotoKredi": "Juventus Stadı, Torino (arşiv). Fotoğraf: Roberto Gearfil Lombardi / Wikimedia Commons (CC BY-SA 3.0 IT)",
     "kategori": "KENAN YILDIZ",
     "iddia": true,
     "tarih": "2026-12-25",
@@ -115,6 +125,8 @@ window.HABERLER = [
   },
   {
     "id": "bellingham-real-madrid-2033-sozlesme-iddia",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_Santiago_Bernabeu_(53988717134).jpg?width=1280",
+    "fotoKredi": "Santiago Bernabéu (arşiv). Fotoğraf: Daniel from Glasgow / Wikimedia Commons (CC BY 2.0)",
     "kategori": "REAL MADRID",
     "iddia": true,
     "tarih": "2026-12-25",
@@ -140,6 +152,8 @@ window.HABERLER = [
   },
   {
     "id": "alperen-sengun-noel-gunu-oylar-uc-kat",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota_Center_Game_7_2018_playoffs.jpg?width=1280",
+    "fotoKredi": "Toyota Center, Houston (arşiv). Fotoğraf: Hhk1989 / Wikimedia Commons (CC BY-SA 4.0)",
     "kategori": "NBA",
     "tarih": "2026-12-25",
     "baslik": "Bugün oylar üç kat: Alperen Şengün'ü All-Star'a taşıyalım",
@@ -168,6 +182,8 @@ window.HABERLER = [
   },
   {
     "id": "arda-guler-aralik-ayin-oyuncusu-adayi",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/M-estadio-santiago-bernabeu-diciembre-2024-b.jpg?width=1280",
+    "fotoKredi": "Santiago Bernabéu (arşiv). Fotoğraf: MottaW / Wikimedia Commons (CC BY 4.0)",
     "kategori": "ARDA GÜLER",
     "tarih": "2026-12-24",
     "baslik": "Arda Güler, LaLiga'da aralık ayının oyuncusu ödülüne aday",
@@ -192,6 +208,8 @@ window.HABERLER = [
   },
   {
     "id": "kenan-yildiz-psg-iddia-bologna-donus",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Parc_des_Princes_depuis_le_parcage_visiteurs_06.jpg?width=1280",
+    "fotoKredi": "Parc des Princes, Paris (arşiv). Fotoğraf: Zakarie Faibis / Wikimedia Commons (CC BY-SA 4.0)",
     "kategori": "KENAN YILDIZ",
     "iddia": true,
     "tarih": "2026-12-24",
@@ -216,6 +234,8 @@ window.HABERLER = [
   },
   {
     "id": "olise-haaland-real-madrid-2027-vinicius-iddia",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/M-estadio-santiago-bernabeu-diciembre-2024-a.jpg?width=1280",
+    "fotoKredi": "Santiago Bernabéu (arşiv). Fotoğraf: MottaW / Wikimedia Commons (CC BY 4.0)",
     "kategori": "REAL MADRID",
     "iddia": true,
     "tarih": "2026-12-24",
@@ -240,6 +260,8 @@ window.HABERLER = [
   },
   {
     "id": "cristiano-ronaldo-992-gol-bin-gole-8-kaldi",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Inside_King_Saud_University_Stadium.jpg?width=1280",
+    "fotoKredi": "Al-Nassr stadı, Riyad (arşiv). Fotoğraf: Alina.chiorean / Wikimedia Commons (CC BY-SA 4.0)",
     "kategori": "HATIRLADINIZ MI?",
     "tarih": "2026-12-24",
     "baslik": "Cristiano Ronaldo 992. golünü attı: Bin gole 8 kaldı",
@@ -263,6 +285,8 @@ window.HABERLER = [
   },
   {
     "id": "real-madrid-sampiyonlar-ligi-22-gol-arsenal",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Emirates_Stadium_pitch_2024-04-26.jpg?width=1280",
+    "fotoKredi": "Arsenal stadı Emirates, Londra (arşiv). Fotoğraf: Matt Brown / Wikimedia Commons (CC BY 2.0)",
     "kategori": "REAL MADRID",
     "tarih": "2026-12-24",
     "baslik": "Real Madrid Şampiyonlar Ligi'nde 6'da 6 yaptı, Arsenal'i geçmesine 2 gol kaldı",
@@ -283,6 +307,8 @@ window.HABERLER = [
   },
   {
     "id": "alperen-sengun-27-sayi-philadelphia-houston-124-97",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota_Center_inside.jpg?width=1280",
+    "fotoKredi": "Toyota Center, Houston (arşiv). Fotoğraf: Hequalstohenry / Wikimedia Commons (kamu malı)",
     "kategori": "NBA",
     "tarih": "2026-12-24",
     "baslik": "Alperen Şengün'den 27 sayı, 11 ribaund, 7 asist: Houston, Philadelphia'yı 124-97 dağıttı",
@@ -335,6 +361,8 @@ window.HABERLER = [
   },
   {
     "id": "real-madrid-ocak-transfer-yok-endrick-kaliyor",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_Alfredo_Di_St%C3%A9fano_diciembre_2021.jpg?width=1280",
+    "fotoKredi": "Real Madrid tesisleri, Alfredo Di Stéfano Stadı (arşiv). Fotoğraf: MarcosMarinM / Wikimedia Commons (CC BY-SA 4.0)",
     "kategori": "REAL MADRID",
     "iddia": true,
     "tarih": "2026-12-23",
@@ -356,6 +384,8 @@ window.HABERLER = [
   },
   {
     "id": "jj-gabriel-real-madrid-manchester-united-iddia",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Trafford_(interior),_Manchester_United.jpg?width=1280",
+    "fotoKredi": "Old Trafford, Manchester (arşiv). Fotoğraf: Stacey MacNaught / Wikimedia Commons (CC BY 2.0)",
     "kategori": "REAL MADRID",
     "iddia": true,
     "tarih": "2026-12-23",
@@ -377,6 +407,8 @@ window.HABERLER = [
   },
   {
     "id": "alperen-sengun-all-star-oylamasi-nasil-oy-verilir",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota_Center_entr.jpg?width=1280",
+    "fotoKredi": "Toyota Center, Houston (arşiv). Fotoğraf: Ed Uthman / Wikimedia Commons (CC BY 2.0)",
     "kategori": "NBA",
     "tarih": "2026-12-22",
     "baslik": "Alperen Şengün'e oy ver: All-Star oylamasında altı gün oylar üç kat sayılıyor",
@@ -483,6 +515,8 @@ window.HABERLER = [
   },
   {
     "id": "kose-topu-alperene-verin",
+    "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Houston_Toyota_Center_-.jpg?width=1280",
+    "fotoKredi": "Toyota Center, Houston (arşiv). Fotoğraf: Atownballer / Wikimedia Commons (CC BY-SA 3.0)",
     "kategori": "NBA",
     "tarih": "2026-12-22",
     "baslik": "Topu Alperen'e verin: Houston 16 sayı öndeyken nasıl dağıldı?",
@@ -665,6 +699,8 @@ window.HABERLER = [
   },
   {
     id: "kenan-yildiz-roma-deplasmani",
+    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/Panoramica_dello_Stadio_Olimpico_(Roma).jpg?width=1280",
+    fotoKredi: "Stadio Olimpico, Roma (arşiv). Fotoğraf: DoubleJack92 / Wikimedia Commons (CC BY-SA 4.0)",
     kategori: "KENAN YILDIZ",
     tarih: "2026-12-19",
     baslik: "Kenan Yıldız Roma kadrosunda yok: grip engeli",
