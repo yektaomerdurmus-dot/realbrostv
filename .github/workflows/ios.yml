@@ -1,11 +1,11 @@
 name: iPhone denemesi
 on:
   push: { branches: [ios-uygulama] }
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
   dene:
     runs-on: ${{ matrix.makine }}
-    strategy: { fail-fast: false, matrix: { makine: [macos-15, macos-latest] } }
+    strategy: { fail-fast: false, matrix: { makine: [macos-latest] } }
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
@@ -27,3 +27,7 @@ jobs:
           cek iphone "iPhone 17 Pro"; cek ipad "iPad Pro 13-inch"
       - uses: actions/upload-artifact@v4
         with: { name: "ekran-${{ matrix.makine }}", path: ekran }
+      # Goruntuleri ayri dala koyar; site dali (main) degismez.
+      - run: |
+          cd ekran && git init -q -b ios-ekran && git add . && git -c user.name=ekran -c user.email=ekran@users.noreply.github.com commit -qm "Ekran goruntuleri"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ios-ekran
