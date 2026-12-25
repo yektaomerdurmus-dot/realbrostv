@@ -75,6 +75,34 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "alperen-sengun-noel-gunu-oylar-uc-kat",
+    "kategori": "NBA",
+    "tarih": "2026-12-25",
+    "baslik": "Bugün oylar üç kat: Alperen Şengün'ü All-Star'a taşıyalım",
+    "ozet": "25 Aralık'ta verdiğiniz her All-Star oyu üç sayılıyor. Türkiye'de yarın sabah 07:59'a kadar vaktiniz var.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, bugün o günlerden biri. NBA All-Star oylamasında 25 Aralık oyları üç kat sayılıyor. Yani Alperen Şengün'e vereceğiniz bir oy, üç oy demek.",
+      "Süre Türkiye'de bu sabah 08:00'de başladı, yarın sabah 07:59'da bitiyor. İsviçre'de 05:59'a kadar. vote.nba.com'a girin, NBA ID hesabınızla giriş yapın, Alperen'i seçip gönderin.",
+      "Alperen işini sahada yapıyor. Son maçta Philadelphia'ya 27 sayı, 11 ribaund, 7 asist yazdı, Houston 124-97 kazandı. Takımın derecesi 22 galibiyet, 8 mağlubiyet.",
+      "Karışmasın: MVP'yi medya seçiyor, 19 Aralık tarihli habere göre Alperen o listede 5. sırada. Bizim oyumuz All-Star için. İlk oy sonuçları 29 Aralık'ta açıklanacak, o gün oylar yine üç kat.",
+      "Real Bros notu: Bir dakikanızı alır, helal olsun dedirtir. Sıradaki maç evinde Oklahoma City Thunder'a karşı: 27 Aralık Pazar, Türkiye saatiyle 23:30, İsviçre saatiyle 21:30."
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/rockets-22-8-rout-sixers-043149291.html"
+    },
+    "kaynak2": {
+      "ad": "Yahoo Sports (MVP listesi)",
+      "url": "https://sports.yahoo.com/nba/articles/alperen-sengun-stays-ahead-cooper-175636478.html"
+    },
+    "video": ""
+  },
+  {
     "id": "arda-guler-aralik-ayin-oyuncusu-adayi",
     "kategori": "ARDA GÜLER",
     "tarih": "2026-12-24",
