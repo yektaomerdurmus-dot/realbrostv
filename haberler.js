@@ -6,6 +6,70 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "arda-guler-radio-marca-aralik-en-iyi-11",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-25",
+    "baslik": "Arda Güler, Radio Marca'nın aralık ayı en iyi 11'inde",
+    "ozet": "Ayın en çok asist yapanı ve en çok net fırsat yaratanı Arda. Madridista Hoy okurları da ayın oyuncusu olarak onu seçti.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Arda Güler'e aralık ayı için iki güzel haber birden geldi. Radio Marca'nın La Pizarra programı LaLiga'da ayın en iyi 11'ini kurdu, orta sahaya Arda'yı yazdı.",
+      "Sebebi rakamlarda. Arda bu ay ligde dört asist yaptı ve altı net gol fırsatı yarattı. İkisinde de zirvede. Takım arkadaşı Courtois ve Valverde de 11'de, ileride ise Raphinha ile Toni Martínez var.",
+      "İkinci haber taraftardan: Madridista Hoy okurları oylamada Real Madrid'de ayın oyuncusu olarak Arda'yı seçti. Dürüst olalım, Bernabéu Digital'in kendi oylamasında ise ayın adamı Valverde çıktı.",
+      "Bunlar basının ve taraftarın seçimleri. LaLiga'nın resmî ayın oyuncusu ödülü ayrı, Arda orada da aday.",
+      "Real Bros notu: Gazeteci de yazıyor, taraftar da görüyor. Üç maçta iki gol, dört asist boşuna gelmedi. Şimdi sıra resmî ödülde."
+    ],
+    "kaynak": {
+      "ad": "Ajansspor",
+      "url": "https://ajansspor.com/haber/arda-guler-3-istatistikte-zirveye-cikti-en-iyi-11e-secildi-742006"
+    },
+    "kaynak2": {
+      "ad": "Madridista Hoy",
+      "url": "https://madridistahoy.com/2026/12/24/premio-madridista-hoy-diciembre-guler/"
+    },
+    "video": ""
+  },
+  {
+    "id": "arda-guler-olise-karsilastirma-asist-anahtar-pas",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-25",
+    "baslik": "Arda Güler mi, Olise mi? Fırsat yaratmada Arda açık ara önde",
+    "ozet": "Transfer iddialarının yıldızı Olise'nin rakamları Arda ile yan yana kondu. Arda 8 asist yaptı, Olise 3. Golde ise Olise önde.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Michael Olise'nin adı Real Madrid ile her gün yan yana yazılıyor. Defensa Central bu sefer işin başka tarafına baktı: Olise gelirse Arda Güler ne olacak?",
+      "Lig rakamları şöyle. Asist: Arda 8, Olise 3. Kilit pas: Arda 59, Olise 38. Yaratılan fırsat: Arda 67, Olise 41.",
+      "Dürüst olalım, golde Olise 7-5 önde. Arda da ondan 222 dakika fazla oynadı. Ama 90 dakikaya vurunca bile Arda'nın yarattığı fırsat 5,05, Olise'ninki 3,80. Bir de not: İkisi farklı liglerde oynuyor.",
+      "Gazeteye göre ikisi birlikte de oynayabilir: Olise sağ kanada geçer, Arda içeride Mbappé'nin yanına yaklaşır. Transfer tarafında kesin bir şey yok. Olise'nin Bayern ile sözleşmesi 2029'a kadar ve Bayern onu bırakmak istemiyor.",
+      "Real Bros notu: Olise büyük oyuncu, lafımız yok. Ama elinde bu rakamları yapan adam varken önce onun yerini sağlama alacaksın. Sizce ikisi aynı takımda olur mu?"
+    ],
+    "kaynak": {
+      "ad": "Defensa Central",
+      "url": "https://defensacentral.com/actualidad/posible-fichaje-michael-olise-plantea-reto-tactico-mourinho-arda-guler-supera-en-pases-clave-asistencias-ocasiones-creadas_348499_102.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "vinicius-psg-2027-transfer-iddia",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-25",
+    "baslik": "Vinícius için PSG iddiası: Fransızlar 2027'de transferi mümkün görüyor",
+    "ozet": "RMC Sport'a dayandırılan habere göre Paris kapıyı açık tutuyor. Vinícius'un ise ocakta ayrılmak gibi bir niyeti yok.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Vinícius'un adı Paris Saint-Germain ile geçiyor. Bernabéu Digital'in Fransız RMC Sport'a dayandırdığı habere göre PSG, 2027'de böyle bir transferi mümkün görüyor.",
+      "Eski futbolcu, şimdi yorumcu Jérôme Rothen'e göre PSG'nin hocası Luis Enrique de Vinícius'u çok beğeniyor.",
+      "Ama ortada verilmiş bir karar yok. Real Madrid satmaya karar vermedi, Vinícius ocakta ayrılmak için bastırmıyor. Sözleşmesi 2032'ye kadar. Mourinho da ikinci yarıda ona güveniyor.",
+      "Real Bros notu: Bu sezon süresi azaldı, doğru. Ama Vini bu formayla Şampiyonlar Ligi finallerinde gol atmış adam, bir kalemde silinmez. Cevabı sahada versin, biz de alkışlayalım."
+    ],
+    "kaynak": {
+      "ad": "Bernabéu Digital",
+      "url": "https://www.bernabeudigital.com/noticias/marcha-vinicius-psg-factible-francia-confirma-interes-349912"
+    },
+    "video": ""
+  },
+  {
     "id": "arda-guler-guardian-2026-en-iyi-38",
     "kategori": "ARDA GÜLER",
     "tarih": "2026-12-25",
