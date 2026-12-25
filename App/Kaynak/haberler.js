@@ -1,0 +1,840 @@
+// REAL BRO'S JOURNAL — haber listesi.
+// Yeni haber = bu listenin EN ÜSTÜNE bir blok eklemek. Tasarıma dokunulmaz.
+// kategori: "ARDA GÜLER" | "REAL MADRID" | "KÖŞE YAZISI" | "HATIRLADINIZ MI?" | "KENAN YILDIZ" | "NBA"
+// buton: { ad, url } verilirse yazının altında kırmızı düğme çıkar (ör. oy linki).
+// gorsel: kendi fotoğraflarınız (ör. "img/stud.jpg"). Boş bırakılırsa kapak tasarımla oluşur.
+// iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
+window.HABERLER = [
+  {
+    "id": "arda-guler-guardian-2026-en-iyi-38",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-25",
+    "baslik": "Arda Güler, Guardian'ın 2026 listesinde dünyanın en iyi 38. futbolcusu",
+    "ozet": "İngiliz gazetesinin 100 kişilik listesinde geçen yıl 71. sıradaydı. Bir yılda 33 basamak çıktı, listedeki tek Türk o.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, İngiliz gazetesi The Guardian 2026'nın en iyi 100 futbolcusunu açıkladı. Arda Güler 38. sırada. Listedeki tek Türk futbolcu da o.",
+      "Asıl hikâye yükselişte. Arda geçen yılki listede 71. sıradaydı. Yani bir yılda tam 33 basamak çıktı.",
+      "Zirvede Harry Kane var, ikinci Lamine Yamal, üçüncü Kylian Mbappé. Jude Bellingham altıncı oldu. Diğer Madridliler: Cucurella 21, Vinícius 24, Courtois 36, Valverde 39 ve Diomande 44.",
+      "Süper Lig'den de iki isim listede: Trabzonspor'dan Salah 64., Galatasaray'dan Osimhen 67. sırada.",
+      "Real Bros notu: 38 güzel, ama bize sorarsanız az bile. Bir yılda 71'den 38'e gelen adamın seneye nerede olacağını siz düşünün. Sizce Arda bu listede kaçıncı olmalıydı?"
+    ],
+    "kaynak": {
+      "ad": "Diken",
+      "url": "https://www.diken.com.tr/guardian-secti-2026nin-en-iyi-100-futbolcusu/"
+    },
+    "kaynak2": {
+      "ad": "Milliyet Skorer",
+      "url": "https://www.milliyet.com.tr/skorer/arda-guler-2026nin-en-iyi-38-futbolcusu-secildi-7739929"
+    },
+    "video": ""
+  },
+  {
+    "id": "kenan-yildiz-kolo-muani-woltemade-uclu-iddia",
+    "kategori": "KENAN YILDIZ",
+    "iddia": true,
+    "tarih": "2026-12-25",
+    "baslik": "Kenan Yıldız dönünce Juventus'ta yeni üçlü: Kolo Muani ve Woltemade ile yan yana",
+    "ozet": "İtalyan basınına göre Spalletti bu hücum hattını düşünüyor. Ama acele yok, Kenan Bologna maçına yedek başlayabilir.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Juventus'ta Kenan Yıldız'lı planlar yapılıyor. TuttoJuve'nin Sky Sport'a dayandırdığı habere göre hoca Luciano Spalletti, Kenan'ı Randal Kolo Muani ve Nick Woltemade ile aynı hücum hattında oynatmayı düşünüyor.",
+      "Bu şimdilik bir ihtimal. Önce Kenan'ın ilk 11'de başlayacak güce gelmesi lazım.",
+      "Kenan 3 Ocak'taki Bologna deplasmanı için hazır görünüyor. Ama maça yedek başlayabilir. Ayağından ameliyat olmuştu, dönüşünde de gribe yakalanıp Roma maçını kaçırdı. Spalletti onu yavaş yavaş geri getirmek istiyor.",
+      "Real Bros notu: İki uzun forvet, yanlarında topu ayağına alan Kenan. Kulağa çok hoş geliyor. Ama Spalletti acele etmemekte haklı. Beş dakika erken dönsün diye bir ay daha kaybetmeyelim."
+    ],
+    "kaynak": {
+      "ad": "TuttoJuve",
+      "url": "https://www.tuttojuve.com/altre-notizie/juventus-yildiz-torna-disposizione-bologna-spalletti-pensa-tridente-kolo-muani-woltemade-805628"
+    },
+    "video": ""
+  },
+  {
+    "id": "bellingham-real-madrid-2033-sozlesme-iddia",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-25",
+    "baslik": "Bellingham için 2033 iddiası: Real Madrid sözleşme masasını kurdu",
+    "ozet": "Cadena SER'e göre kulüp, Jude Bellingham'a Vinícius seviyesinde maaş vermeye hazırlanıyor. İmza henüz yok.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Real Madrid sıradaki imzayı Jude Bellingham'dan istiyor. İspanyol radyosu Cadena SER'e göre kulüp, sözleşmesini 2033'e kadar uzatmak için çalışmaya başladı. Şu anki sözleşmesi 2029'da bitiyor.",
+      "Konuşulan maaş yılda net 22 milyon euro civarında. Bu, Vinícius'un aldığı yazılan rakamla aynı. Yani kulüp Bellingham'ı takımın en çok kazananlarının yanına koymak istiyor.",
+      "Transfer gazetecisi Fabrizio Romano da işin çok yakında biteceğini söylüyor. Bellingham tarafının isteği ise Şampiyonlar Ligi için yarışan, kazanan bir takım.",
+      "Altını çizelim, bu bir iddia. İmza yok, kulüpten resmî açıklama da görmedik.",
+      "Real Bros notu: Arda 2032'ye kadar imzaladı, Bellingham da 2033 derse bu orta saha yıllarca bizim. İkisi yan yana oynadıkça birbirini büyütüyor. Biz bu imzaya varız."
+    ],
+    "kaynak": {
+      "ad": "Bernabéu Digital",
+      "url": "https://www.bernabeudigital.com/noticias/eleva-apuesta-real-madrid-renovar-bellingham-2033-349974"
+    },
+    "kaynak2": {
+      "ad": "Billionaires.Africa",
+      "url": "https://www.billionaires.africa/2026/12/24/england-star-jude-bellingham-in-talks-to-stay-at-real-madrid-until-2033/"
+    },
+    "video": ""
+  },
+  {
+    "id": "alperen-sengun-noel-gunu-oylar-uc-kat",
+    "kategori": "NBA",
+    "tarih": "2026-12-25",
+    "baslik": "Bugün oylar üç kat: Alperen Şengün'ü All-Star'a taşıyalım",
+    "ozet": "25 Aralık'ta verdiğiniz her All-Star oyu üç sayılıyor. Türkiye'de yarın sabah 07:59'a kadar vaktiniz var.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, bugün o günlerden biri. NBA All-Star oylamasında 25 Aralık oyları üç kat sayılıyor. Yani Alperen Şengün'e vereceğiniz bir oy, üç oy demek.",
+      "Süre Türkiye'de bu sabah 08:00'de başladı, yarın sabah 07:59'da bitiyor. İsviçre'de 05:59'a kadar. vote.nba.com'a girin, NBA ID hesabınızla giriş yapın, Alperen'i seçip gönderin.",
+      "Alperen işini sahada yapıyor. Son maçta Philadelphia'ya 27 sayı, 11 ribaund, 7 asist yazdı, Houston 124-97 kazandı. Takımın derecesi 22 galibiyet, 8 mağlubiyet.",
+      "Karışmasın: MVP'yi medya seçiyor, 19 Aralık tarihli habere göre Alperen o listede 5. sırada. Bizim oyumuz All-Star için. İlk oy sonuçları 29 Aralık'ta açıklanacak, o gün oylar yine üç kat.",
+      "Real Bros notu: Bir dakikanızı alır, helal olsun dedirtir. Sıradaki maç evinde Oklahoma City Thunder'a karşı: 27 Aralık Pazar, Türkiye saatiyle 23:30, İsviçre saatiyle 21:30."
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/rockets-22-8-rout-sixers-043149291.html"
+    },
+    "kaynak2": {
+      "ad": "Yahoo Sports (MVP listesi)",
+      "url": "https://sports.yahoo.com/nba/articles/alperen-sengun-stays-ahead-cooper-175636478.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "arda-guler-aralik-ayin-oyuncusu-adayi",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-24",
+    "baslik": "Arda Güler, LaLiga'da aralık ayının oyuncusu ödülüne aday",
+    "ozet": "LaLiga beş adayı açıkladı, Real Madrid'den tek isim Arda Güler. En güçlü rakibi ise altı gollü Raphinha.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, güzel haber geldi: Arda Güler, LaLiga'da aralık ayının en iyi oyuncusu ödülüne aday gösterildi. Beş kişilik listede Real Madrid'den başka kimse yok.",
+      "Arda'nın ayı dolu dolu geçti. Real Sociedad'a karşı bir gol, iki asist yaptı ve maçın oyuncusu seçildi. Osasuna'ya karşı bir gol, bir asist ekledi. Deportivo deplasmanında da bir asisti var.",
+      "Rakipler Raphinha, Isco, Toni Martínez ve Aymeric Laporte. Dürüst olalım, Raphinha'nın eli güçlü: Barcelonalı oyuncu bu ay dört lig maçında altı gol attı, iki de asist yaptı.",
+      "LaLiga, adayları duyurduğu paylaşıma oylama linkini de koydu. Oy vermek isteyen LaLiga'nın resmî hesabına baksın. Kazanan henüz belli değil.",
+      "Real Bros notu: Gol sayısına bakarsan Raphinha önde. Ama oyunu kuran, pası veren, takımı oynatan adama bakarsan bizim oyumuz belli. Arda bu listeye torpille değil, sahada yaptığıyla girdi."
+    ],
+    "kaynak": {
+      "ad": "Get Spanish Football News",
+      "url": "https://getfootballnewsspain.com/official-barcelona-real-madrid-stars-nominated-for-la-liga-player-of-the-month-2"
+    },
+    "kaynak2": {
+      "ad": "Haber Aktüel",
+      "url": "https://www.haberaktuel.com/arda-guler-la-ligada-ayin-oyuncusu-adayi-oldu-3550716"
+    },
+    "video": ""
+  },
+  {
+    "id": "kenan-yildiz-psg-iddia-bologna-donus",
+    "kategori": "KENAN YILDIZ",
+    "iddia": true,
+    "tarih": "2026-12-24",
+    "baslik": "Kenan Yıldız için PSG iddiası: Listeye aldılar, resmî görüşme yok",
+    "ozet": "İtalyan gazeteci Matteo Moretto'ya göre Paris, Kenan'ı izliyor. Kenan ise gribi atlattıktan sonra 3 Ocak'ta Bologna karşısında dönmeye hazırlanıyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Kenan Yıldız'ın adı bu sefer Paris Saint-Germain ile geçiyor. İtalyan gazeteci Matteo Moretto'ya göre PSG, Kvaratskhelia ve Doué'nin sakatlıkları yüzünden Kenan'ı listesine aldı ve sağlık durumunu soruyor.",
+      "Altını çizelim, bu bir iddia. Resmî bir görüşme yok. Moretto, PSG'nin ocak ayı için bastırmadığını, önce Kenan'ı izleyip sonra karar vereceğini söylüyor. Hoca Luis Enrique de aceleyle transfer yapmayacaklarını söylemişti.",
+      "Kenan'ın önce sağlığı önemli. Uzun sakatlıktan 14 Aralık'taki Monza maçında dönmüştü, ardından grip oldu ve Roma deplasmanını kaçırdı. İtalyan basınına göre 3 Ocak'taki Bologna maçının kadrosunda olması bekleniyor.",
+      "Real Bros notu: PSG kimi istediğini biliyor. Ama Kenan'ın şu an ihtiyacı olan şey transfer dedikodusu değil, üst üste maç oynamak. Geçmiş olsun Kenan, o güzel futbolunu özledik."
+    ],
+    "kaynak": {
+      "ad": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/italyaseriea/2026/12/24/dunya-devi-kenan-yildizi-istiyor-italyan-gazeteci-duyurdu"
+    },
+    "kaynak2": {
+      "ad": "CalcioMercato.it",
+      "url": "https://www.calciomercato.it/2026/12/21/juve-aggiornamenti-importanti-su-yildiz-quando-torna-in-campo/"
+    },
+    "video": ""
+  },
+  {
+    "id": "olise-haaland-real-madrid-2027-vinicius-iddia",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-24",
+    "baslik": "Olise mi, Haaland mı? Defensa Central: Vinícius gitmeden ikisi de yok",
+    "ozet": "İspanyol basınına göre Real Madrid 2027 yazı için iki dev ismi konuşuyor. Kilit nokta Vinícius'un geleceği.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Madrid'de 2027 yazının transfer dosyası şimdiden açıldı. İki isim konuşuluyor: Michael Olise ve Erling Haaland.",
+      "Defensa Central'a göre Florentino Pérez bu iki isimden birini ancak Vinícius ayrılırsa düşünecek. Kulüp, Vinícius takımdayken onunki kadar büyük bir maaş daha vermek istemiyor.",
+      "Gazeteci Carlos Carpio'ya dayandırılan bir başka iddiaya göre Madrid, Olise'yi çok beğense de önceliği Haaland'a veriyor. Ama maaşıyla birlikte toplam maliyetin 310 milyon euroyu geçebileceği yazılıyor.",
+      "Real Bros notu: İkisi de iddia, imza yok. Bizim asıl sorumuz şu: Kim gelirse gelsin, Arda Güler'e pası verecek adam mı, yoksa topu ondan alacak adam mı? Sizce Olise mi, Haaland mı?"
+    ],
+    "kaynak": {
+      "ad": "Defensa Central",
+      "url": "https://defensacentral.com/real-madrid-noticias/florentino-perez-solo-contempla-fichar-haaland-olise-si-sale-vinicius_348267_102.html"
+    },
+    "kaynak2": {
+      "ad": "Madrid Universal / Yahoo Sports",
+      "url": "https://sports.yahoo.com/soccer/articles/real-madrid-prefer-move-man-174600409.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "cristiano-ronaldo-992-gol-bin-gole-8-kaldi",
+    "kategori": "HATIRLADINIZ MI?",
+    "tarih": "2026-12-24",
+    "baslik": "Cristiano Ronaldo 992. golünü attı: Bin gole 8 kaldı",
+    "ozet": "Al-Nassr ile Suudi Süper Kupası'nı kaldırdı, finalde penaltıdan bir gol attı. Madrid'in efsanesi tarihe yürüyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Cristiano Ronaldo durmuyor. 23 Aralık'ta Kuveyt'te oynanan Suudi Süper Kupası finalinde Al-Nassr, Al-Ahli'yi yendi. Ronaldo da 72. dakikada penaltıdan golünü attı.",
+      "Bu gol kariyerinin 992. golü oldu. Yani bin gole sadece 8 kaldı. 17 Aralık'ta da Al Fayha'ya iki gol atmıştı.",
+      "Hatırladınız mı? Bu adam Real Madrid'de 9 sezonda 450 gol attı, dört Şampiyonlar Ligi kazandı. Beş yılda dört kupa, üçü üst üste. Madrid'in en altın dönemlerinden biriydi.",
+      "Real Bros notu: Efsane başka formayla da olsa efsanedir. Bininci gol geldiği gün Bernabéu'da da alkışlanır. Biz de o günü bekliyoruz."
+    ],
+    "kaynak": {
+      "ad": "Pulse Sports",
+      "url": "https://www.pulse.ng/story/ronaldo-992-goal-al-nassr-saudi-super-cup-win-2026122319173349444"
+    },
+    "kaynak2": {
+      "ad": "The National",
+      "url": "https://www.thenationalnews.com/sport/2026/12/17/cristiano-ronaldo-into-the-990s-al-nassr-star-hits-home-straight-in-race-to-1000-goals/"
+    },
+    "video": ""
+  },
+  {
+    "id": "real-madrid-sampiyonlar-ligi-22-gol-arsenal",
+    "kategori": "REAL MADRID",
+    "tarih": "2026-12-24",
+    "baslik": "Real Madrid Şampiyonlar Ligi'nde 6'da 6 yaptı, Arsenal'i geçmesine 2 gol kaldı",
+    "ozet": "Mourinho'nun takımı lig aşamasında altı maçta 22 gol attı. Arsenal geçen sezon aynı aşamayı sekiz maçta 23 golle bitirmişti.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Real Madrid, Şampiyonlar Ligi'nin lig aşamasında altı maçın altısını da kazandı. Defensa Central'in haberine göre bu maçlarda 22 gol attı. Maç başına neredeyse dört gol demek.",
+      "Kıyas için Arsenal'e bakalım: Geçen sezon sekiz maçın sekizini de kazandılar ve 23 gol attılar. Real Madrid'in onları geçmesi için iki gol yeterli, önünde de iki maç var.",
+      "O maçlar ocakta: 19 Ocak'ta Bernabéu'da LASK, 27 Ocak'ta deplasmanda Shakhtar Donetsk. İkisini de kazanırsa Arsenal gibi sekizde sekiz yapacak.",
+      "Ama işin bir de arka tarafı var. Real Madrid bu altı maçta 10 gol yedi, Courtois Avrupa'da kalesini hiç gole kapatamadı. Arsenal ise sekiz maçta sadece dört gol yemişti.",
+      "Real Bros notu: Hücum şahane, buna laf yok. Ama her maç gol yiyerek kupa kaldırmak zor iş. Mourinho'nun ocak ödevi belli: Arkayı kapat, öndekiler zaten atıyor."
+    ],
+    "kaynak": {
+      "ad": "Defensa Central",
+      "url": "https://defensacentral.com/actualidad/madrid-mourinho-esta-2-goles-superar-record-arsenal-gano-8-partidos-fase-liga-champions_348473_102.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "alperen-sengun-27-sayi-philadelphia-houston-124-97",
+    "kategori": "NBA",
+    "tarih": "2026-12-24",
+    "baslik": "Alperen Şengün'den 27 sayı, 11 ribaund, 7 asist: Houston, Philadelphia'yı 124-97 dağıttı",
+    "ozet": "Milli yıldızımız deplasmanda yine sahnedeydi. Houston üçüncü çeyreği 30 sayı önde bitirdi, son çeyrek formaliteye döndü.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, güne güzel haberle başlıyoruz. Houston Rockets, Philadelphia 76ers'ı deplasmanda 124-97 yendi. Alperen Şengün 27 sayı, 11 ribaund ve 7 asistle oynadı. Helal olsun.",
+      "Maç ikinci çeyreğin sonunda koptu. Houston devrenin son 61 saniyesinde 8-0'lık seri yaptı ve soyunma odasına 65-47 önde gitti. Üçüncü çeyrek bittiğinde tabela 97-67'ydi, yani 30 sayı fark.",
+      "Alperen bu sefer yalnız kalmadı: Kevin Durant 26, Amen Thompson 20, Marcus Smart 16 sayı attı. Houston 33 üçlüğün 17'sini soktu. Philadelphia'da Joel Embiid ve LeBron James sakattı, onu da söyleyelim.",
+      "Real Bros notu: Toronto'da 16 sayılık farkı eriten takım, bu sefer farkı aldı ve bırakmadı. Alperen oynuyor, arkadaşları da sokuyor. Biz bunu istiyorduk. Yarın da sıra bizde: 25 Aralık'ta All-Star oyları üç kat sayılıyor. Türkiye'de sabah 08:00'de, İsviçre'de 06:00'da başlıyor.",
+      "Sıradaki maç evinde, Oklahoma City Thunder'a karşı. 27 Aralık Pazar, Türkiye saatiyle 23:30, İsviçre saatiyle 21:30."
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "ESPN",
+      "url": "https://www.espn.com/nba/recap?gameId=401910179"
+    },
+    "kaynak2": {
+      "ad": "The Sports Leader",
+      "url": "https://www.thesportsleader.com/2026/12/23/alperen-sengun-rockets-prolong-76ers-losing-skid/"
+    },
+    "video": ""
+  },
+  {
+    "id": "arda-guler-21-net-firsat-ronaldo-rekoru",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-23",
+    "baslik": "Arda Güler 21 net gol fırsatı yarattı, Cristiano Ronaldo'nun 20'sini geçti",
+    "ozet": "Arda bu sezon LaLiga'da 21 net gol fırsatı hazırladı. Ronaldo 2010-11 sezonunun tamamında 20'de kalmıştı. Üstelik ligde daha 17. hafta bitti.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, bu rakama iyi bakın: Arda Güler bu sezon LaLiga'da takım arkadaşlarına 21 net gol fırsatı hazırladı. Hürriyet'in haberine göre bu, 2000'li yıllarda bir Real Madrid oyuncusunun tek lig sezonunda ulaştığı en yüksek sayı.",
+      "Eski rekor Cristiano Ronaldo'daydı: 2010-11 sezonunda 20 net fırsat. Ronaldo 2014-15'te de 19 yapmıştı. Arda ikisini de 17. haftada geçti, sezonun yarısı daha duruyor.",
+      "Deportivo maçında üç net fırsat daha yarattı, Mbappé'nin ikinci golünün asistini de yaptı. Arda'nın ligde 5 golü ve 9 asisti var. Bütün kulvarlarda 6 gol, 13 asist.",
+      "Dürüst olalım: Bu, gol rekoru değil, pozisyon hazırlama rekoru. Haberler rakamın hangi veri şirketinden geldiğini de yazmıyor.",
+      "Real Bros notu: 21 net fırsat, 9 asist. Yani Arda topu koyuyor, gerisi bitirene kalıyor. Bu adam kenara değil, oyunun ortasına yazılır."
+    ],
+    "kaynak": {
+      "ad": "Hürriyet",
+      "url": "https://www.hurriyet.com.tr/sporarena/arda-guler-cristiano-ronaldoyu-gecti-43421329"
+    },
+    "kaynak2": {
+      "ad": "Fotomaç",
+      "url": "https://www.fotomac.com.tr/realmadrid/2026/12/22/arda-guler-tarih-yazdi"
+    },
+    "video": ""
+  },
+  {
+    "id": "real-madrid-ocak-transfer-yok-endrick-kaliyor",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-23",
+    "baslik": "Real Madrid ocakta kapıyı kapattı: Gelen yok, giden yok",
+    "ozet": "El Debate'e göre Real Madrid kış transfer döneminde ne oyuncu alacak ne satacak. Ayrılmak isteyen Endrick'e de kulüp \"hayır\" dedi.",
+    "yazar": "Real Bros",
+    "metin": [
+      "El Debate'in bugünkü haberine göre Real Madrid ocak ayında transfer yapmayacak. Kadro sezon sonuna kadar Mourinho'nun elinde böyle kalacak.",
+      "En çok konuşulan isim Endrick. Habere göre ayrılmak istediğini açıkça söyledi, Milan'ın 80 milyon euro önerdiği yazılıyor. Kulübün aralık başındaki cevabı ise net: Kalıyorsun.",
+      "Raúl Asencio şubata kadar sakat, o da kalıp kendini göstermek istiyor. Rodrygo'nun sözleşmesi 2028'e kadar. Onun geleceği de en erken yazın konuşulacak.",
+      "Kulüpten resmî bir açıklama yok, haber gazetenin kendi bilgisi. O yüzden iddia diye yazıyoruz.",
+      "Real Bros notu: Kadro kalabalık, Arda'nın bölgesinde de rekabet çok. Rodrygo dönünce daha da artacak. Ama yeri isim değil saha belirlesin, Arda'nın rakamları ortada."
+    ],
+    "kaynak": {
+      "ad": "El Debate",
+      "url": "https://www.eldebate.com/deportes/futbol/20261223/portazo-real-madrid-mercado-invierno-mourinho-frena-fichajes-bloquea-salidas_494517.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "jj-gabriel-real-madrid-manchester-united-iddia",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-23",
+    "baslik": "Real Madrid, Manchester United altyapısından J.J. Gabriel'i almaya yakın",
+    "ozet": "Gazeteci Mario Cortegana'ya göre Real Madrid, 16 yaşındaki J.J. Gabriel için zorunlu bedelin üç katından fazlasını ödeyecek. Resmî açıklama henüz yok.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Defensa Central'in aktardığına göre gazeteci Mario Cortegana, Real Madrid'in J.J. Gabriel transferini yakında bitireceğini söylüyor. Gabriel 16 yaşında ve Manchester United altyapısında yetişti.",
+      "İşin ilginç yanı para. Kurallara göre ödenmesi gereken yetiştirme bedeli yaklaşık 300 bin sterlin. Real Madrid'in ise 1 milyon eurodan fazla vermesi bekleniyor.",
+      "Cortegana'ya göre sebep basit: Kulüp, United ile arasını iyi tutmak ve hukuki bir kavgaya girmemek istiyor.",
+      "İki kulüpten de resmî açıklama gelmedi. Sözleşme süresi ve ne zaman geleceği de belli değil.",
+      "Real Bros notu: Genç yeteneğe yatırım güzel iş. Ama 16 yaşındaki bir oyuncuya hemen yıldız yükü bindirmeyelim. Arda'da gördük, sabır meyvesini veriyor."
+    ],
+    "kaynak": {
+      "ad": "Defensa Central",
+      "url": "https://defensacentral.com/actualidad/mario-cortegana-anuncia-madrid-va-pagar-mas-triple-ley-obliga-por-fichar-jj-gabriel_348374_102.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "alperen-sengun-all-star-oylamasi-nasil-oy-verilir",
+    "kategori": "NBA",
+    "tarih": "2026-12-22",
+    "baslik": "Alperen Şengün'e oy ver: All-Star oylamasında altı gün oylar üç kat sayılıyor",
+    "ozet": "Yükselen yıldızımız Alperen Şengün üçüncü kez All-Star yolunda. Oylama 19 Ocak'a kadar açık. Nereden, nasıl ve hangi günlerde oy vereceğiniz burada.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Alperen'in desteğe ihtiyacı var. NBA All-Star 2027 oylaması açık ve Türkiye saatiyle 20 Ocak sabahı 07:59'da kapanıyor. Maç 21 Şubat 2027'de Phoenix'te oynanacak.",
+      "Nasıl oy verilir? vote.nba.com adresine girin ya da NBA uygulamasını açın. Ücretsiz NBA ID hesabınızla giriş yapın. Batı Konferansı'ndan Alperen Şengün'ü seçin ve oyunuzu gönderin. Her gün bir kez oy verebilirsiniz.",
+      "Oyların üç kat sayıldığı günler: 22 Aralık, 25 Aralık, 29 Aralık, 5 Ocak, 12 Ocak ve 18 Ocak. Bu günler Amerika saatine göre. Türkiye'de o gün sabah 08:00'de başlıyor, ertesi sabah 07:59'da bitiyor. İsviçre'de iki saat geriden sayın: 06:00'dan 05:59'a.",
+      "Taraftar oyu ilk beşi tek başına belirlemiyor, ama yarısı bizde: yüzde 50 taraftar, yüzde 25 oyuncular, yüzde 25 medya. Yedekleri başantrenörler seçiyor. İlk oy sonuçları 29 Aralık'ta açıklanacak.",
+      "Karışmasın diye söyleyelim: MVP'yi taraftar değil, medya seçiyor. Alperen NBA'in resmî MVP listesinde şu an 5. sırada. Bizim oy verebildiğimiz yer All-Star.",
+      "Real Bros notu: Alperen 2025'te ve 2026'da All-Star oldu. Üçüncüsü bizim elimizde. Takip ederiz, destekleriz demek kolay. Günde bir dakika, bir oy. Hadi bakalım."
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "NBA",
+      "url": "https://www.nba.com/news/voting-for-2027-nba-all-star-game-set-to-tip-off-on-dec-15"
+    },
+    "kaynak2": {
+      "ad": "NBA oylama sayfası",
+      "url": "https://vote.nba.com/how-to"
+    },
+    "video": ""
+  },
+  {
+    id: "mbappe-ceza-sinirinda-levante",
+    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_Santiago_Bernabeu_(53988637843).jpg?width=1280",
+    fotoKredi: "Fotoğraf: Daniel from Glasgow / Wikimedia Commons (CC BY 2.0)",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-22",
+    baslik: "Mbappé ceza sınırında: Getafe'de sarı görürse Levante maçında yok",
+    ozet: "Mbappé LaLiga'da 4. sarı kartını Riazor'da gördü. 3 Ocak'ta Getafe'ye karşı bir sarı daha görürse 9 Ocak'taki Levante maçını kaçıracak. Konaté ve Camavinga da aynı durumda.",
+    yazar: "Real Bros",
+    metin: [
+      "Kylian Mbappé, Deportivo deplasmanında iki gol attı, Bellingham'ın golünde de asisti var. Ama 87. dakikada gördüğü sarı kart, ligdeki dördüncü kartı oldu. Defensa Central'in haberine göre Mbappé artık ceza sınırında.",
+      "Takvim şöyle: 3 Ocak Pazar Bernabéu'da Getafe, 9 Ocak Cumartesi Levante. Arada 6 Ocak'ta Kupa'da Europa maçı var. Mbappé Getafe'ye karşı sarı görürse Levante maçında oynayamayacak.",
+      "Aynı riskte iki isim daha var: Ibrahima Konaté ve Eduardo Camavinga da 4 sarı kartta. Yani Getafe maçında savunma, orta saha ve hücumdan birer as eksilebilir.",
+      "Real Bros notu: Mbappé 17 lig golüyle takımın yükünü çekiyor, buna lafımız yok. Ama 87. dakikada gereksiz sarı kart, profesyonel bir futbolcuya yakışmaz. Mourinho Getafe maçında bu riski nasıl yönetecek, birlikte göreceğiz.",
+      "Kaynak: Defensa Central (22.12.2026)."
+    ],
+    kaynak: { ad: "Defensa Central", url: "https://defensacentral.com/actualidad/mbappe-esta-apercibido-sancion-en-liga-suma-4-amarillas-mismas-konate-camavinga_348381_102.html" },
+    video: ""
+  },
+  {
+    id: "vinicius-yokken-8de-8",
+    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_de_Riazor_-_1.jpg?width=1280",
+    fotoKredi: "Fotoğraf: Pablo Herrero / Wikimedia Commons (CC BY 2.0)",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-22",
+    baslik: "Vinícius ilk 11'de yokken Real Madrid 8'de 8 yaptı: 22 gol attı, 5 yedi",
+    ozet: "Bu sezon Vinícius'un ilk 11'de başlamadığı 8 maçın hepsini Real Madrid kazandı. Atılan 22 gole karşılık sadece 5 gol yenildi.",
+    yazar: "Real Bros",
+    metin: [
+      "Defensa Central'in derlediği verilere göre Real Madrid bu sezon Vinícius'un ilk 11'de başlamadığı 8 maçın hepsini kazandı. Bu maçlarda 22 gol atıp sadece 5 gol yedi.",
+      "Aynı 8 maçta Real Madrid'in net gol fırsatı sayısı 38, rakiplerinki 10. Takım üst üste dört maçta gol yemedi.",
+      "Son örnek Riazor'du: Mourinho Vinícius'u yedek bıraktı, Real Madrid Deportivo'yu 3-0 yendi. Haberde Mbappé, Bellingham ve Yan Diomandé'nin hücum üçlüsü \"şaşmaz\" diye anılıyor. Vinícius'un kanadında da doğal yedek olarak Diomandé gösteriliyor.",
+      "Not: Bu 8 maçın dördünde Vinícius cezalıydı. Villarreal maçında Nathan Saliba'nın yüzüne vurduğu için kırmızı kart görmüş, 4 maç ceza almıştı.",
+      "Real Bros notu: Yıllardır söylüyoruz. Vinícius iyi oynayınca alkışlarız. Ama rakamlar ortada: takım onsuz da kazanıyor, hem de dengeli kazanıyor. Mourinho'nun kararları sahada karşılığını buluyor.",
+      "Kaynak: Defensa Central (21.12.2026)."
+    ],
+    kaynak: { ad: "Defensa Central", url: "https://defensacentral.com/actualidad/madrid-ha-ganado-8-partidos-en-vinicius-no-ha-sido-titular-esta-temporada-22-goles-favor-5-en-contra_348357_102.html" },
+    video: ""
+  },
+  {
+    id: "kupa-europa-real-madrid-6-ocak",
+    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/CE_Europa_-_UE_Sant_Andreu_(49334591132).jpg?width=1280",
+    fotoKredi: "Fotoğraf: Marc Santaeugenia Ribas / Wikimedia Commons (Nou Sardenya)",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-22",
+    baslik: "Kupa'da tarih belli: Europa – Real Madrid 6 Ocak'ta, Nou Sardenya'da",
+    ozet: "Kral Kupası son 16 turunda Real Madrid, 6 Ocak 2027 Çarşamba günü Barselona'da üçüncü lig ekibi CE Europa'ya konuk olacak. Maç tek maç eleme usulüyle oynanacak.",
+    yazar: "Real Bros",
+    metin: [
+      "İspanya Futbol Federasyonu Kral Kupası son 16 turunun programını açıkladı. CE Europa – Real Madrid maçı 6 Ocak 2027 Çarşamba günü İspanya saatiyle 21:00'de başlayacak. Bu, İsviçre'de 21:00, Türkiye'de 23:00 demek.",
+      "Maç, Barselona'nın Gràcia semtindeki Nou Sardenya'da oynanacak. Turlar tek maç üzerinden. Europa, Primera Federación'da yani İspanya'nın üçüncü liginde oynuyor.",
+      "Real Madrid kupaya Real Ávila'yı 3-1 yenerek başlamıştı. Bu turda VAR ilk kez kullanılacak.",
+      "Real Bros notu: Küçük takım deplasmanı, dar saha, kupa havası. Bu maçlar hep tehlikelidir. Mourinho'nun rotasyonunda Arda Güler'e ne kadar süre düşecek, merakla bekliyoruz.",
+      "Kaynaklar: Defensa Central (21.12.2026), realmadrid.com (18.12.2026)."
+    ],
+    kaynak: { ad: "Defensa Central", url: "https://defensacentral.com/actualidad/confirmado-europa-real-madrid-copa-se-jugara-6-enero-2100-horas_348367_102.html" },
+    video: ""
+  },
+  {
+    id: "mourinho-9-gun-izin-31-aralik-acik-antrenman",
+    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_Santiago_Bernab%C3%A9u_39.jpg?width=1280",
+    fotoKredi: "Fotoğraf: Luis García (Zaqarbal) / Wikimedia Commons (CC BY-SA 4.0)",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-22",
+    baslik: "Mourinho'dan 9 gün izin: Takım 30 Aralık'ta dönüyor, 31 Aralık'ta açık antrenman",
+    ozet: "Riazor galibiyetinin ardından Mourinho oyunculara 21–29 Aralık arası tatil verdi. Takım 30 Aralık'ta Valdebebas'ta toplanacak, 31 Aralık'ta Di Stéfano'da taraftara açık antrenman yapacak.",
+    yazar: "Real Bros",
+    metin: [
+      "Real Madrid, Deportivo'yu 3-0 yenerek 2026'yı kapattı. Defensa Central'in haberine göre Mourinho, Riazor galibiyetinin ardından oyunculara 9 gün izin verdi.",
+      "Bernabéu Digital'in aktardığına göre oyuncular 21–29 Aralık arasında tatilde. 30 Aralık'ta Valdebebas'ta antrenmana dönecekler. 31 Aralık'ta Alfredo Di Stéfano Stadı'nda taraftarlara açık bir antrenman yapılacak.",
+      "Tatil dönüşü program yoğun: 3 Ocak'ta Getafe (lig), 6 Ocak'ta Europa (kupa), 9 Ocak'ta Levante (lig).",
+      "Real Bros notu: Arda Güler için dinlenme zamanı. Yeni yılda Getafe, Europa, Levante üçlüsünde forma şansını iyi değerlendirmesini bekliyoruz.",
+      "Kaynaklar: Defensa Central (21.12.2026), Bernabéu Digital."
+    ],
+    kaynak: { ad: "Defensa Central", url: "https://defensacentral.com/actualidad/mourinho-da-mas-vacaciones-jugadores-victoria-en-riazor-volveran-valdebebas-30-diciembre_348316_102.html" },
+    video: ""
+  },
+  {
+    "id": "kose-topu-alperene-verin",
+    "kategori": "NBA",
+    "tarih": "2026-12-22",
+    "baslik": "Topu Alperen'e verin: Houston 16 sayı öndeyken nasıl dağıldı?",
+    "ozet": "Alperen 26 sayı, 10 ribaund, 7 asist yaptı, yine de yıkılmaktan kurtulamadılar. Udoka'nın tercihleri, Durant'in son çeyreği ve Alperen'in hakkı.",
+    "yazar": "Real Bros · Köşe yazısı",
+    "metin": [
+      "Alperen 26 sayı attı, 10 ribaund aldı, 7 asist yaptı. Ama Houston yıkılmaktan kurtulamadı. Toronto'da 16 sayı öndeydiler, 108-106 kaybettiler. Üstelik rakipte Scottie Barnes, Kawhi Leonard ve Jakob Poeltl yoktu.",
+      "Kırılma anına bakın. Üçüncü çeyreğin bitimine 10:05 kala Amen Thompson dördüncü faulünü aldı. Fark kısa süre sonra 16'ya çıktı, sonra her şey dağıldı. Toronto çeyreği 26-7'lik seriyle kapattı. Bir oyuncu faul sıkıntısına girince takımın gidişi bozuluyorsa, orada kenarın planı eksiktir.",
+      "Houston 19 top kaybı yaptı, Toronto bunlardan 22 sayı buldu. Antrenör Ime Udoka da maçtan sonra topu paylaşmayı bıraktıklarını, bunun bulaşıcı hale geldiğini söyledi. Doğru, hocam. Ama o topu paylaştıracak olan da sensin. Oyuncular kaliteli, ama takım içinde birlik göremiyoruz. Topu alan gidiyor.",
+      "Gelelim Durant'e. 38 yaşında, büyük oyuncu, lafımız yok. O gece 15 şutun 8'ini attı. Ama son çeyrekte ilk şutunu bitime 5.9 saniye kala kullandı. Amerika'da bu konuşuluyor: Space City Scoop, Durant'in kritik anlarda kaybolduğunu kasımda yazmıştı. Biz de soruyoruz: Durant son dakikalarda sorumluluktan mı kaçıyor, yoksa Udoka mı onu oyuna sokamıyor? Hakkını da verelim: NBA, o son şutta Durant'e faul yapıldığını ve düdüğün çalınmadığını kabul etti.",
+      "Oyun Alperen'in üstünden döndüğünde hem kendisi sayı üretiyor, hem arkadaşlarına attırıyor. Üçüncü çeyrekte Houston 59'dan 72'ye çıkarken 13 sayının hepsinde onun imzası var. Alperen sahadayken takım artı 2. Kenarda olduğu 12 dakikada eksi 4. Tam konsantre olmuşken çıkarıyorsun, yerini tutacak kimse yok. NBA'de onun yaptığını yapan kaç pivot var? Bir elin parmaklarını geçmez.",
+      "Bu kadar mücadele eden bir oyuncu MVP konuşmasını sonuna kadar hak ediyor. NBA'in listesinde 5. sırada, Jokic'in önünde. Kazanırsa bunu başaran ilk Türk olacak.",
+      "Sıra bizde dostlar. MVP'yi medya seçiyor, ama All-Star'da oy bizim. Takip ederiz, destekleriz diyenler, hadi görelim."
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261220_HOU@TOR/"
+    },
+    "kaynak2": {
+      "ad": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/rockets-kevin-durant-pushes-back-193047882.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "alperen-sengun-26-sayi-toronto-houston-108-106",
+    "kategori": "NBA",
+    "tarih": "2026-12-22",
+    "gorsel": "https://realbrostv.com/img/k_alperen-sengun-26-sayi-toronto-houston-108-106.jpg",
+    "baslik": "Alperen Şengün'den 26 sayı, 10 ribaund, 7 asist: Houston Toronto'da 108-106 kaybetti",
+    "ozet": "Milli yıldızımız son çeyrekte 12 sayı attı, bitime 49 saniye kala takımını öne geçirdi. Galibiyet yine de gelmedi. Resmî özet haberde.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Houston Rockets, 20 Aralık'ta Toronto Raptors deplasmanında 108-106 kaybetti. Alperen Şengün 36 dakikada 26 sayı, 10 ribaund, 7 asist, 2 top çalma ve 1 blokla oynadı. 14 şutun 8'ini, iki üçlüğün ikisini de attı.",
+      "Houston üçüncü çeyrekte 72-56 öne geçti. Toronto farkı kapatıp son çeyreğe 82-79 önde girdi. Alperen son bölümde 12 sayı attı ve bitime 49 saniye kala Houston'ı 103-102 öne geçirdi. Collin Murray-Boyles 28 saniye kala cevap verdi.",
+      "Houston'ın derecesi 21 galibiyet, 8 mağlubiyet oldu. Alperen sezonda 22,3 sayı, 8,8 ribaund ve 7,4 asist ortalamasıyla oynuyor.",
+      "Sıradaki maç Philadelphia deplasmanında. Türkiye saatiyle 24 Aralık Perşembe 03:30, İsviçre saatiyle 01:30."
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261220_HOU@TOR/"
+    },
+    "kaynak2": {
+      "ad": "Video: Houston Rockets (resmî kanal)",
+      "url": "https://www.youtube.com/watch?v=9V7d988x1ew"
+    },
+    "video": "https://www.youtube.com/watch?v=9V7d988x1ew"
+  },
+  {
+    "id": "hatirladiniz-mi-u19-basketbol-abd-84-70",
+    "kategori": "HATIRLADINIZ MI?",
+    "tarih": "2026-12-22",
+    "baslik": "Temmuz 2023: U19 milli takımımız Amerika'yı 84-70 yıktı, dünya üçüncüsü oldu",
+    "ozet": "FIBA U19 Dünya Kupası'nda bronz madalya maçı. Karşıda Amerika var. Gençlerimiz 14 farkla kazandı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Hatırladınız mı dostlar? Temmuz 2023, Macaristan'ın Debrecen şehri. FIBA U19 Dünya Kupası'nda üçüncülük maçı ve rakip Amerika Birleşik Devletleri.",
+      "Gençlerimiz hiç çekinmedi. Maçı 84-70 kazandılar ve dünya üçüncüsü oldular. Basketbolun ana vatanını 14 farkla geçtiler.",
+      "Tan Yıldızoğlu 20 sayı, 8 asistle oynadı. Berke Büyüktuncel 19 sayı, 5 asist yaptı. Özgür Cengiz 11 sayı, 5 ribaund, Samet Yiğitoğlu da 10 sayı, 11 ribaundla bronz madalyaya imza attı.",
+      "Real Bros notu: Bugün NBA'de Alperen Şengün'ü konuşuyoruz. Ama bu ülkede yetenek bir kişiyle bitmiyor. Yeter ki gençlere fırsat verelim. Helal olsun kardeşlerimize."
+    ],
+    "kaynak": {
+      "ad": "TRT Haber",
+      "url": "https://www.trthaber.com/haber/spor/genc-milliler-dunya-ucuncusu-779020.html"
+    },
+    "video": ""
+  },
+  {
+    id: "globe-soccer-arda-finalde-dubai",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-12-21",
+    baslik: "Globe Soccer: Arda Güler finalde, ödüller 28 Aralık'ta Dubai'de",
+    ozet: "Arda Güler, Globe Soccer Ödülleri'nde \"Yükselen Oyuncu\" kategorisinin 8 finalistinden biri. Tören 28 Aralık'ta Dubai'de.",
+    yazar: "Real Bros",
+    metin: [
+      "Arda Güler, 17. Globe Soccer Ödülleri'nde \"Yükselen Oyuncu\" kategorisinde finale kaldı. Finalistler: Pau Cubarsí, Yan Diomandé, Carlos Espí, Victor Froholdt, Arda Güler, Lennart Karl, Johan Manzambi ve Nico O'Reilly.",
+      "DAZN'ın aktardığına göre tören 28 Aralık Pazartesi Dubai'de, Atlantis The Palm'da yapılacak. Başlama saati İsviçre'de 16:00, Türkiye'de 18:00.",
+      "Organizatörlere göre dünya genelinde 6 milyondan fazla taraftar oyu kullanıldı. Kazananlar taraftar oyu ile jürinin birlikte değerlendirmesiyle belirleniyor. Jüride Marcello Lippi, Francesco Totti, Iker Casillas ve Luis Figo var.",
+      "Arda'nın Elche'ye kendi yarı sahasından attığı 68 metrelik gol, LaLiga'da sezonun golü seçilmişti.",
+      "Real Bros notu: Dünya Arda'yı oyluyor. 28 Aralık'ta Dubai'de ödülü kaldıran isim Arda Güler olsun inşallah.",
+      "Kaynaklar: DAZN (17.12.2026), Gulf News (08.12.2026), GOAL (19.11.2026)."
+    ],
+    kaynak: { ad: "DAZN", url: "https://www.dazn.com/en-GB/news/football/globe-soccer-awards-2026-nominations-kane-bellingham-yamal/1twdcjidmzgy01d2mohj1c9g9u" },
+    video: "https://youtu.be/XA1lWIK-lyo"
+  },
+  {
+    id: "miguel-torres-arda-her-yerden-cikar",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-12-21",
+    baslik: "Miguel Torres: \"Arda Güler sahanın her yerinde ortaya çıkan muhteşem bir yetenek\"",
+    ozet: "Real Madrid'in eski futbolcusu Miguel Torres, Onda Cero'da Mourinho'nun Arda ile Mbappé'yi nasıl bir arada oynattığını anlattı.",
+    yazar: "Real Bros",
+    metin: [
+      "Real Madrid'in eski futbolcusu Miguel Torres, Onda Cero radyosunun Radio Estadio Noche programında Arda Güler hakkında konuştu.",
+      "Torres'e göre Xabi Alonso, Arda Güler'i Mbappé ile bir rekabet tartışmasının içine sokuyordu; Mourinho ise ikisini bir arada oynatmayı başardı.",
+      "Torres, bunun anahtarının Valverde olduğunu söyledi: Valverde sağ koridorun tamamını tek başına kapatabildiği için sağ tarafta Arda Güler gibi sahanın her yerinde ortaya çıkabilen bir oyuncu rahatça oynayabiliyor.",
+      "Torres ayrıca Mourinho'nun Bellingham'ı daha geride oynamaya ikna ettiğini, kadro kalitesinin geçen sezonun en iyi stoperi Asencio'nun bile neredeyse hiç süre alamayacağı kadar yükseldiğini söyledi.",
+      "Real Bros notu: Arda'yı sağa sıkıştırmak değil, Arda'ya alan açmak. Torres doğru yeri görmüş.",
+      "Kaynak: Onda Cero, Radio Estadio Noche (20.12.2026)."
+    ],
+    kaynak: { ad: "Onda Cero (X'te video)", url: "https://x.com/fenervekilav/status/2134899586258927887" },
+    video: "https://youtu.be/XA1lWIK-lyo"
+  },
+  {
+    id: "mourinho-vinicius-yedek-kalbim-aciyor",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-20",
+    baslik: "Mourinho: \"Vinícius'u yedekte bırakmak kalbimi acıtıyor\"",
+    ozet: "Deportivo galibiyetinden sonra Mourinho, Vinícius'u yine yedek bırakma kararını savundu ve kadrodaki isimleri sayarken Arda'yı da andı.",
+    yazar: "Real Bros",
+    metin: [
+      "Vinícius Júnior, Deportivo maçına yine yedek başladı ve 81. dakikada oyuna girdi. Isınırken tribünlerden \"yedek, yedek\" tezahüratı yapıldı, Vinícius da ağlama hareketiyle karşılık verdi.",
+      "Mourinho maç sonu basın toplantısında şöyle dedi: \"Dünyanın en iyi oyuncularından birini yedekte bırakmak benim için çok zor bir karar. Bunu yaptığımda kalbim acıyor.\"",
+      "Mourinho kadrodaki rekabeti de anlattı: \"Vinícius, Diomande, Arda, neredeyse hiç oynamayan Brahim, Rodrygo... Bu oyuncuları aynı kadroda sadece Real Madrid toplayabilir.\"",
+      "Real Madrid, 2026'yı lider Barcelona'nın 8 puan gerisinde kapattı. Mourinho, Atlético ve Betis maçlarında kaybedilen puanlar için \"gizli el\" ifadesini kullandı.",
+      "Real Bros notu: Hocam, Arda'yı da saydınız ama Arda o listede yedek değil, takımın oyun kurucusu. Öyle de kalmalı.",
+      "Kaynak: ESPN (20.12.2026)."
+    ],
+    kaynak: { ad: "ESPN", url: "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win" },
+    video: "https://youtu.be/dlwOHN3A4P0"
+  },
+  {
+    id: "deportivo-0-3-real-madrid-arda-asist",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-12-20",
+    baslik: "Deportivo 0-3 Real Madrid: Mbappé'den iki gol, Arda Güler'den asist",
+    ozet: "Real Madrid yılın son maçını Riazor'da 3-0 kazandı. GOAL, Arda Güler'e 10 üzerinden 9 verdi ve onu Madrid'in baş yaratıcısı olarak gösterdi.",
+    yazar: "Real Bros",
+    metin: [
+      "Real Madrid, 2026'nın son maçında Deportivo La Coruña'yı deplasmanda 3-0 yendi. Kylian Mbappé doğum gününde iki gol attı, üçüncü golü Jude Bellingham kaydetti.",
+      "Arda Güler bir asistle maçın en etkili oyuncularından biri oldu. GOAL'un oyuncu notlarında Arda'ya 10 üzerinden 9 verildi ve Madrid'in baş yaratıcısı olarak gösterildi.",
+      "Arda bu asistle LaLiga'daki asist sayısını 9'a çıkardı.",
+      "Real Bros notu: Mbappé atıyor, Arda yaratıyor. Riazor'da maçın aklı yine 15 numaradaydı.",
+      "Kaynak: GOAL, Moataz Elgammal (20.12.2026)."
+    ],
+    kaynak: { ad: "GOAL", url: "https://www.goal.com/en-us/news/real-madrid-player-ratings-vs-deportivo-la-coruna-kylian-mbappe-double-and-brilliant-arda-guler-sink-the-hosts/blt310af51c4a717ac4" },
+    video: "https://youtu.be/dlwOHN3A4P0"
+  },
+  {
+    id: "mourinho-deportivo-oncesi-arda-vinicius-diomande",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-19",
+    baslik: "Mourinho: \"Vinícius oynarsa Arda'yı soracaksınız\"",
+    ozet: "Deportivo maçı öncesi konuşan Mourinho, kanattaki rekabeti tek cümleyle anlattı. Arda Güler Riazor kadrosunda.",
+    yazar: "Real Bros",
+    metin: [
+      "José Mourinho, pazar günkü Deportivo maçı öncesi basın toplantısında Vinícius'un süresiyle ilgili soruya şöyle cevap verdi: \"Vinícius Junior oynarsa bana Arda Güler'in neden oynamadığını soracaksınız. İkisi de oynarsa Yan Diomande'yi soracaksınız. Real Madrid'de işler böyle.\"",
+      "Mourinho, oyuncularının süreleri hakkında sık konuşmadığını, her oyuncudan 90 dakika da olsa bir dakika da olsa hazır olmasını beklediğini söyledi.",
+      "Real Madrid, Deportivo maçının kadrosunu açıkladı. Arda Güler kadroda. Asencio, Rodrygo ve Huijsen sakatlıkları nedeniyle yok.",
+      "Maç pazar günü Türkiye saatiyle 23:00'te Abanca-Riazor'da.",
+      "Real Bros notu: Hocam, soruyu biz sorduralım: Arda'yı kanatta Vinícius'la yarıştırmak yerine merkeze koysanız, kimse kimseyi sormaz. Üçü de oynar.",
+      "Kaynaklar: Akşam (19.12.2026), Mynet (19.12.2026), OKDiario (19.12.2026)."
+    ],
+    kaynak: { ad: "Akşam", url: "https://www.aksam.com.tr/spor/jose-mourinhodan-arda-guler-aciklamasi-neden-oynamadigini-soracaksiniz/haber-1723803" },
+    video: "https://youtu.be/ReJ5Bu9Diyo"
+  },
+  {
+    id: "calhanoglu-arda-elmasimiz",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-12-19",
+    baslik: "Hakan Çalhanoğlu: \"Arda bizim elmasımız\"",
+    ozet: "Milli takım kaptanı Hakan Çalhanoğlu, Arda Güler için \"Böyle devam ederse Ballon d'Or'u kazanmaya çok yakın\" dedi. Kenan Yıldız'ı da unutmadı.",
+    yazar: "Real Bros",
+    metin: [
+      "Inter'in ve A Milli Takım'ın kaptanı Hakan Çalhanoğlu, Complex'e verdiği röportajda Arda Güler hakkında konuştu. Anadolu Ajansı'nın 17 Aralık'ta aktardığı sözler şöyle: \"Arda Güler, böyle devam ederse Ballon d'Or'u kazanmaya çok yakın. O bizim elmasımız.\"",
+      "Çalhanoğlu sadece Arda'yı değil, Kenan Yıldız'ı da andı: \"Arda Güler ve sakatlığını atlatan Kenan Yıldız'ın gelecekte Ballon d'Or ödülünü kazanmasını çok istiyorum.\"",
+      "Bu sözler, Arda'nın Osasuna'ya karşı gol atıp asist yaptığı ve maçın oyuncusu seçildiği haftanın hemen ardından geldi.",
+      "Real Bros notu: Milli takımın kaptanı söylüyor, biz yıllardır söylüyoruz. Elmas kasada durmaz, sahada parlar. Mourinho, sıra sende."
+    ],
+    kaynak: { ad: "Anadolu Ajansı", url: "https://www.aa.com.tr/tr/spor/hakan-calhanoglundan-arda-guler-ve-kenan-yildiz-icin-ballon-dor-beklentisi/4162452" },
+    video: ""
+  },
+  {
+    id: "kenan-yildiz-roma-deplasmani",
+    kategori: "KENAN YILDIZ",
+    tarih: "2026-12-19",
+    baslik: "Kenan Yıldız Roma kadrosunda yok: grip engeli",
+    ozet: "103 gün sonra Monza maçında dönmüştü. Ateşli bir grip geçirdiği için Juventus onu bu akşamki Roma deplasmanının kadrosuna almadı.",
+    yazar: "Real Bros",
+    metin: [
+      "Kenan Yıldız, sezonun ilk haftasındaki Frosinone maçından sonra sol ayak tabanındaki kırık yüzünden ameliyat oldu ve uzun süre sahalardan uzak kaldı.",
+      "14 Aralık'taki Monza maçında 86. dakikada Cambiaso'nun yerine oyuna girdi. 103 gün sonraki ilk maçıydı. Juventus o maçı 2-1 kaybetti.",
+      "Corriere dello Sport'a göre Kenan maç öncesindeki günlerde ateşli bir grip geçirdi ve Juventus onu bu akşamki Roma deplasmanının kadrosuna almadı. Maç Türkiye saatiyle 22:45'te Olimpico'da.",
+      "Sporx'un İtalyan basınından aktardığı rakamlara göre Kenan ilk 11'deyken Juventus maç başına 1,89 puan topluyor ve 0,84 gol yiyor. Kenan ilk 11'de değilken bu rakamlar 1,55 puan ve 1,44 gol.",
+      "Real Bros notu: Ayak iyileşti, şimdi de grip. Acele yok. Kenan tam hazır döndüğünde Juventus'un farkı yine rakamlara yansır. Geçmiş olsun Kenan.",
+      "Kaynaklar: Corriere dello Sport (19.12.2026), DirettaFanta (19.12.2026), Fanatik (15.12.2026), Sporx (18.12.2026)."
+    ],
+    kaynak: { ad: "Corriere dello Sport", url: "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/19-153400192/juve_ancora_senza_yildiz_il_turco_non_convocato_per_la_sfida_con_la_roma" },
+    video: ""
+  },
+  {
+    id: "rodrygo-grupla-calisti-riazor-oncesi",
+    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_de_Riazor_-_1.jpg?width=1280",
+    fotoKredi: "Fotoğraf: Pablo Herrero / Wikimedia Commons (CC BY 2.0)",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-19",
+    baslik: "Riazor öncesi son idman: Rodrygo kısmen grupla çalıştı",
+    ozet: "Real Madrid, Deportivo maçının hazırlıklarını sürdürdü. Rodrygo antrenmanın bir bölümüne takımla katıldı, Huijsen ve Asencio tedavide.",
+    yazar: "Real Bros",
+    metin: [
+      "Real Madrid, Ávila galibiyetinin ardından 18 Aralık'ta Deportivo maçının hazırlıklarına devam etti. Kupa maçında ilk 11'de oynayanlar ayrı bir program uyguladı, diğer oyuncular ısınma, pas çalışmaları, rondo ve dar alanda oyunlarla idmanı tamamladı.",
+      "Kulübün açıklamasına göre Rodrygo antrenmanın bir bölümünde takımla birlikte çalıştı. Huijsen ve Asencio ise tedavilerini sürdürüyor.",
+      "Rodrygo, 2 Mart'ta sağ dizinde ön çapraz bağ ve menisküs yırtığı yaşamıştı. Excélsior'un haberine göre kulüp onu Ocak 2027'de geri kazanmayı umuyor. Pazar günkü Deportivo maçında oynaması beklenmiyor.",
+      "Maç pazar günü Türkiye saatiyle 23:00'te Abanca-Riazor'da.",
+      "Real Bros notu: Rodrygo dönüyor, kanat kalabalıklaşıyor. Bu yüzden Arda'nın yeri kanat değil, merkez olmalı. Şimdiden söyleyelim."
+    ],
+    kaynak: { ad: "Real Madrid (resmi)", url: "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/entrenamientos/el-equipo-se-esta-entrenando-18-12-2026" },
+    video: ""
+  },
+  {
+    id: "kose-elmas-kenarda-durmaz",
+    kategori: "KÖŞE YAZISI",
+    tarih: "2026-12-19",
+    baslik: "Elmas kenarda durmaz",
+    ozet: "Ligin en çok isabetli orta yapan oyuncusu, ligin en çok oyundan alınan oyuncusu. Aynı adam. Pazar Riazor'da hangisini göreceğiz?",
+    yazar: "Real Bros",
+    metin: [
+      "Bu hafta iki cümle yan yana geldi. Hakan Çalhanoğlu dedi ki: \"O bizim elmasımız.\" Defensa Central yazdı ki: Arda Güler, LaLiga'da 16 maçta 31 isabetli orta ile ligin zirvesinde, ikinci sıradaki Denis Suárez'in 21 ortası var.",
+      "Aynı gazete bir başka gerçeği de yazdı: Arda bu sezon LaLiga'da 13 kez oyundan alındı. Bu, ligdeki en yüksek sayı.",
+      "Yani şöyle bir tablo var: Topu en iyi taşıyan, en çok fırsat yaratan, en iyi ortayı yapan adam, maçın sonunu kenardan izliyor. Kupa'da ise 90 dakika kulübede oturdu, bir dakika bile oynamadı.",
+      "Dinlendirme mantıklı olabilir. Ama dinlenen adam pazar günü Riazor'da sahada, kendi yerinde, 90 dakika olmalı. Bir elmas kenarda durursa parlamaz.",
+      "Real Bros notu: Ödül konuşmasını sonra yaparız. Önce süre. Önce mevki. Pazar 23:00, Riazor. Göreceğiz.",
+      "Kaynaklar: Defensa Central (12.12.2026), Anadolu Ajansı (17.12.2026)."
+    ],
+    kaynak: { ad: "Defensa Central", url: "https://defensacentral.com/real-madrid-noticias/arda-guler-es-mejor-centrador-liga-lleva-31-centros-buenos-9-mas-segundo_347861_102.html" },
+    video: ""
+  },
+  {
+    id: "transfermarkt-arda-ofansif-orta-saha",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-12-18",
+    baslik: "Transfermarkt Arda'yı yerine koydu: ilk 11'de ofansif orta saha",
+    ozet: "Arda Güler artık Transfermarkt'ın Real Madrid ilk 11'inde ofansif orta saha olarak gösteriliyor. Real Bros olarak bunu istemiş, Transfermarkt'a e-posta yazmıştık.",
+    yazar: "Real Bros",
+    metin: [
+      "Büyük haber: Transfermarkt, Real Madrid'in ilk 11'inde Arda Güler'i ofansif orta saha olarak gösterdi. Yani Arda'nın asıl mevkisi, onun oynaması gereken yer.",
+      "Bunu biz yayında da konuştuk. Real Bros olarak Transfermarkt'a e-posta yazdık ve Arda'nın sahadaki gerçek rolünün doğru gösterilmesini istedik. Bu fikir yayında konuşulurken çıktı, sonra adım attık.",
+      "Bu iş tek başımıza olmadı. Bize destek veren YouTuber arkadaşlarımıza, futbolseverlere, yorum yazan, paylaşan, Transfermarkt'a bildirimde bulunan herkese teşekkür ediyoruz. Ses çıkarınca karşılığı geliyor.",
+      "Real Bros notu: Bir mevki yazısı küçük şey gibi görünür. Ama dünya Arda'yı oradan okuyor. Doğru yerde yazılırsa, doğru yerde konuşulur. Şimdi sıra Mourinho'da: kâğıtta 10 numara, sahada da 10 numara."
+    ],
+    video: "https://youtu.be/obrX6zzUv0c"
+  },
+  {
+    id: "real-madrid-noel-yemegi-2026",
+    gorsel: "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_Santiago_Bernab%C3%A9u_39.jpg?width=1280",
+    fotoKredi: "Fotoğraf: Luis García (Zaqarbal) / Wikimedia Commons (CC BY-SA 4.0)",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-18",
+    baslik: "Real Madrid'de Noel yemeği: futbol ve basketbol aynı masada",
+    ozet: "Erkek ve kadın futbol takımları ile basketbol takımı, Ciudad Real Madrid'de geleneksel Noel yemeğinde bir araya geldi.",
+    yazar: "Real Bros",
+    metin: [
+      "Real Madrid, 18 Aralık'ta geleneksel Noel yemeğini Ciudad Real Madrid'deki basketbol salonunda yaptı.",
+      "Yemeğe erkek ve kadın futbol A takımları, basketbol takımı, onursal başkan José Martínez 'Pirri' ve yönetim kurulundan isimler katıldı.",
+      "Kulüp açıklamasında konuşmalarla ilgili bir alıntı paylaşılmadı. Sosyal medyada dolaşan 'Florentino Arda'ya şunu söyledi' haberleri ise eski yıllara ait, bu yılın yemeğiyle ilgisi yok.",
+      "Real Bros notu: Masada herkes gülüyor. Sahada da aynı huzur olsun, pazar Riazor'da görelim."
+    ],
+    kaynak: { ad: "Real Madrid (resmi)", url: "https://www.realmadrid.com/es-ES/noticias/club/actualidad/las-plantillas-de-futbol-y-baloncesto-celebran-la-comida-de-navidad-18-12-2026" },
+    video: ""
+  },
+  {
+    id: "sayi-14-deportivo-onizleme",
+    kategori: "REAL MADRID",
+    tarih: "2026-12-18",
+    baslik: "Pazar Riazor: Deportivo – Real Madrid",
+    ozet: "LaLiga 17. hafta. 20 Aralık, Türkiye saatiyle 23:00. Biletler tükendi, Arda için beklenen yer sağ kanat.",
+    yazar: "Real Bros",
+    sayi: 14,
+    metin: [
+      "Real Madrid, LaLiga'nın 17. haftasında pazar günü Abanca-Riazor'da Deportivo'ya konuk oluyor. Maç İspanya saatiyle 21:00, Türkiye saatiyle 23:00'te. Biletler tükendi.",
+      "Sıralama: Deportivo 19 puanla 11., Real Madrid 40 puanla 2.",
+      "Real Madrid'de Huijsen, Asencio ve Rodrygo yok. Deportivo'da Giménez cezalı, Noé Carrillo yok.",
+      "FútbolFantasy'ye göre Arda Güler için beklenen yer sağ kanat.",
+      "Real Bros notu: Rotasyon olur. Ama Arda dinç kaldıysa, pazar günü ilk on birde ve kendi yerinde olmalı.",
+      "Kaynaklar: FútbolFantasy, Mundiario, DXT Campeón, El Gol Digital."
+    ],
+    video: ""
+  },
+  {
+    id: "sayi-14-avila-arda-kulubede",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-12-18",
+    baslik: "Arda 90 dakika kulübede. Pazar Riazor'da nerede?",
+    ozet: "İlk on birin büyük kısmı kadroya bile girmedi, tek istisna Arda Güler. Maç bitti, Arda bir dakika bile oynamadı.",
+    yazar: "Real Bros",
+    sayi: 14,
+    metin: [
+      "Defensa Central yazdı: Ávila maçında ilk on birin büyük kısmı kadroya bile girmedi, tek istisna Arda Güler. Maç bitti, Arda bir dakika bile oynamadı.",
+      "Mourinho tek cümle kurdu: \"Arda'yı da kulübede bıraktım.\" Nedenini söylemedi. Vinícius için: \"İşini yaptı. Şimdi dinlenme, pazar bir maç daha var.\" Endrick için: \"Bizim için iyi iş çıkardı.\"",
+      "Mbappé, Bellingham, Valverde, Konaté ve Cucurella kafilede yoktu. Courtois da kadroda değildi. Huijsen dizinden sakat. Mourinho dokuz değişiklikle çıktı.",
+      "Goller: 5' Dumfries, 63' Carlos Espí, 74' Vinícius (asist Carreras), 90+1' Lunin kendi kalesine.",
+      "Arda LaLiga 2026/27: 17 maçta 5 gol, 7 asist, ortalama reyting 8,07 (FotMob). Son lig maçı Osasuna: 79 dakika, 1 gol, 1 asist, reyting 9,3.",
+      "Real Bros notu: Rotasyon olur. Ama Arda dinç kaldıysa, pazar günü ilk on birde ve kendi yerinde olmalı.",
+      "Kaynaklar: ESPN, FotMob, Defensa Central, realmadrid.com, FútbolFantasy."
+    ],
+    video: ""
+  },
+  {
+    id: "sayi-14-ne-dinlendi-ne-oynadi",
+    kategori: "KÖŞE YAZISI",
+    tarih: "2026-12-18",
+    baslik: "Ne dinlendi, ne oynadı",
+    ozet: "Herkes \"Arda oynamadı\" diyor. Asıl soru başka: Arda neden Ávila'ya götürüldü?",
+    yazar: "Real Bros",
+    sayi: 14,
+    metin: [
+      "Herkes \"Arda oynamadı\" diyor. Asıl soru başka: Arda neden Ávila'ya götürüldü?",
+      "Dinlenecekse Bellingham gibi evde kalırdı. Oynayacaksa sahaya girerdi. İkisi de olmadı.",
+      "Futbolcu gözüyle söylüyoruz: bir oyuncu için en zor şey budur. Yola çıkarsın, 90 dakika izlersin. Ne dinlenirsin, ne ritim tutarsın.",
+      "Rakamlar: Bu sezon orta saha oyuncuları 21 gol attı. Bu, Mbappé hariç tüm forvetlerin toplamından 6 fazla. Bu takımda gol orta sahadan geliyor. O orta sahanın en üretken isimlerinden biri Ávila'da 90 dakikayı kenardan izledi.",
+      "İki isim, aynı tercih. 28 Kasım, Alavés: Mourinho \"Ya Arda'yı çıkaracaktım ya Vinícius'u\" dedi. Değişiklik Arda oldu, Real Madrid maçı 1-2 kaybetti. 17 Aralık, Ávila: Vinícius ilk 11'de başladı, gol attı. Arda kafiledeydi, 90 dakika kulübede kaldı.",
+      "Kimseyi suçlamıyoruz. Soruyoruz: tercih hep aynı yöne düşüyorsa, bunun adı tesadüf mü?",
+      "Real Bros görüşü: Arda dinç. Pazar Riazor'da ilk on birde olmalı. Oyunu, top merkezde ayağına geldiğinde büyüyor; Bellingham ile Mbappé arasındaki koridor onun yeri. Pazar 60. dakikada ilk değişiklik yine Arda olursa, bunu haksızlık olarak görürüz.",
+      "Arda'nın hakkını biz savunmayacağız da kim savunacak?",
+      "Sizce pazar Arda nerede oynamalı: 10 numarada mı, sağ kanatta mı? YouTube yorumlarına yazın."
+    ],
+    video: ""
+  },
+  {
+    id: "arda-piyasa-degeri-120-milyon",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-12-15",
+    baslik: "Arda Güler'in değeri 120 milyon euroya çıktı",
+    ozet: "Transfermarkt'ın La Liga güncellemesinde Arda Güler'in piyasa değeri 100 milyondan 120 milyon euroya yükseldi.",
+    yazar: "Real Bros",
+    metin: [
+      "Transfermarkt, 15 Aralık'taki La Liga güncellemesinde Arda Güler'in piyasa değerini 120 milyon euroya çıkardı.",
+      "Ekim ayında bu rakam 100 milyon euroydu. Yani iki ayda yüzde 20'lik bir artış.",
+      "Real Bros yorumu: Bu rakamları biz yazmıyoruz, sahadaki performans yazıyor. 'Madrid seviyesinde değil' diyenler bu tabloya bir daha baksın."
+    ],
+    kaynak: { ad: "Fotomaç", url: "https://www.fotomac.com.tr/haberler/2026/12/15/arda-gulerin-piyasa-degeri-ne-kadar-kac-milyon-euro-aralik-2026" },
+    video: ""
+  },
+  {
+    id: "osasuna-5-0-arda-macin-adami",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-12-14",
+    baslik: "Osasuna'ya 5 gol: Arda gol attı, asist yaptı, maçın adamı oldu",
+    ozet: "Real Madrid, Bernabéu'da Osasuna'yı 5-0 yendi. Arda Güler bu sezon La Liga'da 6. kez maçın oyuncusu seçildi.",
+    yazar: "Real Bros",
+    metin: [
+      "Real Madrid, La Liga'nın 16. haftasında Santiago Bernabéu'da Osasuna'yı 5-0 mağlup etti.",
+      "Arda Güler 69. dakikada ceza yayının üzerinden attığı şutla skoru 3-0'a getirdi. İkinci yarıda Bernardo Silva'nın golünde de asisti yapan oydu.",
+      "Arda Güler maçın oyuncusu seçildi. Bu, bu sezon La Liga'da altıncı kez oluyor.",
+      "FootballTransfers'ın analizine göre Arda bu sezon tüm kulvarlarda 21 maçta 6 gol, 12 asist üretti. Mourinho onu sağ kanatta oynatıyor, Arda içeri kat edip oyunu kuruyor.",
+      "Real Bros yorumu: Biz bunu aylardır söylüyoruz. Arda'yı doğru yerde oynatırsan, maçı o kazandırır."
+    ],
+    kaynak: { ad: "A Haber", url: "https://www.ahaber.com.tr/spor/2026/12/14/yine-yeniden-arda-guler-osasuna-maciyla-birlikte-real-madridde-6-kez-macin-oyuncusu-secildi" },
+    kaynak2: { ad: "FootballTransfers", url: "https://www.footballtransfers.com/en/transfer-news/es-la-liga/2026/12/arda-guler-emerges-as-real-madrids-new-leader" },
+    video: "https://youtu.be/_nj9GWCi_cU"
+  },
+  {
+    id: "arda-sozlesme-2032",
+    kategori: "ARDA GÜLER",
+    tarih: "2026-11-18",
+    baslik: "Resmi: Arda Güler 2032'ye kadar Real Madrid'de",
+    ozet: "Real Madrid, Arda Güler'in sözleşmesini 30 Haziran 2032'ye kadar uzattığını açıkladı.",
+    yazar: "Real Bros",
+    metin: [
+      "Real Madrid, kasım ayında yaptığı resmi açıklamayla Arda Güler'in sözleşmesini uzattığını duyurdu.",
+      "Yeni sözleşme 30 Haziran 2032'ye kadar geçerli. Kulüp açıklamasında maaş ya da serbest kalma bedeli paylaşılmadı.",
+      "Real Bros yorumu: Kiralık, satış, 'gidiyor' haberleri yapanlara en net cevap bu imza oldu."
+    ],
+    kaynak: { ad: "Vanguard", url: "https://www.vanguardngr.com/2026/11/arda-guler-signs-new-real-madrid-contract-until-2032/" },
+    video: "https://youtu.be/ubYPvafzpfE"
+  },
+  {
+    id: "real-bros-neden-var",
+    kategori: "KÖŞE YAZISI",
+    tarih: "2026-12-19",
+    baslik: "Real Bros neden var?",
+    ozet: "Bir ailenin kendi futbol hikâyesini Arda Güler'in yaşadıklarında görmesiyle başladı. 30 kişilik yayınlardan bugüne.",
+    yazar: "Real Bros",
+    metin: [
+      "Bu kanal bir hevesle açılmadı. Babamızın ve benim futbolda yaşadıklarımızı, Arda Güler'in Madrid'de yaşadıklarında gördük. Haksızlığı tanıyoruz, çünkü sahada biz de yaşadık.",
+      "İlk yayınlarda 30 kişiydik, bazen 100. Ama söylediğimiz şey değişmedi: futbol konuşuruz, kimsenin özel hayatını değil. Haksızlık varsa söyleriz, takımın içindeki sorunu söyleriz, yanlış mevkide oynatılan oyuncuyu söyleriz.",
+      "Kalemimiz satılık değil. Arda hata yaparsa onu da söyleriz. Mbappé hak ederse onu da alkışlarız. Biz kimseyi korumuyoruz, doğruyu koruyoruz.",
+      "Real Bros Journal da bunun yazılı hali. Her gün tek konu, net söz, kaynaklı haber."
+    ],
+    video: ""
+  },
+  {
+    id: "hatirladiniz-mi-arda-imza",
+    kategori: "HATIRLADINIZ MI?",
+    tarih: "2026-12-19",
+    baslik: "6 Temmuz 2023: Arda Güler'in Madrid'e imza attığı gün",
+    ozet: "Real Madrid resmi açıklamayı yaptı, Arda Güler Fenerbahçe'den Bernabéu'ya geçti. O günden bugüne neler değişti?",
+    yazar: "Real Bros",
+    metin: [
+      "6 Temmuz 2023'te Real Madrid resmi sitesinden açıklamayı yaptı: Arda Güler artık Real Madrid oyuncusu.",
+      "O gün herkes aynı soruyu sordu: Bu yaşta Madrid'de forma bulabilir mi? Bugün soru değişti. Artık konuşulan, ne kadar süre alacağı ve hangi mevkide oynatılması gerektiği.",
+      "Real Bros olarak bizim cevabımız hep aynı: Arda'yı doğru yerde oynatın, gerisini o halleder."
+    ],
+    kaynak: { ad: "Real Madrid (resmi)", url: "https://www.realmadrid.com/en-US/news/club/announcements/official-announcement-arda-guler-06-07-2023" },
+    video: "https://youtu.be/q5hRZdpTmy4"
+  },
+  {
+    id: "journal-yayinda",
+    kategori: "REAL BROS",
+    tarih: "2026-12-19",
+    baslik: "Real Bros Journal yayında",
+    ozet: "Real Madrid ve Arda Güler gündemi artık yazılı olarak da burada. Haber, analiz, köşe yazısı.",
+    yazar: "Real Bros",
+    metin: [
+      "Bir Türk YouTuber'ın ilk dijital gazetesi. Her gün Real Madrid ve Arda Güler gündemi, kaynaklarıyla birlikte.",
+      "Her haberin kendi sayfası var, kendi linki var. Paylaşın, videoya geçin, yorumunuzu yayında söyleyin.",
+      "Kimseden korkmuyoruz. Doğruları haykırmaktan vazgeçmeyeceğiz."
+    ],
+    video: ""
+  }
+];
