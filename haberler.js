@@ -6,6 +6,75 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "arda-guler-guardian-2026-en-iyi-38",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-25",
+    "baslik": "Arda Güler, Guardian'ın 2026 listesinde dünyanın en iyi 38. futbolcusu",
+    "ozet": "İngiliz gazetesinin 100 kişilik listesinde geçen yıl 71. sıradaydı. Bir yılda 33 basamak çıktı, listedeki tek Türk o.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, İngiliz gazetesi The Guardian 2026'nın en iyi 100 futbolcusunu açıkladı. Arda Güler 38. sırada. Listedeki tek Türk futbolcu da o.",
+      "Asıl hikâye yükselişte. Arda geçen yılki listede 71. sıradaydı. Yani bir yılda tam 33 basamak çıktı.",
+      "Zirvede Harry Kane var, ikinci Lamine Yamal, üçüncü Kylian Mbappé. Jude Bellingham altıncı oldu. Diğer Madridliler: Cucurella 21, Vinícius 24, Courtois 36, Valverde 39 ve Diomande 44.",
+      "Süper Lig'den de iki isim listede: Trabzonspor'dan Salah 64., Galatasaray'dan Osimhen 67. sırada.",
+      "Real Bros notu: 38 güzel, ama bize sorarsanız az bile. Bir yılda 71'den 38'e gelen adamın seneye nerede olacağını siz düşünün. Sizce Arda bu listede kaçıncı olmalıydı?"
+    ],
+    "kaynak": {
+      "ad": "Diken",
+      "url": "https://www.diken.com.tr/guardian-secti-2026nin-en-iyi-100-futbolcusu/"
+    },
+    "kaynak2": {
+      "ad": "Milliyet Skorer",
+      "url": "https://www.milliyet.com.tr/skorer/arda-guler-2026nin-en-iyi-38-futbolcusu-secildi-7739929"
+    },
+    "video": ""
+  },
+  {
+    "id": "kenan-yildiz-kolo-muani-woltemade-uclu-iddia",
+    "kategori": "KENAN YILDIZ",
+    "iddia": true,
+    "tarih": "2026-12-25",
+    "baslik": "Kenan Yıldız dönünce Juventus'ta yeni üçlü: Kolo Muani ve Woltemade ile yan yana",
+    "ozet": "İtalyan basınına göre Spalletti bu hücum hattını düşünüyor. Ama acele yok, Kenan Bologna maçına yedek başlayabilir.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Juventus'ta Kenan Yıldız'lı planlar yapılıyor. TuttoJuve'nin Sky Sport'a dayandırdığı habere göre hoca Luciano Spalletti, Kenan'ı Randal Kolo Muani ve Nick Woltemade ile aynı hücum hattında oynatmayı düşünüyor.",
+      "Bu şimdilik bir ihtimal. Önce Kenan'ın ilk 11'de başlayacak güce gelmesi lazım.",
+      "Kenan 3 Ocak'taki Bologna deplasmanı için hazır görünüyor. Ama maça yedek başlayabilir. Ayağından ameliyat olmuştu, dönüşünde de gribe yakalanıp Roma maçını kaçırdı. Spalletti onu yavaş yavaş geri getirmek istiyor.",
+      "Real Bros notu: İki uzun forvet, yanlarında topu ayağına alan Kenan. Kulağa çok hoş geliyor. Ama Spalletti acele etmemekte haklı. Beş dakika erken dönsün diye bir ay daha kaybetmeyelim."
+    ],
+    "kaynak": {
+      "ad": "TuttoJuve",
+      "url": "https://www.tuttojuve.com/altre-notizie/juventus-yildiz-torna-disposizione-bologna-spalletti-pensa-tridente-kolo-muani-woltemade-805628"
+    },
+    "video": ""
+  },
+  {
+    "id": "bellingham-real-madrid-2033-sozlesme-iddia",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-25",
+    "baslik": "Bellingham için 2033 iddiası: Real Madrid sözleşme masasını kurdu",
+    "ozet": "Cadena SER'e göre kulüp, Jude Bellingham'a Vinícius seviyesinde maaş vermeye hazırlanıyor. İmza henüz yok.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Real Madrid sıradaki imzayı Jude Bellingham'dan istiyor. İspanyol radyosu Cadena SER'e göre kulüp, sözleşmesini 2033'e kadar uzatmak için çalışmaya başladı. Şu anki sözleşmesi 2029'da bitiyor.",
+      "Konuşulan maaş yılda net 22 milyon euro civarında. Bu, Vinícius'un aldığı yazılan rakamla aynı. Yani kulüp Bellingham'ı takımın en çok kazananlarının yanına koymak istiyor.",
+      "Transfer gazetecisi Fabrizio Romano da işin çok yakında biteceğini söylüyor. Bellingham tarafının isteği ise Şampiyonlar Ligi için yarışan, kazanan bir takım.",
+      "Altını çizelim, bu bir iddia. İmza yok, kulüpten resmî açıklama da görmedik.",
+      "Real Bros notu: Arda 2032'ye kadar imzaladı, Bellingham da 2033 derse bu orta saha yıllarca bizim. İkisi yan yana oynadıkça birbirini büyütüyor. Biz bu imzaya varız."
+    ],
+    "kaynak": {
+      "ad": "Bernabéu Digital",
+      "url": "https://www.bernabeudigital.com/noticias/eleva-apuesta-real-madrid-renovar-bellingham-2033-349974"
+    },
+    "kaynak2": {
+      "ad": "Billionaires.Africa",
+      "url": "https://www.billionaires.africa/2026/12/24/england-star-jude-bellingham-in-talks-to-stay-at-real-madrid-until-2033/"
+    },
+    "video": ""
+  },
+  {
     "id": "arda-guler-aralik-ayin-oyuncusu-adayi",
     "kategori": "ARDA GÜLER",
     "tarih": "2026-12-24",
