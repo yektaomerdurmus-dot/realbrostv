@@ -4,18 +4,19 @@ on:
 permissions: { contents: read }
 jobs:
   dene:
-    runs-on: macos-26
+    runs-on: ${{ matrix.makine }}
+    strategy: { fail-fast: false, matrix: { makine: [macos-15, macos-latest] } }
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - run: xcodebuild -version && brew install xcodegen && xcodegen generate
+      - run: sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)" && xcodebuild -version && brew install xcodegen && xcodegen generate
       - run: |
           set -o pipefail
           xcodebuild -project RealBrosTV.xcodeproj -scheme RealBrosTV -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath out CODE_SIGNING_ALLOWED=NO build | tee build.log | grep -E "error|warning: |BUILD" || { tail -40 build.log; exit 1; }
       - run: |
           mkdir -p ekran; APP=$(find out/Build/Products -name RealBrosTV.app | head -1); ls "$APP"
           cek() { # ad, simülatör
-            ID=$(xcrun simctl list devices available | grep -F "$2 (" | head -1 | grep -oE '[0-9A-F-]{36}'); echo "$2 $ID"
+            ID=$(xcrun simctl list devices available | grep -F "$2" | head -1 | grep -oE '[0-9A-F-]{36}'); echo "$2 $ID"
             xcrun simctl boot $ID; xcrun simctl bootstatus $ID -b
             xcrun simctl status_bar $ID override --time 9:41 --batteryState charged --batteryLevel 100 --wifiBars 3 --cellularBars 4
             xcrun simctl install $ID "$APP"
@@ -23,6 +24,6 @@ jobs:
               xcrun simctl launch --terminate-running-process $ID com.realbrostv.app $a; sleep 25
               xcrun simctl io $ID screenshot --type=png ekran/$1_$n.png; n=$((n+1)); done
             xcrun simctl shutdown $ID; }
-          cek iphone "iPhone 17 Pro"; cek ipad "iPad Pro 13-inch (M5)"
+          cek iphone "iPhone 17 Pro"; cek ipad "iPad Pro 13-inch"
       - uses: actions/upload-artifact@v4
-        with: { name: ekran, path: ekran }
+        with: { name: "ekran-${{ matrix.makine }}", path: ekran }
