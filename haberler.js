@@ -69,6 +69,35 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "alperen-sengun-mvp-listesi-6-sira",
+    "gorsel": "",
+    "kategori": "NBA",
+    "tarih": "2026-12-26",
+    "baslik": "Alperen Şengün MVP listesinde 6. sıraya indi",
+    "ozet": "NBA'in yeni MVP listesinde Cooper Flagg, Alperen'in önüne geçti. Milli yıldızımız ise Jokic ve Curry'nin üstünde.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, NBA'in haftalık MVP listesi yenilendi. Alperen Şengün geçen hafta 5. sıradaydı, bu hafta 6. sırada. Yerini Dallas'ın genç yıldızı Cooper Flagg aldı.",
+      "İlk dört değişmedi: Wembanyama, Doncic, Giannis, Tatum. Alperen'in hemen arkasında Jokic var, onun arkasında Curry. Yani hâlâ çok sağlam bir yerde duruyor.",
+      "Rakamları da ortada: 27 maçta 22,5 sayı, 8,9 ribaund, 7,4 asist ortalaması. Şutlarının yüzde 56,3'ünü sokuyor.",
+      "Karışmasın: Bu listeyi de MVP'yi de taraftar oyu belirlemiyor, MVP'yi medya seçiyor. Bizim oyumuz All-Star için. İlk oy sonuçları 29 Aralık'ta açıklanacak, o gün oylar üç kat sayılacak.",
+      "Real Bros notu: Bir sıra aşağı indi diye üzülmek yok. Cevabı sahada verir. Sıradaki maç evinde Oklahoma City Thunder'a karşı: 27 Aralık Pazar, Türkiye saatiyle 23:30, İsviçre saatiyle 21:30."
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/nba_roundup_luka_doncics_status_for_christmas_game_stephen_curry_and_draymond_doubtful_update_mvp_ladder_more/s1_17730_44758790"
+    },
+    "kaynak2": {
+      "ad": "Spor Depor",
+      "url": "https://www.spordepor.com/alperen-sengun-nba-mvp-listesinde-geriledi"
+    },
+    "video": ""
+  },
+  {
     "id": "arda-guler-radio-marca-aralik-en-iyi-11",
     "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg?width=1280",
     "fotoKredi": "Santiago Bernabéu (arşiv). Fotoğraf: Zoser / Wikimedia Commons (CC BY 4.0)",
