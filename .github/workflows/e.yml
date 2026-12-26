@@ -1,0 +1,15 @@
+name: Ekran cek
+on: { push: { branches: [ekran-cek] } }
+permissions: { contents: write }
+jobs:
+  e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm i playwright@1.50.0 && npx playwright install --with-deps chromium && node c.js
+      - run: |
+          cd o && git init -q -b ekran-cikti && git add . && git -c user.name=e -c user.email=e@users.noreply.github.com commit -qm ekran
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ekran-cikti
