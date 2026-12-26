@@ -1,0 +1,11 @@
+Performing Streamed Install
+Success
+      name=com.realbrostv.tv.AnaEkran
+      packageName=com.realbrostv.app
+Starting: Intent { cmp=com.realbrostv.app/com.realbrostv.tv.AnaEkran }
+Status: ok
+LaunchState: COLD
+Activity: com.realbrostv.app/com.realbrostv.tv.AnaEkran
+TotalTime: 697
+WaitTime: 717
+Complete
