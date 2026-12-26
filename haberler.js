@@ -6,6 +6,69 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "arda-guler-vinicius-diomande-ilk-11",
+    "gorsel": "",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-26",
+    "baslik": "Vinícius ile Diomande birlikte başlarsa Arda Güler'in yeri ne olur?",
+    "ozet": "El Gol Digital'e göre Mourinho iki kanadı yan yana oynatınca ilk kesilen isim Arda oluyor. Sıradaki sınav 3 Ocak'ta Getafe maçı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, 3 Ocak'taki Getafe maçı öncesi soru şu: Mourinho, Vinícius ile Diomande'yi birlikte sahaya sürerse kim kenara gelir? İspanyol El Gol Digital'in cevabı net: Önce Arda Güler.",
+      "Gazeteye göre Vinícius, Diomande ve Mbappé'nin üçü birden ilk 11'de başladığında Arda ile Bellingham hiç yan yana başlamadı. Hep birinden biri dışarıda kaldı. Arda'nın olmadığı maçlar Rayo, Roma ve AEK.",
+      "Dürüst olalım, o üçlüyle sonuç da geldi. Aynı habere göre başladıkları altı maçın altısı da kazanıldı, 23 gol atıldı. Ama takım bu altı maçın beşinde gol yedi. Yani önde şenlik var, arkada kapı açık.",
+      "Bu bir gazete yorumu. Mourinho'nun Getafe 11'i için verdiği bir karar yok.",
+      "Real Bros notu: Aralıkta ligin en çok asist yapan adamını kenara çekmek kolay iş değil. Arda formunu korusun, hoca başkasını düşünsün. Siz olsanız kimi yedek bırakırdınız?"
+    ],
+    "kaynak": {
+      "ad": "El Gol Digital",
+      "url": "https://www.elgoldigital.com/futbol/real-madrid-cf/vinicius-diomande-juntos-mourinho-guler-once"
+    },
+    "video": ""
+  },
+  {
+    "id": "olise-mbappe-konate-real-madrid-transfer-iddia",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-26",
+    "baslik": "Olise transferinde yeni iddia: Mbappé ve Konaté onu Real Madrid'e çağırıyor",
+    "ozet": "L'Équipe'e dayandırılan habere göre iki Fransız, milli takım arkadaşlarını ikna etmeye çalışıyor. Bayern ise yeni sözleşme için masada.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Michael Olise dosyasına bu sefer soyunma odası da girdi. Bernabéu Digital'in L'Équipe'e dayandırdığı habere göre Kylian Mbappé ile Ibrahima Konaté, Fransa Milli Takımı'ndan arkadaşları Olise'ye Real Madrid'i anlatıyor.",
+      "Bayern Münih de boş durmuyor. İddiaya göre Olise'ye yılda 20 milyon avronun üstünde maaşla yeni sözleşme önerdiler, oyuncu daha cevap vermedi. Anlaşma çıkmazsa Bayern 2027'de satışı artık tamamen kapatmıyor.",
+      "Aynı haberde bir not daha var: Real Madrid'in ilk önceliği hâlâ Erling Haaland.",
+      "Şunu unutmayalım, ortada resmî bir şey yok. Ne Real Madrid ne Bayern ne de oyuncular bu haberde konuşmuş.",
+      "Real Bros notu: Arkadaş telefonu güzel şey ama sözleşmeyi telefon imzalamıyor. Bayern masadan kalkmadan bu transfer olmaz. Sizce önce Olise mi, Haaland mı?"
+    ],
+    "kaynak": {
+      "ad": "Bernabéu Digital",
+      "url": "https://www.bernabeudigital.com/primer-plano/desvela-equipe-mbappe-konate-convencen-olise-fichar-real-madrid-350003"
+    },
+    "video": ""
+  },
+  {
+    "id": "mbappe-haaland-gol-karsilastirma-25-21",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "tarih": "2026-12-26",
+    "baslik": "Mbappé mi, Haaland mı? Golde Mbappé önde, bitiricilikte Haaland",
+    "ozet": "Mbappé bu sezon kulübünde 25 gol attı, Haaland 21. Ama Norveçli, girdiği pozisyona göre daha çok gol çıkarıyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Haaland'ın adı Real Madrid ile anılırken Defensa Central onu Mbappé ile yan yana koydu. Gol sayısında Mbappé önde: Bu sezon kulüp maçlarında 25 gol, Haaland'da 21.",
+      "İş bitiriciliğe gelince tablo dönüyor. Haaland, pozisyonlarından beklenenin 5,7 gol üstünde. Mbappé ise 1,2 üstünde. Yani Haaland az pozisyondan çok gol çıkarıyor.",
+      "Mbappé'nin farkı oyunun içinde olması. Beş asisti var, Haaland'ın asisti yok. Ligde arkadaşlarına 35 şut hazırlattı, Haaland 9. Tabii ikisi farklı liglerde oynuyor, onu da hesaba katın.",
+      "Real Bros notu: Mbappé'yi eleştirdiğimiz de oldu ama hakkını verelim, 25 gol 5 asist az iş değil. Haaland gelirse ikisi yan yana ne yapar, siz söyleyin."
+    ],
+    "kaynak": {
+      "ad": "Defensa Central",
+      "url": "https://defensacentral.com/actualidad/haaland-marca-45-goles-esperados-mas-mbappe-pero-frances-fabrica-mas-ocasiones-participa-mas-en-juego_348557_102.html"
+    },
+    "video": ""
+  },
+  {
     "id": "arda-guler-radio-marca-aralik-en-iyi-11",
     "gorsel": "https://commons.wikimedia.org/wiki/Special:FilePath/Estadio_Santiago_Bernab%C3%A9u_Madrid.jpg?width=1280",
     "fotoKredi": "Santiago Bernabéu (arşiv). Fotoğraf: Zoser / Wikimedia Commons (CC BY 4.0)",
