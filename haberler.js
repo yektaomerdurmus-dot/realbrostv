@@ -6,6 +6,52 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "kenan-yildiz-28-aralik-takimla-antrenman",
+    "gorsel": "",
+    "kategori": "KENAN YILDIZ",
+    "iddia": true,
+    "tarih": "2026-12-27",
+    "baslik": "Kenan Yıldız yarın takımla: 28 Aralık'ta tam antrenmana dönmesi bekleniyor",
+    "ozet": "İtalyan basınına göre Kenan Juventus'la çalışmalara başlıyor. Hedef 3 Ocak'taki Bologna maçı, ilk 11'de olup olmayacağı belli değil.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Kenan Yıldız'dan beklediğimiz haber yaklaşıyor. SpazioJ'ye göre Kenan, 28 Aralık'tan itibaren Juventus'ta takımla tam antrenmana dönüyor. TuttoJuve de aynı tarihi yazıyor. Kulüpten bir açıklama görmedik, o yüzden şimdilik iddia diyoruz.",
+      "Kenan bu sezon ligde sadece 73 dakika oynayabildi. 69'u ilk haftadaki Frosinone maçında, 4'ü Monza maçında. Arada sol ayağından ameliyat oldu, sonra ateşlenip Roma maçını kaçırdı.",
+      "Sıradaki maç 3 Ocak Pazar, Bologna deplasmanı. Türkiye saatiyle 22:45, İsviçre saatiyle 20:45. Kadroda olması bekleniyor. Ama Spalletti onu hemen ilk 11'e mi koyar, yoksa yavaş yavaş mı ısındırır, daha belli değil.",
+      "Real Bros notu: 73 dakika Kenan'a da bize de az geldi. Yine de acele yok. Önce bir hafta sağlam çalışsın, gerisi gelir. Siz olsanız Bologna'da ilk 11'de başlatır mıydınız?"
+    ],
+    "kaynak": {
+      "ad": "SpazioJ",
+      "url": "https://www.spazioj.it/2026/12/26/bologna-juventus-spalletti-ritrova-yildiz-formazione-scelte-3-gennaio/"
+    },
+    "kaynak2": {
+      "ad": "TuttoJuve",
+      "url": "https://www.tuttojuve.com/altre-notizie/yildiz-pronto-rientro-definitivo-spalletti-studia-inserirlo-805804"
+    },
+    "video": ""
+  },
+  {
+    "id": "vinicius-ocak-kiralik-arsenal-transfer-iddia",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-27",
+    "baslik": "Vinícius için ocak iddiası: Real Madrid kiralık teklifi bile dinler",
+    "ozet": "Sky Sports'a dayandırılan transfer haberinde Arsenal'in adı geçiyor. Ama Mourinho'nun kışın satış istemediği de yazılıyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Vinícius dosyasına yeni bir iddia eklendi. Bernabéu Digital'in Sky Sports'a dayandırdığı habere göre Real Madrid, Vini için gelecek teklifleri dinlemeye açık. Buna önce kiralık verme formülü de dahil.",
+      "Adı geçen kulüp Arsenal. Ama Vini onların ilk tercihi değil. Önce Leipzig'in kanat oyuncusu Antonio Nusa'yı istiyorlar, o iş olmazsa Vinícius'a dönebilirler.",
+      "Aynı haberde bunun tersini söyleyenler de var. AS'a göre Mourinho kışın satış istemiyor, kulüp Vini ile geleceğini sezon sonunda konuşacak. Fransız RMC de oyuncunun ocakta ayrılmak istemediğini söylüyor. Sözleşmesi 2032'ye kadar.",
+      "Real Bros notu: Vinícius gibi bir oyuncuyu ocakta kiralık vermek bize pek inandırıcı gelmedi. Kaynaklar bile birbirini tutmuyor. Resmî bir şey çıkana kadar bu bir dedikodu. Sizce Vini kalmalı mı?"
+    ],
+    "kaynak": {
+      "ad": "Bernabéu Digital",
+      "url": "https://www.bernabeudigital.com/primer-plano/sky-sports-madrid-escucharia-ofertas-vinicius-enero-incluida-cesion-350007"
+    },
+    "video": ""
+  },
+  {
     "id": "arda-guler-vinicius-diomande-ilk-11",
     "gorsel": "",
     "kategori": "ARDA GÜLER",
