@@ -6,6 +6,30 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "arda-guler-odul-toreni-basarilar-real-bros",
+    "gorsel": "",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-27",
+    "baslik": "Heyecan dorukta: Başarılar Arda Güler, yarın gece kalbimiz Dubai'de",
+    "ozet": "Real Bros ailesi olarak Globe Soccer töreni öncesi Arda'nın yanındayız. 28 Aralık'ta Türkiye saatiyle 18:00'de hepimiz ekran başındayız.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, bu gece uyku zor. Yarın Arda Güler'in gecesi. Globe Soccer Ödülleri 28 Aralık'ta Dubai'de veriliyor. Duyurulan saat Türkiye'de 18:00, İsviçre'de 16:00.",
+      "Arda, Yükselen Oyuncu dalında dünyadan 8 finalistin arasında. Kazananı taraftar oyları ve jüri birlikte belirliyor. LaLiga'nın En İyi Gol ödülü ise zaten onun: Elche'ye kendi yarı sahasından attığı o unutulmaz gol.",
+      "Bir düşünün. Ankara'dan çıkan bir futbolcu, Real Madrid formasıyla dünya sahnesinde ödül bekliyor. Sonuç ne olursa olsun, bu gurur hepimizin.",
+      "Real Bros notu: Arda, şimdiden başarılar. Kupa gelirse beraber seviniriz, gelmezse yine arkandayız. Sen topunu oyna, gerisi gelir. Dostlar, siz de YouTube kanalımızda yorumlara Arda için bir başarı mesajı bırakın!"
+    ],
+    "kaynak": {
+      "ad": "DAZN",
+      "url": "https://www.dazn.com/en-GB/news/football/globe-soccer-awards-2026-nominations-kane-bellingham-yamal/1twdcjidmzgy01d2mohj1c9g9u"
+    },
+    "kaynak2": {
+      "ad": "Madrid Universal",
+      "url": "https://madriduniversal.com/real-madrid-duo-to-receive-la-liga-awards-at-globe-soccer-ceremony/"
+    },
+    "video": "https://youtu.be/XA1lWIK-lyo"
+  },
+  {
     "id": "arda-guler-globe-soccer-yarin-yilin-golu-odulu",
     "gorsel": "",
     "kategori": "ARDA GÜLER",
