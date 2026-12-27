@@ -6,6 +6,57 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "vinicius-psg-mi-arsenal-mi-transfer-celiski",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-27",
+    "baslik": "Vinícius PSG'ye mi, Arsenal'e mi? Herkes başka bir şey söylüyor",
+    "ozet": "Transfer dosyasında iki kulüp, bir sürü çelişki var. Arsenal ocağı zorluyor, PSG 2027'ye bakıyor, Vinícius ise daha karar vermedi.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, bitmeyen dizi devam ediyor: Vinícius gidiyor mu, kalıyor mu? Cevap şu: Ortada resmî bir teklif yok. AS'a dayandırılan haberlere göre Vini de geleceği için henüz karar vermedi.",
+      "Arsenal ocak ayı için daha istekli görünen taraf. Konuşulan formül, sezon sonunda satın alma opsiyonlu kiralık. Ama ilk hedefleri hâlâ Leipzig'li Antonio Nusa. Onun fiyatı 100 milyon avroyu aşabilir, Vini'nin adı da bu yüzden yeniden masaya geldi.",
+      "PSG'de ise ihtiyaç büyük: Kvaratskhelia ve Doué uzun süre yok. Yine de Paris için Vini'ye kısa vadeli çare değil, uzun vadeli yatırım gözüyle bakılıyor. Fransa'dan gelen haberler de 2027'yi işaret ediyor.",
+      "Gelelim çelişkiye. Sky Sports'a dayandırılan habere göre Real Madrid kiralık teklifi bile dinler. Mourinho ise kışın kimsenin gitmeyeceğini söylüyor. Bir yanda menajerlerinin piyasayı yokladığı yazılıyor, öbür yanda Vini'nin ocakta ayrılmak istemediği.",
+      "Real Bros notu: Bize göre ocakta bir şey çıkması zor, asıl hesap yazın görülür. Bugün illa birini seçecek olsak, ocak için Arsenal, yaz için PSG deriz. Ama bu bizim tahminimiz, haber değil. Sizce hangisi, yoksa Madrid'de kalır mı?"
+    ],
+    "kaynak": {
+      "ad": "Madrid Universal / Yahoo Sports",
+      "url": "https://sports.yahoo.com/soccer/articles/arsenal-psg-monitor-vinicius-real-073600083.html"
+    },
+    "kaynak2": {
+      "ad": "Madrid Voice / Yahoo Sports",
+      "url": "https://sports.yahoo.com/soccer/articles/real-madrid-star-yet-decide-102900026.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "vinicius-sorunu-rakamlar-yedek-real-madrid",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "tarih": "2026-12-27",
+    "baslik": "Bitmeyen Vinícius sorunu: Ligde 13 maçta 3 gol, kulübede gerginlik",
+    "ozet": "Geçen sezon ligde 16 gol atan Vinícius bu sezon 3 golde. Yanına ceza, yedeklik ve Riazor'daki tribün olayı da eklendi.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, transfer lafı durduk yere çıkmadı. Fichajes.net'in verdiği rakamlara göre Vinícius bu sezon ligde 13 maçta 3 gol, 3 asist yaptı. Bütün kulvarlarda 19 maçta 5 golü var. Geçen sezon ligi 16 golle bitirmişti.",
+      "Saha dışı da sakin değil. Villarreal maçında kırmızı kart görüp 4 maç ceza aldı. Döndüğünde yerinde Diomande vardı, Mourinho da onu yedeğe çekti.",
+      "Son olay Riazor'da yaşandı. Isınırken tribün ona laf attı, o da ağlama hareketi yapıp skoru gösterdi. Kulüp görevlisi Chendo araya girdi, teknik ekipten biri de kulübeye oturmasını istedi.",
+      "Hakkını da verelim: Mourinho onu açıkça savundu, dünyanın en iyilerinden biri olduğunu söyledi. Ama kimsenin yeri garanti değil, Vini'nin de.",
+      "Real Bros notu: Vini'nin yeteneğini tartışmıyoruz. Bu kulübe kupa kazandırmış adam. Ama tribüne cevap vermeyi bırakıp topla cevap vermesi lazım. 3 Ocak'ta Getafe var, fırsat orada."
+    ],
+    "kaynak": {
+      "ad": "Fichajes.net",
+      "url": "https://www.fichajes.net/noticias/vinicius-lia-enfado-staff-mercado-agita-20261220.html"
+    },
+    "kaynak2": {
+      "ad": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50842722/mourinho-defends-vinicius-junior-benching-madrid-win"
+    },
+    "video": ""
+  },
+  {
     "id": "kenan-yildiz-28-aralik-takimla-antrenman",
     "gorsel": "",
     "kategori": "KENAN YILDIZ",
