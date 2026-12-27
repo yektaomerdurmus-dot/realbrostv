@@ -6,6 +6,32 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "kenan-yildiz-psg-arsenal-100-milyon-transfer-iddia",
+    "gorsel": "",
+    "kategori": "KENAN YILDIZ",
+    "iddia": true,
+    "tarih": "2026-12-27",
+    "baslik": "Kenan Yıldız'ı hem PSG hem Arsenal mi istiyor? 80 milyon euroluk iddia",
+    "ozet": "Gazzetta'ya dayandırılan transfer haberine göre PSG 80 milyon euroluk teklif hazırlıyor. Juventus ise 100 milyondan aşağısını düşünmüyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Kenan Yıldız'ın peşinde iki dev kulüp var deniyor: Paris Saint-Germain ve Arsenal. Monza-News'un Gazzetta dello Sport'a dayandırdığı habere göre PSG 80 milyon euroluk bir teklif hazırlıyor. Juventus'un biçtiği değer ise 100 milyon euro.",
+      "PSG'nin derdi belli: Kvaratskhelia ve Doué uzun süre yok, hücuma adam arıyorlar. İngiliz Metro'dan aktarılan habere göre Arsenal de hücumun sol tarafını güçlendirmek istiyor, Kenan'ın adı orada geçiyor.",
+      "Juventus onu bırakmak istemiyor. Ama aynı habere göre kulübün parası sıkışık, ocakta 100 milyon euro gelirse masaya oturabilirler. Kenan'ın sözleşmesi 2030'a kadar.",
+      "Altını çizelim: Bunların hepsi iddia. Ne PSG'nin ne Arsenal'in açıklanmış resmî bir teklifi var.",
+      "Real Bros notu: Bu sezon 73 dakika oynamış bir oyuncuya 80 milyon konuşuluyorsa, herkes Kenan'ın ne olduğunu biliyor demektir. Bize göre ocakta acele etmesin, önce sahaya dönüp ritmini bulsun. Sizce hangisi yakışır: Paris mi, Londra mı, yoksa Torino'da devam mı?"
+    ],
+    "kaynak": {
+      "ad": "Monza-News",
+      "url": "https://www.monza-news.it/news/295485476358/calciomercato-il-psg-prepara-80-milioni-per-yildiz-lo-scenario-che-interessa-anche-varela"
+    },
+    "kaynak2": {
+      "ad": "Metro / Head Topics",
+      "url": "https://uk.headtopics.com/news/juventus-willing-to-sell-kenan-yildiz-for-100m-amid-91061708"
+    },
+    "video": ""
+  },
+  {
     "id": "vinicius-psg-mi-arsenal-mi-transfer-celiski",
     "gorsel": "",
     "kategori": "REAL MADRID",
