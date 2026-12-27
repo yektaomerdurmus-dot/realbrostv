@@ -6,6 +6,89 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "arda-guler-globe-soccer-yarin-yilin-golu-odulu",
+    "gorsel": "",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-27",
+    "baslik": "Arda Güler için yarın Dubai gecesi: Yılın golü ödülü onun, ikincisi yolda mı?",
+    "ozet": "LaLiga'nın En İyi Gol ödülü 28 Aralık'taki Globe Soccer töreninde veriliyor. Arda aynı gece Yükselen Oyuncu finalinde de yarışıyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, yarın akşamı boş bırakın. Globe Soccer Ödülleri 28 Aralık Pazartesi Dubai'de sahiplerini buluyor. Daha önce duyurulan saat Türkiye'de 18:00, İsviçre'de 16:00.",
+      "Ödüllerden biri zaten belli. LaLiga'nın açıkladığına göre geçen sezonun En İyi Gol ödülü Arda Güler'in. Mart ayında Elche'ye kendi yarı sahasından attığı o golü hatırlarsınız. Kaleci Dituro'nun önde olduğunu gördü, gerisini top anlattı.",
+      "İkincisi ise açık: Arda, Yükselen Oyuncu dalında 8 finalistten biri. Rakiplerinden biri takım arkadaşı Diomande, biri de Barcelona'dan Cubarsí. Kazananı yarın öğreneceğiz.",
+      "Aynı gece bir Real Madridli daha ödül alıyor: Carlos Espí, LaLiga'nın En İyi 23 Yaş Altı Oyuncusu seçilmişti.",
+      "Real Bros notu: Birini cebe koyduk, ikincisi için de umutluyuz. Ama kazanamazsa da üzülmek yok, o golü dünya zaten izledi. Sizce Yükselen Oyuncu ödülü de Arda'ya gelir mi?"
+    ],
+    "kaynak": {
+      "ad": "Madrid Universal",
+      "url": "https://madriduniversal.com/real-madrid-duo-to-receive-la-liga-awards-at-globe-soccer-ceremony/"
+    },
+    "kaynak2": {
+      "ad": "DAZN",
+      "url": "https://www.dazn.com/en-GB/news/football/globe-soccer-awards-2026-nominations-kane-bellingham-yamal/1twdcjidmzgy01d2mohj1c9g9u"
+    },
+    "video": ""
+  },
+  {
+    "id": "alperen-sengun-thunder-mac-gunu-27-aralik",
+    "gorsel": "",
+    "kategori": "NBA",
+    "tarih": "2026-12-27",
+    "baslik": "Bu akşam Alperen Şengün var: Houston – Oklahoma City, saat 23:30",
+    "ozet": "Thunder'da Shai Gilgeous-Alexander yok, Holmgren de yok. Alperen'e büyük fırsat. Üç kat oy günü ise salı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, maç günü. Alperen Şengün'lü Houston Rockets bu akşam evinde Oklahoma City Thunder'ı ağırlıyor. Türkiye saatiyle 23:30, İsviçre saatiyle 21:30.",
+      "Houston 22 galibiyet, 8 yenilgiyle Batı'da 3. sırada. Oklahoma City 17-14 ile 9. sırada. Son maçında Alperen 27 sayı, 11 ribaund, 7 asist yapmış, Houston Philadelphia'yı 124-97 geçmişti.",
+      "Rakibin hastanesi dolu. Heavy'nin haberine göre yıldızları Shai Gilgeous-Alexander ayak bileği yüzünden oynamıyor. Chet Holmgren, Jalen Williams, Cason Wallace ve Ajay Mitchell de yok. Bizde Jabari Smith Jr.'ın durumu maça yakın belli olacak.",
+      "Gelelim oylara. Maçı beklerken bugünkü oyunuzu verin. NBA'in açıkladığı takvimde üç kat sayılan sıradaki gün 29 Aralık Salı: Türkiye'de sabah 08:00'de, İsviçre'de 06:00'da başlıyor. Telefona alarm kurun.",
+      "Real Bros notu: Rakip eksik diye rahatlamak yok, Toronto'yu unutmadık. Topu Alperen'e verin, gerisini o halleder. Skor tahmininiz ne?"
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "iHeart / 1340 The Game",
+      "url": "https://1340thegame.iheart.com/content/2026-12-27-thunder-vs-rockets-injury-report-dec-27/"
+    },
+    "kaynak2": {
+      "ad": "NBA (oy günleri)",
+      "url": "https://www.nba.com/news/voting-for-2027-nba-all-star-game-set-to-tip-off-on-dec-15"
+    },
+    "video": ""
+  },
+  {
+    "id": "alperen-sengun-icin-ne-dediler-durant-van-gundy-parsons",
+    "gorsel": "",
+    "kategori": "NBA",
+    "tarih": "2026-12-27",
+    "baslik": "Alperen Şengün için ne dediler? Durant, Van Gundy ve Parsons'tan övgü",
+    "ozet": "Eski koç Stan Van Gundy onu ligin en iyi beş oyuncusu arasına yazıyor. Chandler Parsons'a göre Houston'ın açık ara en iyisi.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Amerika'da artık Alperen Şengün konuşuluyor. Üç isim, üç övgü.",
+      "Eski NBA koçu Stan Van Gundy lafı dolandırmadı. Ona göre Alperen şu an ligin en iyi beş oyuncusundan biri ve sezonun en iyi beşi için oyunu ona verirdi.",
+      "Eski Houston oyuncusu Chandler Parsons'a göre Alperen bütün sezon takımın açık ara en iyisi. Wembanyama ve Doncic'in sezonları yüzünden hak ettiği kadar konuşulmadığını da söylüyor. Houston'ı şampiyonluk adayı görüyor.",
+      "Takım arkadaşı Kevin Durant ise Philadelphia maçından sonra oyununun sadeleştiğini anlattı: \"Artık oyalanmak yok.\" Yani Alperen topu alıyor, işi uzatmadan bitiriyor.",
+      "Real Bros notu: Biz bunu yıllardır söylüyoruz, Amerika yeni yeni duyuyor. Ama dürüst olalım, MVP listesinde 6. sırada, yani önünde daha yol var. Siz onu ilk beşe yazar mısınız?"
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "Eurohoops (Van Gundy)",
+      "url": "https://www.eurohoops.net/tr/nba-news-tr/2054786/nbain-eski-kocundan-alperen-sengune-buyuk-ovgu-ligin-en-iyi-bes-oyuncusundan-biri/"
+    },
+    "kaynak2": {
+      "ad": "Yardbarker (Durant)",
+      "url": "https://www.yardbarker.com/nba/articles/re_energized_thunder_face_alperen_sengun_rockets/s1_17045_44763187"
+    },
+    "video": ""
+  },
+  {
     "id": "kenan-yildiz-psg-arsenal-100-milyon-transfer-iddia",
     "gorsel": "",
     "kategori": "KENAN YILDIZ",
@@ -419,7 +502,7 @@ window.HABERLER = [
       "ad": "Haber Aktüel",
       "url": "https://www.haberaktuel.com/arda-guler-la-ligada-ayin-oyuncusu-adayi-oldu-3550716"
     },
-    "video": ""
+    "video": "https://www.youtube.com/watch?v=bN52p_dhRzo"
   },
   {
     "id": "kenan-yildiz-psg-iddia-bologna-donus",
@@ -518,7 +601,7 @@ window.HABERLER = [
       "ad": "Defensa Central",
       "url": "https://defensacentral.com/actualidad/madrid-mourinho-esta-2-goles-superar-record-arsenal-gano-8-partidos-fase-liga-champions_348473_102.html"
     },
-    "video": ""
+    "video": "https://www.youtube.com/watch?v=ZE9nptgyC70"
   },
   {
     "id": "alperen-sengun-27-sayi-philadelphia-houston-124-97",
@@ -548,7 +631,7 @@ window.HABERLER = [
       "ad": "The Sports Leader",
       "url": "https://www.thesportsleader.com/2026/12/23/alperen-sengun-rockets-prolong-76ers-losing-skid/"
     },
-    "video": ""
+    "video": "https://www.youtube.com/watch?v=G4hlUVIUKrg"
   },
   {
     "id": "arda-guler-21-net-firsat-ronaldo-rekoru",
@@ -572,7 +655,7 @@ window.HABERLER = [
       "ad": "Fotomaç",
       "url": "https://www.fotomac.com.tr/realmadrid/2026/12/22/arda-guler-tarih-yazdi"
     },
-    "video": ""
+    "video": "https://www.youtube.com/watch?v=nj3_TZj6ofk"
   },
   {
     "id": "real-madrid-ocak-transfer-yok-endrick-kaliyor",
