@@ -130,7 +130,7 @@ aside .blok{margin-bottom:18px}
     <a href="#/k/ARDA GÜLER" data-k="ARDA GÜLER">Arda Güler</a>
     <a href="#/k/REAL MADRID" data-k="REAL MADRID">Real Madrid</a>
     <a href="#/k/KENAN YILDIZ" data-k="KENAN YILDIZ">Kenan Yıldız</a>
-    <a href="#/k/NBA" data-k="NBA">NBA</a>
+    <a href="#/k/NBA" data-k="NBA">Alperen Şengün</a>
     <a href="#/k/KÖŞE YAZISI" data-k="KÖŞE YAZISI">Köşe Yazısı</a>
     <a href="#/k/HATIRLADINIZ MI?" data-k="HATIRLADINIZ MI?">Hatırladınız mı?</a>
     <a href="#/maclar" data-k="maclar">Maçlar</a>
@@ -173,7 +173,7 @@ function lead(h){
 }
 function bolum(ad, liste){
   if (!liste.length) return "";
-  return `<div class="bolum"><a href="#/k/${e(ad)}">${e(ad)}</a><a class="tum" href="#/k/${e(ad)}">Tümü ›</a></div><div class="izgara">${liste.slice(0,4).map(kart).join("")}</div>`;
+  return `<div class="bolum"><a href="#/k/${e(ad)}">${e(ad==="NBA"?"Alperen Şengün · NBA":ad)}</a><a class="tum" href="#/k/${e(ad)}">Tümü ›</a></div><div class="izgara">${liste.slice(0,4).map(kart).join("")}</div>`;
 }
 const saat=(d,z)=>d.toLocaleTimeString("tr-TR",{timeZone:z,hour:"2-digit",minute:"2-digit"});
 // Başlangıcından 3 saat sonra maç listeden düşer.
@@ -224,7 +224,7 @@ function anasayfa(kat){
     const l = sirali.filter(h => h.kategori === kat);
     const ust = kat === "NBA" ? `<div style="margin-top:22px">${oyBant()}</div>${nbaMaclar(3)}` : "";
     if (!l.length) return `<div class="wrap"><div class="bolum"><span>${e(kat)}</span></div><p style="color:var(--soluk)">Bu bölümde yakında haber olacak.</p></div>`;
-    return `<div class="wrap">${ust}<div class="bolum"><span>${e(kat)}</span></div><div class="izgara">${l.map(kart).join("")}</div></div>`;
+    return `<div class="wrap">${ust}<div class="bolum"><span>${e(kat==="NBA"?"Alperen Şengün · NBA":kat)}</span></div><div class="izgara">${l.map(kart).join("")}</div></div>`;
   }
   const futbol = sirali.filter(h=>h.kategori!=="NBA"); const yeni = futbol.slice(0,6); const ilk = yeni.find(h=>h.video) || futbol[0]; const kalan = futbol.filter(h=>h!==ilk);
   const yan = [...kalan.filter(h=>h.video).slice(0,1), ...kalan.filter(h=>!h.video)].slice(0,2);
