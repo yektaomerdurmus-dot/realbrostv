@@ -1,10 +1,48 @@
 // REAL BRO'S JOURNAL — haber listesi.
 // Yeni haber = bu listenin EN ÜSTÜNE bir blok eklemek. Tasarıma dokunulmaz.
-// kategori: "ARDA GÜLER" | "REAL MADRID" | "KÖŞE YAZISI" | "HATIRLADINIZ MI?" | "KENAN YILDIZ" | "NBA"
+// kategori: "ARDA GÜLER" | "REAL MADRID" | "KÖŞE YAZISI" | "HATIRLADINIZ MI?" | "KENAN YILDIZ" | "NBA" | "DÜNYA FUTBOLU"
 // buton: { ad, url } verilirse yazının altında kırmızı düğme çıkar (ör. oy linki).
 // gorsel: kendi fotoğraflarınız (ör. "img/stud.jpg"). Boş bırakılırsa kapak tasarımla oluşur.
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
+  {
+    "id": "globe-soccer-2026-tum-kazananlar-listesi",
+    "gorsel": "",
+    "kategori": "DÜNYA FUTBOLU",
+    "tarih": "2026-12-28",
+    "baslik": "Globe Soccer 2026'da bütün kazananlar: Mbappé, Putellas, Drogba, Ronaldo ve PSG",
+    "ozet": "Dubai'deki gecede kim hangi ödülü aldı? En iyi kulüp PSG, en iyi kadın futbolcu Putellas, kariyer ödülü Drogba'ya.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Erkeklerde yılın oyuncusu ve en iyi forvet Kylian Mbappé. Kadınlarda yılın oyuncusu Alexia Putellas. Kariyer ödülü Didier Drogba'nın, tüm zamanların en iyisi ödülü Cristiano Ronaldo'nun oldu.",
+      "Kulüp ödüllerini PSG topladı: en iyi kulüp PSG, en iyi teknik direktör Luis Enrique, en iyi başkan Nasser Al-Khelaifi. Kadınlarda en iyi kulüp Barcelona.",
+      "Mevkilere göre: orta sahada Vitinha, defansta Hakimi, kalede Arsenal'den David Raya. Yükselen oyuncu ödülü Barcelona'dan Pau Cubarsí'ye, Orta Doğu'nun en iyisi ödülü João Félix'e gitti. Maradona Ödülü ise Arda Güler'in."
+    ],
+    "kaynak": {
+      "ad": "beIN SPORTS (kazananlar listesi)",
+      "url": "https://www.beinsports.com/en-us/soccer/articles/psg-and-the-winners-of-the-2026-globe-soccer-awards-2026-12-28"
+    },
+    "video": ""
+  },
+  {
+    "id": "lamine-yamal-laliga-sezonun-oyuncusu-2025-26",
+    "gorsel": "",
+    "kategori": "DÜNYA FUTBOLU",
+    "tarih": "2026-12-28",
+    "baslik": "Lamine Yamal LaLiga'da sezonun oyuncusu seçildi",
+    "ozet": "Barcelona'nın yıldızı LaLiga 2025/26 sezonun oyuncusu ödülünü Dubai'deki Globe Soccer töreninde aldı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Barcelona'nın yıldızı Lamine Yamal, LaLiga 2025/26 sezonunun en iyi oyuncusu ödülünü Dubai'deki Globe Soccer töreninde aldı. Ödülü sahnede eski Barcelona ve İspanya oyuncusu Luis García verdi.",
+      "Yamal ligde 28 maçta 16 gol, 11 asistle oynadı ve Barcelona'nın şampiyonluğunda büyük pay sahibi oldu. Aynı gece teknik direktörü Hansi Flick de LaLiga'da yılın teknik direktörü seçildi.",
+      "Rakibimiz olsa da hakkını veririz: Yamal bu ödülü hak etti. Aynı gece Arda'mız da LaLiga'da yılın golünü attı."
+    ],
+    "kaynak": {
+      "ad": "Tribuna",
+      "url": "https://tribuna.com/en/news/2026-12-28-lamine-yamal-wins-202526-la-liga-best-player-award-in-dubai"
+    },
+    "video": ""
+  },
   {
     "id": "arda-guler-maradona-odulu-yilin-golu-globe-soccer-2026",
     "gorsel": "",
