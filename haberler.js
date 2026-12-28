@@ -96,7 +96,7 @@ window.HABERLER = [
     "metin": [
       "Globe Soccer'da ödülleri Real Madrid'in oyuncuları aldı ama kulüp eli boş döndü. En iyi kulüp PSG, en iyi teknik direktör Luis Enrique, en iyi başkan Nasser Al-Khelaifi oldu.",
       "Dünyanın en büyük kulübü takım olarak büyüklerin arasında adını duyuramıyorsa, sorunu sahada değil yönetimde aramak lazım.",
-      "En İyi Orta Saha ödülünde Bellingham ve Valverde de adaydı, ödülü PSG'nin Portekizli oyuncusu Vitinha aldı. Real Bros olarak bize göre Bellingham'ın en iyi yeri defansif orta saha. Vitinha da oyunu geriden yönetiyor ve ödülü alıp götürdü."
+      "En İyi Orta Saha ödülünde Bellingham ve Valverde de adaydı, ödülü PSG'nin Portekizli oyuncusu Vitinha aldı. Bellingham orta sahada beklentileri karşılayamadı. Biz Real Bros olarak bunu hep söylüyoruz: Bellingham'ın Real Madrid'de oynadığı yer yanlış. Onun en iyi yeri defansif orta saha. Vitinha da oyunu geriden yönetiyor ve ödülü alıp götürdü."
     ],
     "kaynak": {
       "ad": "beIN SPORTS (kazananlar listesi)",
