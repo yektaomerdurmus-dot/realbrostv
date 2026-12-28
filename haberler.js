@@ -6,6 +6,27 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "yazik-alperen-sengun-emegi-bosa-gitti-udoka-disiplin",
+    "gorsel": "",
+    "kategori": "NBA",
+    "iddia": true,
+    "tarih": "2026-12-28",
+    "baslik": "Yazık, Alperen'in emeği boşa gitti: Takım ayak uyduramadı, Udoka sessiz kaldı",
+    "ozet": "36 sayı, 18 ribaund... Alperen'in müthiş gecesine takım arkadaşları ayak uyduramadı. Real Bros maçı baştan sona izledi.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Oklahoma City maçını baştan sona izledik. Alperen Şengün 36 sayı ve 18 ribaundla sahadaki en iyi oyuncuydu, ama bütün gücü takımın disiplinsizliğine yenik düştü.",
+      "Maç içinde Alperen'in defalarca koçu Ime Udoka'ya döndüğünü, \"bu şekilde olmaz, kaybedeceğiz\" diye tepki gösterdiğini gördük. Ama kenardan ses çıkmadı. Bazı oyuncuların değişmesi, takıma disiplin gelmesi gerekirken Udoka sessiz kaldı, oyuncuları idare edemedi.",
+      "Sahada herkes kendini göstermeye çalıştı, ferdi oyun takım oyununun önüne geçti. Alperen'in maç sonu sözleri de bunu anlatıyor: \"Rakibi 20 sayıyla yıkacakmış gibi çıkıyoruz, çok iyi olduğumuzu düşünüyoruz. Bu yanlış, arkadaşlarıma da söyledim.\" Alperen çok üzgündü.",
+      "Real Bros yorumu: Alperen'in müthiş gecesine takım arkadaşları ayak uyduramadı. Houston bu disiplinsizliği çözmezse Alperen'in emeği boşa gitmeye devam eder. Not: Udoka ve saha içi gözlemler, maçı izleyen biri olarak Real Bros'un yorumudur."
+    ],
+    "kaynak": {
+      "ad": "NBC Sports (maç istatistiği)",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/alperen-sengun-records-36-18-4-2-2-line-in-loss"
+    },
+    "video": ""
+  },
+  {
     "id": "kenan-yildiz-juventus-120-milyon-psg-arsenal-iddia",
     "gorsel": "",
     "kategori": "KENAN YILDIZ",
