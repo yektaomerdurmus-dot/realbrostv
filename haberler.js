@@ -6,6 +6,31 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "kenan-yildiz-juventus-120-milyon-psg-arsenal-iddia",
+    "gorsel": "",
+    "kategori": "KENAN YILDIZ",
+    "iddia": true,
+    "tarih": "2026-12-28",
+    "baslik": "Kenan Yıldız için Juventus'tan 120 milyon şartı: PSG ve Arsenal sırada",
+    "ozet": "PSG'nin Kenan için 80-100 milyon euroyu gözden çıkardığı iddia ediliyor. Romano'ya göre Juventus'un başlangıç fiyatı 120 milyon.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Kenan Yıldız haberleri gündemi sarsıyor. Fransa'da L'Équipe ve İtalya'da Gazzetta dello Sport, PSG'nin Kenan için Juventus'un kapısını çaldığını yazdı. Sakatlıklarla forvet hattı eriyen PSG'nin 80 milyon euroyu gözden çıkardığı, Juventus'un ise en az 100 milyon istediği iddia ediliyor.",
+      "Fabrizio Romano ise çıtayı yükseltti: Juventus'un başlangıç fiyatı 120 milyon euro. Romano'ya göre şu an sadece bilgi almak için telefonlar açılmış, resmî teklif yok. Sky Italia da kulüpler arasında bir pazarlık olmadığını söylüyor.",
+      "Kancalar da çoğalıyor: İngiliz basınına göre Arsenal Kenan için yeniden harekete geçti, Real Madrid'in de oyuncunun çevresiyle temas kurduğu yazılıyor.",
+      "Real Bros yorumu: Juventus daha önce Kenan'ı alacak kulübün 100 milyonu vermesi gerektiğini söylüyordu. Şimdi teklifler 80-100 milyona yaklaşınca 120 milyon konuşulmaya başlandı. Bu tam bir pazarlık savaşı. Juventus bu fırsatın bir daha eline geçmeyeceğini biliyor. Bizim için tek önemli olan Kenan'ın kariyeri için doğru adımı atması. Unutmayın, şu an hepsi iddia."
+    ],
+    "kaynak": {
+      "ad": "Sky Sport Italia",
+      "url": "https://sport.sky.it/calciomercato/2026/12/28/juve-yildiz-psg-calciomercato-news"
+    },
+    "kaynak2": {
+      "ad": "TEAMtalk (Arsenal)",
+      "url": "https://teamtalk.com/arsenal/transfer-news-kenan-yildiz-new-enquiries-juventus-exit-stance-softens-sources"
+    },
+    "video": ""
+  },
+  {
     "id": "globe-soccer-2026-tum-kazananlar-listesi",
     "gorsel": "",
     "kategori": "DÜNYA FUTBOLU",
