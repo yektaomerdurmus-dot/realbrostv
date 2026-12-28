@@ -6,6 +6,28 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "alperen-sengun-takas-mi-edilecek-real-bros-iddiasi",
+    "gorsel": "",
+    "kategori": "NBA",
+    "iddia": true,
+    "tarih": "2026-12-28",
+    "baslik": "Real Bros iddiası: Houston böyle giderse Alperen Şengün takas masasına gelebilir",
+    "ozet": "Alperen 36 sayı atıyor, takım kaybediyor. All-NBA'ye seçilirse maaşı yükselecek. Houston bu yükü taşır mı?",
+    "yazar": "Real Bros",
+    "metin": [
+      "Son maçları izliyoruz. Alperen her gece mücadele ediyor, koçu Udoka'ya defalarca tepki gösteriyor, ama takım iki maç kazanıp iki maç kaybediyor. Kendi sahasında yıkılmayacak maçları ferdi hatalarla, top kayıplarıyla veriyor. Takım kaybedince Alperen MVP yarışında da geriye düşüyor.",
+      "Alperen 2024'te Houston'la 5 yıllık, 185 milyon dolarlık uzatmayı imzaladı. Ama bu sezon All-NBA takımına seçilirse NBA kurallarına göre çok daha yüksek bir maaşa hak kazanabilir. Bize göre Houston'ın önündeki büyük soru bu: Alperen'i takımın en yüksek ücretli yıldızı yapacak mı, yoksa bu yükü taşımamak için takası mı düşünecek?",
+      "Unutmayın, sezon başında Alperen'in adı takas söylentilerinde geçmişti ve Real Bros olarak duyduklarımıza göre Boston ile bir takas konuşulmuştu. O takas olsaydı Alperen bugün Tatum'un yanında oynuyordu.",
+      "Alperen'in kendisi de daha önce bu konuda net konuşmuştu: Takas olursa oyuncunun bunu engelleyemeyeceğini, nereye giderse gitsin en iyi basketbolunu oynamak için mücadele edeceğini söylemişti.",
+      "REAL BROS İDDİASI: Houston bu disiplinsiz oyunla belli bir yere ulaşamazsa, Alperen'in geleceği Houston'da soru işareti olur. Sorun Alperen değil; sorun takımın disiplini ve kenardaki sessizlik."
+    ],
+    "kaynak": {
+      "ad": "ESPN (Alperen'in sözleşmesi)",
+      "url": "https://www.espn.com/nba/story/_/id/41930272/rockets-alperen-sengun-agrees-5-year-185m-extension"
+    },
+    "video": ""
+  },
+  {
     "id": "yazik-alperen-sengun-emegi-bosa-gitti-udoka-disiplin",
     "gorsel": "",
     "kategori": "NBA",
