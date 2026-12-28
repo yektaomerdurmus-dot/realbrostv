@@ -32,14 +32,14 @@ window.HABERLER = [
     "kategori": "KENAN YILDIZ",
     "iddia": true,
     "tarih": "2026-12-28",
-    "baslik": "Kenan Yıldız için Juventus'tan 120 milyon şartı: PSG ve Arsenal sırada",
-    "ozet": "PSG'nin Kenan için 80-100 milyon euroyu gözden çıkardığı iddia ediliyor. Romano'ya göre Juventus'un başlangıç fiyatı 120 milyon.",
+    "baslik": "Real Bros iddiası: Kenan Yıldız bu sezon PSG ya da Arsenal'e gidecek, Juventus fiyatı yükseltiyor",
+    "ozet": "L'Équipe ve Gazzetta'ya göre PSG kapıyı çaldı, Romano'ya göre Juventus 120 milyon istiyor. Bizim iddiamız net: Kenan bu iki kulüpten birine gidecek.",
     "yazar": "Real Bros",
     "metin": [
       "Kenan Yıldız haberleri gündemi sarsıyor. Fransa'da L'Équipe ve İtalya'da Gazzetta dello Sport, PSG'nin Kenan için Juventus'un kapısını çaldığını yazdı. Sakatlıklarla forvet hattı eriyen PSG'nin 80 milyon euroyu gözden çıkardığı, Juventus'un ise en az 100 milyon istediği iddia ediliyor.",
       "Fabrizio Romano ise çıtayı yükseltti: Juventus'un başlangıç fiyatı 120 milyon euro. Romano'ya göre şu an sadece bilgi almak için telefonlar açılmış, resmî teklif yok. Sky Italia da kulüpler arasında bir pazarlık olmadığını söylüyor.",
       "Kancalar da çoğalıyor: İngiliz basınına göre Arsenal Kenan için yeniden harekete geçti, Real Madrid'in de oyuncunun çevresiyle temas kurduğu yazılıyor.",
-      "Real Bros yorumu: Juventus daha önce Kenan'ı alacak kulübün 100 milyonu vermesi gerektiğini söylüyordu. Şimdi teklifler 80-100 milyona yaklaşınca 120 milyon konuşulmaya başlandı. Bu tam bir pazarlık savaşı. Juventus bu fırsatın bir daha eline geçmeyeceğini biliyor. Bizim için tek önemli olan Kenan'ın kariyeri için doğru adımı atması. Unutmayın, şu an hepsi iddia."
+      "REAL BROS İDDİASI: Kenan Yıldız bu sezon Juventus'tan ayrılacak ve PSG ya da Arsenal'e gidecek. Onu en çok isteyen Luis Enrique: PSG büyük sakatlıklarla boğuşuyor ve Kenan kendini kanıtlamış, parlak bir oyuncu. Arsenal da onu kolay kolay kaptırmak istemiyor.", "Juventus daha önce Kenan'ı alacak kulübün 100 milyonu vermesi gerektiğini söylüyordu. Teklifler 80-100 milyona yaklaşınca birden 120 milyon konuşulmaya başlandı. Bize göre bu, fiyatı yükseltme telaşı. Juventus bu fırsatın bir daha eline geçmeyeceğini biliyor. Yukarıdaki transfer haberleri L'Équipe, Gazzetta dello Sport, Fabrizio Romano ve İngiliz basınının iddiaları. Son paragraf ise Real Bros'un kendi iddiası."
     ],
     "kaynak": {
       "ad": "Sky Sport Italia",
