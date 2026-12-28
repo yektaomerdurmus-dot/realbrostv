@@ -6,6 +6,30 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "kenan-yildiz-takima-dondu-juventus-bologna",
+    "gorsel": "",
+    "kategori": "KENAN YILDIZ",
+    "tarih": "2026-12-28",
+    "baslik": "Kenan Yıldız takıma döndü: Juventus'la çalıştı, sırada Bologna var",
+    "ozet": "Beklenen oldu, Kenan 28 Aralık'ta grupla antrenmandaydı. Hedef 3 Ocak'taki Bologna maçı, ama oynayacağı daha kesin değil.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, dün \"bekleniyor\" demiştik, bugün oldu. Kenan Yıldız tatil dönüşü Juventus'un antrenmanında takımla birlikte çalıştı. İtalyan basınına göre gribi atlattı, artık Spalletti'nin elinde.",
+      "Kenan için uzun bir yoldu. 23 Ağustos'taki Frosinone maçında sol ayağından sakatlandı, kırık çıktı, 31 Ağustos'ta ameliyat oldu. Tam dönüyordu, bu sefer de hastalanıp Roma maçını kaçırdı.",
+      "Sıradaki maç 3 Ocak'ta Bologna deplasmanı. Ardından 6 Ocak'ta Torino derbisi, 10 Ocak'ta Inter deplasmanı var. Bologna'da oynayıp oynamayacağı daha belli değil, buna önümüzdeki antrenmanlar karar verecek.",
+      "Real Bros notu: Transfer lafları dönüp duruyor ama bize göre bugünün en güzel haberi bu. Kenan sağlıklı ve sahada. Acele etmesin, sağlam dönsün. Sizce Bologna'da kaç dakika oynar?"
+    ],
+    "kaynak": {
+      "ad": "Tifo Juventus",
+      "url": "https://www.tifojuventus.it/2026/12/28/juventus-yildiz-torna-in-gruppo-spalletti-sorride-in-vista-del-bologna-imprevisto-per-mckennie/"
+    },
+    "kaynak2": {
+      "ad": "Napoli Magazine",
+      "url": "https://www.napolimagazine.com/calcio/articolo/juventus-yildiz-in-gruppo-intoppo-per-mckennie-seduta-individuale-a-causa-dell-aereo-in-ritardo-28-12-2026"
+    },
+    "video": ""
+  },
+  {
     "id": "alperen-sengun-takas-mi-edilecek-real-bros-iddiasi",
     "gorsel": "",
     "kategori": "NBA",
