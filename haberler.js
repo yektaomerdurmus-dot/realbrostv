@@ -6,6 +6,30 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "arda-guler-10-asist-real-madrid-resmi-site",
+    "gorsel": "",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-28",
+    "baslik": "Real Madrid'den Arda Güler dosyası: Bu sezonun 10 asisti",
+    "ozet": "Kulübün resmî sitesi Arda'nın asistlerini ayrı bir içerik yaptı. Bu akşam da Dubai'de ödül gecesi var.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, bu sefer övgü gazeteden değil, kulübün kendisinden. Real Madrid'in resmî sitesi 28 Aralık tarihli içeriğinin başlığını \"Arda Güler'in bu sezonki 10 asisti\" diye koydu.",
+      "Sayıya takılanlar olacak, haklısınız. Biz 23 Aralık'ta başka bir kaynağa göre ligde 9, bütün kulvarlarda 13 asist yazmıştık. Kulüp ise 10 diyor. Sayfada maç maç döküme ulaşamadık, o yüzden farkın nereden geldiğini bilmiyoruz.",
+      "Zamanlama da güzel. Globe Soccer Ödülleri bu akşam Dubai'de veriliyor. Duyurulan saat Türkiye'de 18:00, İsviçre'de 16:00. Arda, Yükselen Oyuncu dalında finalist.",
+      "Real Bros notu: 10 olsun, 13 olsun, Arda'nın pası bu takımın en güzel silahlarından biri. Sizin aklınızda en çok hangi asisti kaldı?"
+    ],
+    "kaynak": {
+      "ad": "Real Madrid",
+      "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/las-10-asistencias-de-arda-guler-esta-temporada-28-12-2026"
+    },
+    "kaynak2": {
+      "ad": "DAZN (ödül gecesi)",
+      "url": "https://www.dazn.com/en-GB/news/football/globe-soccer-awards-2026-nominations-kane-bellingham-yamal/1twdcjidmzgy01d2mohj1c9g9u"
+    },
+    "video": ""
+  },
+  {
     "id": "alperen-sengun-36-sayi-18-ribaund-houston-thunder-102-119",
     "gorsel": "",
     "kategori": "NBA",
