@@ -6,6 +6,35 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "alperen-sengun-36-sayi-18-ribaund-houston-thunder-102-119",
+    "gorsel": "",
+    "kategori": "NBA",
+    "tarih": "2026-12-28",
+    "baslik": "Alperen Şengün'den 36 sayı, 18 ribaund ama yetmedi: Houston 102-119 Oklahoma City",
+    "ozet": "Alperen ilk yarıyı 25 sayıyla kapattı. Houston ikinci yarıda dağıldı, eksik Thunder üçlük yağdırdı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, bu yenilgi acıttı. Houston Rockets evinde Oklahoma City Thunder'a 119-102 kaybetti. Alperen Şengün 40 dakikada 36 sayı, 18 ribaund, 4 asist, 2 top çalma ve 2 blok yaptı. Alperen'e helal olsun, elinden geleni yaptı.",
+      "İlk yarı tam onun gecesiydi. Sadece ikinci çeyrekte 20 sayı attı, devreye 25 sayıyla girdi. Houston da soyunma odasına 60-56 önde gitti.",
+      "Maç üçüncü çeyrekte koptu. Durant 74-74'ü buldu ama Thunder 12-1'lik seri yaptı ve son çeyreğe 88-79 önde girdi. Houston 26 üçlükten sadece 5'ini soktu, rakip 36'da 18 yaptı. Jared McCain 29, Nikola Topic 20 sayı attı. Bizde Durant 18'de kaldı.",
+      "Real Bros notu: Rakipte Shai Gilgeous-Alexander ve Holmgren dahil 8 oyuncu yoktu. Houston'ın yedekleri 16 sayı atarken onların yedekleri 48 attı. Alperen tek başına nereye kadar taşısın? Ona yardım lazım, bu kadar basit.",
+      "Sıradaki maç 29 Aralık Salı, deplasmanda Los Angeles Lakers. Aynı gün All-Star oyları da üç kat sayılıyor: Türkiye'de sabah 08:00'de, İsviçre'de 06:00'da başlıyor. Alarmı kurun, Alperen'i yalnız bırakmayalım."
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/alperen-sengun-records-36-18-4-2-2-line-in-loss"
+    },
+    "kaynak2": {
+      "ad": "Dallas Sports Journal",
+      "url": "https://dallassportsjournal.com/rockets-lose-shorthanded-thunder-alperen-sengun-36-18/"
+    },
+    "video": ""
+  },
+  {
     "id": "arda-guler-odul-toreni-basarilar-real-bros",
     "gorsel": "",
     "kategori": "ARDA GÜLER",
