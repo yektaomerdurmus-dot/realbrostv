@@ -6,6 +6,105 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "arda-guler-maradona-odulu-yilin-golu-globe-soccer-2026",
+    "gorsel": "",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-28",
+    "baslik": "Arda Güler'e iki ödül: Maradona Ödülü ve LaLiga'da Yılın Golü",
+    "ozet": "Dubai'de Globe Soccer gecesinde Arda iki ödül aldı. Yılın Golü ödülünü Real Madrid efsanesi Hierro'nun elinden aldı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dubai'deki Globe Soccer gecesinde Arda Güler sahneden iki ödülle indi.",
+      "Elche'ye yaklaşık 70 metreden attığı gol LaLiga'da Yılın Golü seçildi. Bu ödülü Real Madrid'in en büyük efsanelerinden Fernando Hierro'nun elinden aldı. Bir Real Madrid efsanesinden ödül almak ayrı bir gurur.",
+      "Gecenin büyük ödülü de Arda'nın oldu: Maradona Ödülü. Sahnede söylediği söz her şeyi anlatıyor: \"Uzaktan gol atabileceğimi biliyordum, denemeye devam ettim ve başardım.\""
+    ],
+    "kaynak": {
+      "ad": "GOAL Türkiye",
+      "url": "https://www.goal.com/tr/haber/hakimi-yamal-ve-mbappe-2026-globe-soccer-odulleri-nde-one-cikan-isimler-oldu/bltdf7abf1b8b292e1e"
+    },
+    "kaynak2": {
+      "ad": "beIN SPORTS (kazananlar listesi)",
+      "url": "https://www.beinsports.com/en-us/soccer/articles/psg-and-the-winners-of-the-2026-globe-soccer-awards-2026-12-28"
+    },
+    "video": ""
+  },
+  {
+    "id": "real-bros-ailesinden-arda-gulere-tesekkur-maradona",
+    "gorsel": "",
+    "kategori": "KÖŞE YAZISI",
+    "tarih": "2026-12-28",
+    "baslik": "Real Bros ailesinden Arda Güler'e teşekkür: İyi ki varsın Arda!",
+    "ozet": "Arda'nın ödül anı bütün dünyada ekranlara geldi. Maradona'nın adını taşıyan ödülü alması bizi ayrıca gururlandırdı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Arda Güler'in ödül anı bütün dünyada ekranlara geldi. Globe Soccer milyonlarca kişinin takip ettiği, prestijli bir gece yaşattı.",
+      "Maradona, Real Bros olarak en çok sevdiğimiz ve takdir ettiğimiz futbolculardan biri. Onun adını taşıyan ödülü Arda'nın alması bizi ayrıca gururlandırdı.",
+      "Real Bros ailesi olarak Arda Güler'e çok çok teşekkür ediyoruz. İyi ki varsın Arda!"
+    ],
+    "kaynak": {
+      "ad": "Haberler.com",
+      "url": "https://www.haberler.com/spor/arda-guler-dubai-de-duzenlenen-torende-maradona-20570204-haberi/"
+    },
+    "video": ""
+  },
+  {
+    "id": "ronaldo-arda-guler-lamine-yamal-buyuk-isimler-onlar-olacak",
+    "gorsel": "",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-28",
+    "baslik": "Ronaldo'dan Arda Güler sözleri: \"Büyük isimler onlar olacak\"",
+    "ozet": "Cristiano Ronaldo Globe Soccer sahnesinde yeni nesli övdü, Lamine Yamal ve João Félix ile birlikte Arda Güler'in adını andı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Cristiano Ronaldo, Globe Soccer sahnesinde geleceğin futbolcularından bahsederken Lamine Yamal ve João Félix ile birlikte Arda Güler'in adını andı.",
+      "\"Benim neslim, ben, Messi yakında emekli olacağız. Büyük isimler onlar olacak, çocuklar da onları takip edecek.\"",
+      "Efsanenin bu sözleri gecenin en çok konuşulan anlarından biri oldu."
+    ],
+    "kaynak": {
+      "ad": "beIN SPORTS",
+      "url": "https://www.beinsports.com/en-us/soccer/articles/psg-and-the-winners-of-the-2026-globe-soccer-awards-2026-12-28"
+    },
+    "video": ""
+  },
+  {
+    "id": "mbappe-uc-odul-globe-soccer-2026-yilin-oyuncusu",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "tarih": "2026-12-28",
+    "baslik": "Mbappé üç ödülle gecenin yıldızı: Yılın Oyuncusu, En İyi Forvet, Gol Kralı",
+    "ozet": "Mbappé Globe Soccer'da dünyanın en iyi oyuncusu ve en iyi forveti seçildi, LaLiga gol kralı ödülünü de aldı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Globe Soccer gecesinde en çok ödül alan isim Kylian Mbappé oldu: dünyanın en iyi oyuncusu ve en iyi forveti seçildi, LaLiga'da sezonun gol kralı ödülünü de aldı.",
+      "Yılın oyuncusu ödülünü ona Cristiano Ronaldo verdi.",
+      "Kalemimiz satılık değil: Mbappé bu ödülleri hak etti."
+    ],
+    "kaynak": {
+      "ad": "GOAL",
+      "url": "https://www.goal.com/en-za/news/mbappe-s-night-globe-soccer-awards-2026-winners-announced/bltdf7abf1b8b292e1e"
+    },
+    "video": ""
+  },
+  {
+    "id": "real-madrid-kulup-odul-yok-vitinha-bellingham-globe-soccer",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "tarih": "2026-12-28",
+    "baslik": "Real Madrid'de ne oluyor? Oyuncular ödül aldı, kulüp eli boş döndü",
+    "ozet": "En iyi kulüp PSG, en iyi teknik direktör Luis Enrique. Orta sahada Bellingham da adaydı ama ödülü Vitinha aldı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Globe Soccer'da ödülleri Real Madrid'in oyuncuları aldı ama kulüp eli boş döndü. En iyi kulüp PSG, en iyi teknik direktör Luis Enrique, en iyi başkan Nasser Al-Khelaifi oldu.",
+      "Dünyanın en büyük kulübü takım olarak büyüklerin arasında adını duyuramıyorsa, sorunu sahada değil yönetimde aramak lazım.",
+      "En İyi Orta Saha ödülünde Bellingham ve Valverde de adaydı, ödülü PSG'nin Portekizli oyuncusu Vitinha aldı. Real Bros olarak bize göre Bellingham'ın en iyi yeri defansif orta saha. Vitinha da oyunu geriden yönetiyor ve ödülü alıp götürdü."
+    ],
+    "kaynak": {
+      "ad": "beIN SPORTS (kazananlar listesi)",
+      "url": "https://www.beinsports.com/en-us/soccer/articles/psg-and-the-winners-of-the-2026-globe-soccer-awards-2026-12-28"
+    },
+    "video": ""
+  },
+  {
     "id": "arda-guler-10-asist-real-madrid-resmi-site",
     "gorsel": "",
     "kategori": "ARDA GÜLER",
