@@ -6,6 +6,73 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "kenan-yildiz-juventus-ocakta-satmiyor-150-milyon-iddia",
+    "gorsel": "",
+    "kategori": "KENAN YILDIZ",
+    "iddia": true,
+    "tarih": "2026-12-29",
+    "baslik": "Kenan Yıldız ocakta satılık değil: Kapı ancak yazın, 150 milyona açılır",
+    "ozet": "Calciomercato.it'e göre Juventus kış transfer döneminde Kenan'ı bırakmıyor, Kenan da gitmek istemiyor. Ama aynı site akşam başka telden çaldı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Kenan Yıldız dosyasında fren sesi var. İtalyan Calciomercato.it'in kendi bilgisine göre Juventus onu bu ocakta satmayı düşünmüyor. Siteye göre Kenan'ın da ayrılmak gibi bir isteği yok. Sözleşmesi 2030'a kadar.",
+      "Peki ne zaman değişir? Habere göre ancak yazın, o da 150 milyon euroya yakın dev bir teklif gelirse. Dikkat: Bu rakam gelmiş bir teklif değil, Juventus'u düşündürecek seviye olarak yazılıyor.",
+      "PSG'nin ilgisi ise ciddi deniyor. Aynı site akşam saatlerinde ikinci bir haber girdi: Paris büyük bir para hazırlıyor, 100 milyon euro masaya gelirse işler değişebilir. Yani aynı gün, aynı siteden iki ayrı hava. Kesinleşmiş hiçbir şey yok.",
+      "Real Bros notu: Biz iddiamızı söylemiştik, Kenan'ın yolu PSG'ye ya da Arsenal'e çıkar dedik. Bu haber ocak için tersini söylüyor, onu da saklamadan yazıyoruz. Sizce Kenan ocakta mı gider, yazın mı, yoksa Torino'da mı kalır?"
+    ],
+    "kaynak": {
+      "ad": "Calciomercato.it",
+      "url": "https://www.calciomercato.it/2026/12/28/yildiz-subito-al-psg-la-scelta-della-juve-e-lofferta-da-150-milioni-cm/"
+    },
+    "kaynak2": {
+      "ad": "Calciomercato.it (akşam haberi)",
+      "url": "https://www.calciomercato.it/2026/12/28/juventus-yildiz-si-avvicina-al-psg-chi-lo-sostituira/"
+    },
+    "video": ""
+  },
+  {
+    "id": "bellingham-premier-lig-iki-kulup-real-madrid-kalmak-istiyor-iddia",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-29",
+    "baslik": "Bellingham'a İngiltere'den iki kanca: Daha çok para var, o Madrid diyor",
+    "ozet": "Defensa Central'e göre iki büyük Premier Lig kulübü Jude Bellingham'ın transferi için nabız yokladı. Bellingham ise Real Madrid'de kalmak istiyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Jude Bellingham'ın yeni sözleşmesi konuşulurken İngiltere'den de ses geldi. Defensa Central'in haberine göre Premier Lig'in en az iki büyük kulübü onu almanın mümkün olup olmadığını sordu.",
+      "İddiaya göre bu kulüpler Real Madrid'den daha yüksek maaş vermeye hazır. Ama gazete kulüplerin adını da rakamı da yazmıyor. O yüzden buna temkinli bakın.",
+      "Asıl önemli kısım şu: Habere göre Bellingham'ın fikri değişmedi, Bernabéu'da devam etmek istiyor. Ligde 17 maçta 6 gol, 6 asisti var. Tatilden önceki Deportivo maçında da golünü attı.",
+      "Real Bros notu: Para her yerde var, Bernabéu bir tane. Biz Bellingham'ın yerini tartışırız, daha geride oynasın deriz, ama gitmesini istemeyiz. Kulüp imzayı uzatmadan attırsın. Siz ne dersiniz, kalır mı?"
+    ],
+    "kaynak": {
+      "ad": "Defensa Central",
+      "url": "https://defensacentral.com/real-madrid-noticias/bellingham-ha-recibido-interes-2-equipos-premier-pagarian-mas-madrid_348667_102.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "thiago-pitarch-racing-kiralik-real-madrid-transfer-mourinho",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-29",
+    "baslik": "Thiago Pitarch Racing'e kiralık gidiyor: Mourinho'dan 75 dakika alabildi",
+    "ozet": "AS'ye dayandırılan transfer haberine göre Real Madrid ile Racing anlaştı, geriye imza ve resmî açıklama kaldı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Real Madrid'in orta sahasından bir ayrılık geliyor. World Soccer Talk'un AS'ye dayandırdığı habere göre Thiago Pitarch sezon sonuna kadar Racing'e kiralanıyor. Kulüpler anlaştı, ama imza ve resmî açıklama daha yok.",
+      "Gitmeyi isteyen Pitarch'ın kendisi. Bu sezon sadece 75 dakika oynadı. Mourinho yazın kiralık gitmesine izin vermemişti, şimdi fikrini değiştirdiği yazılıyor.",
+      "Sebep olarak iki isim gösteriliyor: Bernardo Silva takıma oturdu, Camavinga da geri döndü. Yani Pitarch'a sıra gelmiyordu.",
+      "Real Bros notu: 75 dakikayla kimse büyümez, gitsin oynasın, güçlenip dönsün. Ama orta sahadan bir kişi eksiliyor, maç trafiği sıkışınca yük Arda Güler'e ve arkadaşlarına biner. Mourinho bu hesabı iyi yapsın."
+    ],
+    "kaynak": {
+      "ad": "World Soccer Talk (AS'ye dayanarak)",
+      "url": "https://worldsoccertalk.com/amp/news/real-madrid-news-and-rumors-today-december-28-2026"
+    },
+    "video": ""
+  },
+  {
     "id": "kenan-yildiz-takima-dondu-juventus-bologna",
     "gorsel": "",
     "kategori": "KENAN YILDIZ",
