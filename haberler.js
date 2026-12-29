@@ -73,6 +73,35 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "alperen-sengun-lakers-mac-gunu-oylar-uc-kat-29-aralik",
+    "gorsel": "",
+    "kategori": "NBA",
+    "tarih": "2026-12-29",
+    "baslik": "Bugün oylar üç kat, gece Lakers var: Alperen Şengün'e çift mesai",
+    "ozet": "Houston, Türkiye saatiyle çarşamba sabahı 06:30'da Los Angeles'ta. Üç kat oy için de yarın sabah 07:59'a kadar vaktiniz var.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, bugün iki işimiz var. Birincisi oy: NBA All-Star oylamasında 29 Aralık oyları üç kat sayılıyor. Türkiye'de bu sabah 08:00'de başladı, yarın sabah 07:59'da bitiyor. İsviçre'de 05:59'a kadar. İlk oy sonuçları da bugün açıklanacak.",
+      "İkincisi maç: Houston Rockets deplasmanda Los Angeles Lakers'la oynuyor. Türkiye saatiyle çarşamba sabahı 06:30, İsviçre saatiyle 04:30. Lakers 24-8 ile Batı'da ikinci, Houston 22-9 ile hemen arkasında üçüncü.",
+      "Lakers'ta gözler Luka Doncic'te. Bacağındaki darbe yüzünden son iki maçı kaçırdı, bu maç için durumu şüpheli. Houston'ın sakat listesi ise boş. İki takım 30 Kasım'da oynadığında Houston 110-105 kazanmış, Alperen 27 sayı, 8 asist yapmıştı.",
+      "Alperen, Thunder yenilgisinden sonra Heavy'nin aktardığına göre bu maça iki gün üzülemeyeceklerini, bugünü unutup Lakers'a hazırlanmaları gerektiğini söyledi. Doğru kafa bu.",
+      "Real Bros notu: 36 sayı, 18 ribaund atıp kaybetmek ağır geldi. Bu sefer takım da yanında dursun. Siz de oyunuzu verin, maçı öyle bekleyin. Skor tahmininiz ne?"
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "Heavy",
+      "url": "https://heavy.com/sports/nba/los-angeles-lakers/injury-report-vs-rockets-december-29/"
+    },
+    "kaynak2": {
+      "ad": "Heavy (Alperen'in sözleri, maç saati)",
+      "url": "https://heavy.com/sports/nba/houston-rockets/alperen-sengun-clear-message-lakers-game/"
+    },
+    "video": ""
+  },
+  {
     "id": "kenan-yildiz-takima-dondu-juventus-bologna",
     "gorsel": "",
     "kategori": "KENAN YILDIZ",
