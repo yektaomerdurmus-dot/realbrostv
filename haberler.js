@@ -6,6 +6,30 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "thiago-pitarch-racing-santander-kiralik-resmi-real-madrid",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "tarih": "2026-12-29",
+    "baslik": "Resmî: Thiago Pitarch Racing Santander'e kiralandı",
+    "ozet": "Sabah iddia diye yazmıştık, Real Madrid açıkladı. Thiago Pitarch sezon sonuna kadar Racing Santander'de oynayacak.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, sabah \"imza ve resmî açıklama kaldı\" demiştik, o da geldi. Real Madrid, Thiago Pitarch'ın Racing Santander'e kiralandığını duyurdu.",
+      "Anlaşma 30 Haziran 2027'ye kadar, yani sezon sonuna kadar. Okuduğumuz haberde satın alma opsiyonundan söz edilmiyor.",
+      "Goal'ün haberine göre Mourinho aralık ortasında bu ayrılığa karşıydı. Pitarch'ın daha çok süre alabileceği bir fırsat çıkınca fikrini değiştirdi.",
+      "Real Bros notu: Genç oyuncu kulübede değil, sahada büyür. Yolu açık olsun, güçlenip dönsün. Sizce seneye Real Madrid kadrosunda yer bulur mu?"
+    ],
+    "kaynak": {
+      "ad": "Goal (Yardbarker üzerinden)",
+      "url": "https://www.yardbarker.com/soccer/articles/official_real_madrid_announce_first_january_departure/s1_17790_44772644"
+    },
+    "kaynak2": {
+      "ad": "Real Madrid (resmî hesap)",
+      "url": "https://x.com/realmadrid/status/2137849134761541702"
+    },
+    "video": ""
+  },
+  {
     "id": "kenan-yildiz-juventus-ocakta-satmiyor-150-milyon-iddia",
     "gorsel": "",
     "kategori": "KENAN YILDIZ",
