@@ -49,6 +49,35 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "alperen-sengun-all-star-ilk-oy-sonuclari-bati-7-sira",
+    "gorsel": "",
+    "kategori": "NBA",
+    "tarih": "2026-12-30",
+    "baslik": "All-Star'da ilk sonuçlar geldi: Alperen Şengün 518 bin oyla Batı'da 7. sırada",
+    "ozet": "Alperen, takım arkadaşı Durant'ın önünde. İlk 5'e girmek için yaklaşık 118 bin oy lazım. Gece ise Lakers'a kaybettik.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, NBA All-Star oylamasında ilk sonuçlar açıklandı. Alperen Şengün 518.560 oyla Batı'da 7. sırada. Hemen altında takım arkadaşı Kevin Durant var, onun oyu 454.741. Helal olsun oy veren herkese.",
+      "Önündeki Anthony Edwards 556.428 oyda, yani arada 38 bin oy var. Beşinci sıradaki Shai Gilgeous-Alexander ise 636.068 oyda. Batı'nın zirvesinde 1 milyon 257 bin oyla Wembanyama, arkasında Doncic ile Curry duruyor.",
+      "İlk 5'i sadece taraftar seçmiyor. Taraftar oyu yüzde 50, oyuncuların oyu yüzde 25, medyanın oyu yüzde 25. Ama en büyük pay bizde, bunu unutmayın.",
+      "Gece sahada ise yüzümüz gülmedi. Houston, Los Angeles'ta Lakers'a 131-113 kaybetti. Luka Doncic 40 sayı attı. Thunder'dan sonra bu üst üste ikinci yenilgi.",
+      "Real Bros notu: Fark kapanmayacak fark değil. Oylama Türkiye saatiyle 20 Ocak sabahı 07:59'a kadar açık. Sıradaki üç kat günü 5 Ocak, Türkiye'de 08:00'de, İsviçre'de 06:00'da başlıyor. İkinci sonuçlar 12 Ocak'ta. Siz bugün oyunuzu verdiniz mi?"
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
+    },
+    "kaynak2": {
+      "ad": "NBA.com (Lakers maçı)",
+      "url": "https://www.nba.com/game/hou-vs-lal-0022600470/box-score"
+    },
+    "video": ""
+  },
+  {
     "id": "thiago-pitarch-racing-santander-kiralik-resmi-real-madrid",
     "gorsel": "",
     "kategori": "REAL MADRID",
