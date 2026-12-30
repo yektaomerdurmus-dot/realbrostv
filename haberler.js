@@ -6,6 +6,30 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "kose-mbappe-arda-guler-ayrilmamasi-gereken-ikili",
+    "gorsel": "",
+    "kategori": "KÖŞE YAZISI",
+    "tarih": "2026-12-30",
+    "baslik": "Real Bros köşesi: Mbappé ve Arda Güler, ayrılmaması gereken ikili",
+    "ozet": "Dubai'de Mbappé yılın oyuncusu oldu, Arda Güler Maradona Ödülü'nü aldı. İkisinin arasındaki bağ, sahadaki gol ve asistten çok daha ileride.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Globe Soccer gecesi Real Madrid için ayrı bir geceydi. Kylian Mbappé yılın en iyi oyuncusu seçildi, ödülü ona Cristiano Ronaldo verdi. Mbappé ayrıca LaLiga gol kralı ödülünü de aldı. Aynı gece Arda Güler Maradona Ödülü'nü ve Elche'ye attığı golle sezonun en iyi golü ödülünü kucakladı.",
+      "Biz ödül gecesini canlı izledik ve bir şey gözümüzden kaçmadı: Arda'nın Mbappé'ye yaptığı asistler konuşulurken Mbappé'nin yüzündeki gülümseme. Bu ikisinin arasındaki bağ, maçta atılan gol ve verilen asistten çok daha ileride.",
+      "Arda topu bırakmadan önce Mbappé'nin nereye koşacağını biliyor. Mbappé de koşusunu Arda'nın pasına göre yapıyor. Bu ezberle olmaz. Bu ikisi futbolu gerçekten yaşıyor, hissediyor.",
+      "Real Bros notu: Real Madrid bu ikiliyi ayırmamalı, tam tersine oyunu bu ikilinin üstüne kurmalı. Arda ilk 11'in vazgeçilmezi olursa gollerin ve kupaların da arkası gelir. Siz ne dersiniz, Mbappé'nin en iyi ortağı Arda mı?"
+    ],
+    "kaynak": {
+      "ad": "beIN SPORTS",
+      "url": "https://www.beinsports.com/en-us/soccer/articles/psg-and-the-winners-of-the-2026-globe-soccer-awards-2026-12-28"
+    },
+    "kaynak2": {
+      "ad": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/sports/football/mbappe-ronaldo-shine-globe-soccer-awards-dubai"
+    },
+    "video": ""
+  },
+  {
     "id": "kenan-yildiz-psg-resmi-teklif-yok-juventus-100-milyon-tuttosport-iddia",
     "gorsel": "",
     "kategori": "KENAN YILDIZ",
@@ -45,6 +69,27 @@ window.HABERLER = [
     "kaynak": {
       "ad": "Mundiario (AS'ye dayanarak)",
       "url": "https://www.mundiario.com/deportes/florentino-perez-frena-renovacion-dos-cracks-real-madrid/20261229230448461291.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "kose-alperen-sengun-yuku-cekiyor-takim-daginik",
+    "gorsel": "",
+    "kategori": "KÖŞE YAZISI",
+    "tarih": "2026-12-30",
+    "baslik": "Real Bros köşesi: Alperen Şengün yükü çekiyor, Houston dağınık",
+    "ozet": "Lakers'a 131-113 yenilgide Alperen 28 sayı, 8 ribaund, 6 asistle yine takımın en iyisiydi. Real Bros görüşü: bu oyun düzeni Alperen'e de takıma da zarar veriyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Houston dün gece Lakers'a 131-113 yenildi. Alperen Şengün 28 sayı, 8 ribaund ve 6 asistle yine takımın en iyisiydi. Ama tek başına yetmiyor, çünkü takımın içinde kopukluk var.",
+      "Sahada düzen yok, herkes topu alıp kendi gidiyor. Durant üçlükten kaçındı, attığı beş üçlüğün hiçbiri girmedi. Lakers ise 17 üçlük buldu. Houston'a acilen istikrarlı bir şutör lazım, alınan oyuncular yetmiyor.",
+      "Real Bros görüşü net: bu antrenör takıma zarar veriyor, en çok da Alperen'e. Alperen oyunu kurabilen, oyun zekâsı çok yüksek, oyunu önceden sezen bir oyuncu. Boyuna ve vücuduna göre inanılmaz estetik bir basketbol oynuyor. Ama bu takımda ondan her şey isteniyor: savunmaya gel, ribaund al, blok yap, sonra hücuma çık, sayı at, asist dağıt.",
+      "İyi bir antrenör ne der? \"Alperen, senden hücumda çok şey bekliyoruz. Estetiğini kullan, atabildiğin kadar at. Ribaund alabilirsen al.\" Böyle bir oyuncuya uzunları tek başına savunma yükünü bindirmek nerede görülmüş?",
+      "Real Bros notu: Alperen istatistiklerini hep yukarı çekiyor. Ama takımın gidişatı onun MVP şansını da zorlaştırıyor. Böyle devam ederse playoff bile tehlikeye girebilir. Ne zaman dur denecek?"
+    ],
+    "kaynak": {
+      "ad": "NBA.com (Lakers maçı)",
+      "url": "https://www.nba.com/game/hou-vs-lal-0022600470/box-score"
     },
     "video": ""
   },
