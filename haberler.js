@@ -6,6 +6,49 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "kenan-yildiz-psg-resmi-teklif-yok-juventus-100-milyon-tuttosport-iddia",
+    "gorsel": "",
+    "kategori": "KENAN YILDIZ",
+    "iddia": true,
+    "tarih": "2026-12-30",
+    "baslik": "Kenan Yıldız için PSG'den resmî teklif yok: Juventus 100 milyonun altına bakmıyor",
+    "ozet": "Tuttosport'a göre PSG'nin transfer bütçesi 80 milyon euro civarında, Juventus ise 120 milyon bekliyor. Kenan bu arada Bologna'ya hazırlanıyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Kenan Yıldız dosyasında rakamlar biraz daha netleşti. İtalyan Tuttosport'un haberine göre PSG'den Juventus'a gelmiş resmî bir teklif yok. Torino'da en az 80 milyon euroluk bir teklif bekleniyordu, o da gelmedi.",
+      "Arada ciddi fark var. Habere göre PSG'nin sol kanat için ayırdığı para 80 milyon euro civarında. Juventus ise 100 milyon garanti para görmeden konuyu açmıyor, beklentisi 120 milyona yakın.",
+      "PSG bu işe Doué ile Kvaratskhelia'nın sakatlıkları yüzünden girdi. Gazete daha ucuz seçenekler olarak João Félix ve Diallo'nun adını da yazıyor. Yani Paris'in tek planı Kenan değil.",
+      "Sahada ise haber güzel: Kenan takımla çalışıyor ve Tuttosport'a göre Bologna'da ilk 11'e dönmeye hazırlanıyor. Kesin kadro daha belli değil.",
+      "Real Bros notu: Biz Kenan'ın yolu PSG'ye ya da Arsenal'e çıkar demiştik. Bu rakamlara bakınca ocak zor görünüyor, onu da dürüstçe söyleyelim. Siz Juventus'un yerinde olsanız 100 milyona evet der miydiniz?"
+    ],
+    "kaynak": {
+      "ad": "Tuttosport",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/29-153567522/yildiz_perch_100_milioni_potrebbero_non_bastare_retroscena_juve-psg_e_come_stanno_davvero_le_cose"
+    },
+    "video": ""
+  },
+  {
+    "id": "rodrygo-militao-sozlesme-bekliyor-real-madrid-iddia",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2026-12-30",
+    "baslik": "Rodrygo ile Militão'nun yeni sözleşmesi bekliyor: Real Madrid önce dizleri görmek istiyor",
+    "ozet": "AS'ye dayandırılan habere göre Real Madrid iki Brezilyalıyla masaya oturmak için acele etmiyor. İkisinin de sözleşmesi Haziran 2028'de bitiyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Real Madrid'de iki Brezilyalının sözleşme dosyası rafta. Mundiario'nun AS'ye dayandırdığı habere göre kulüp Rodrygo ve Éder Militão ile yeni sözleşme konuşmak için acele etmiyor.",
+      "Sebep para ya da küslük değil, sağlık. İkisi de dizinden ağır sakatlık geçirdi. Kulüp önce nasıl döndüklerini görmek istiyor. Habere göre ikisine de değer veriliyor.",
+      "Militão 18 Ekim'de sahalara döndü, o günden beri üç maça ilk 11'de başladı. Rodrygo ise 2 Mart'tan beri yok. İki haftadır takımla çalışıyor, ocakta dönmesi bekleniyor.",
+      "Real Bros notu: Rodrygo dönünce hücumda sıra daha da uzayacak, bu Arda Güler'i de ilgilendirir. Rekabet iyidir, yeter ki yeri isim değil saha belirlesin. Sizce Real Madrid ikisiyle de devam etmeli mi?"
+    ],
+    "kaynak": {
+      "ad": "Mundiario (AS'ye dayanarak)",
+      "url": "https://www.mundiario.com/deportes/florentino-perez-frena-renovacion-dos-cracks-real-madrid/20261229230448461291.html"
+    },
+    "video": ""
+  },
+  {
     "id": "thiago-pitarch-racing-santander-kiralik-resmi-real-madrid",
     "gorsel": "",
     "kategori": "REAL MADRID",
