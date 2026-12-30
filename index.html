@@ -279,8 +279,8 @@ function yonlendir(){
   let kat = "";
   if (yol.startsWith("/haber/")) s.innerHTML = makale(H.find(h => h.id === yol.slice(7)));
   else if (yol === "/maclar") { kat = "maclar"; document.title = "Maç takvimi – Real Bros Journal"; s.innerHTML = maclar(); }
-  else if (yol.startsWith("/y/")) { kat = yol; document.title = yol.slice(3) + " haberleri – Real Bros Journal"; s.innerHTML = yildizSayfa(yol.slice(3)); }
-  else { kat = yol.startsWith("/k/") ? yol.slice(3) : ""; document.title = "Real Bros Journal – Real Madrid ve Arda Güler"; s.innerHTML = anasayfa(kat); }
+  else if (yol.split("/")[1] === "y") { kat = yol; document.title = yol.slice(3) + " haberleri – Real Bros Journal"; s.innerHTML = yildizSayfa(yol.slice(3)); }
+  else { kat = yol.split("/")[1] === "k" ? yol.slice(3) : ""; document.title = "Real Bros Journal – Real Madrid ve Arda Güler"; s.innerHTML = anasayfa(kat); }
   document.querySelectorAll("#menu a[data-k]").forEach(a => a.classList.toggle("aktif", !yol.startsWith("/haber/") && a.dataset.k === kat));
   window.rbKurKutu && rbKurKutu();
   window.scrollTo(0,0);
