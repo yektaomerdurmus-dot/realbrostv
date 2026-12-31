@@ -6,6 +6,76 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "arda-guler-2026-yilin-oyuncusu-madridista-hoy-okurlari",
+    "gorsel": "",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2026-12-31",
+    "baslik": "Taraftar kararını verdi: Real Madrid'de 2026'nın oyuncusu Arda Güler",
+    "ozet": "Madridista Hoy okurlarının oylamasında Arda Güler yüzde 38,8 ile birinci oldu. Mbappé ikinci, Bellingham üçüncü sırada kaldı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, yılın son gününe güzel bir haberle giriyoruz. İspanyol Madridista Hoy sitesi okurlarına sordu: Real Madrid'de 2026'nın oyuncusu kim? Cevap Arda Güler oldu.",
+      "Arda oyların yüzde 38,8'ini aldı. Mbappé yüzde 28'de, Bellingham yüzde 24,7'de kaldı. Valverde ise yüzde 8,1 ile dördüncü. Site, Arda'nın 2026'yı 9 gol ve 20 asistle kapattığını yazıyor.",
+      "Dürüst olalım, bu resmî bir ödül değil. Dört adayı sitenin editörleri seçti, okurlar sosyal medyadan oy verdi. Toplam kaç oy kullanıldığı da açıklanmadı.",
+      "Real Bros notu: Mbappé'nin golleri ortada, ona lafımız yok. Ama taraftar Arda'nın emeğini görüyor, bu da bizi gururlandırıyor. Sizin 2026 oyuncunuz kim?"
+    ],
+    "kaynak": {
+      "ad": "Madridista Hoy",
+      "url": "https://madridistahoy.com/2026/12/30/guler-mejor-jugador-real-madrid-2026"
+    },
+    "video": ""
+  },
+  {
+    "id": "kenan-yildiz-psg-maas-aile-gorusme-tuttosport-sky-iddia",
+    "gorsel": "",
+    "kategori": "KENAN YILDIZ",
+    "iddia": true,
+    "tarih": "2026-12-31",
+    "baslik": "Kenan Yıldız için maaş iddiası: PSG'nin düşündüğü para Juventus'taki kazancının altında",
+    "ozet": "Tuttosport'a göre PSG transfer için Kenan Yıldız'ın ailesiyle temas kurdu ama düşündüğü maaş bugünkünden düşük. Sky Sport Italia ise hâlâ teklif olmadığını yazıyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Kenan Yıldız transfer dosyasında bu kez konu bonservis değil, maaş. İtalyan Tuttosport'un iddiasına göre PSG son günlerde Kenan'ın ailesiyle görüştü. Ama ciddi bir ilerleme yok.",
+      "Gazeteye göre Paris, Kenan'a Désiré Doué'ninkine benzer bir sözleşme düşünüyor: ayda 500 bin euro civarı, yani sezonda yaklaşık 6 milyon. Bu para, Kenan'ın Juventus'ta bugün kazandığından az.",
+      "Sky Sport Italia da temasları doğruluyor ama ortada teklif olmadığını söylüyor. Sky'a göre PSG'nin 70-80 milyon euronun üstüne çıkması beklenmiyor. Juventus ise Kenan'a en az 100 milyon değer biçiyor ve onu satmak istemiyor.",
+      "Real Bros notu: Hem kulübe az, hem oyuncuya az. Böyle transfer olmaz. Kenan'ı isteyen, değerini de verecek. Siz Kenan'ın yerinde olsanız Paris'e gider miydiniz?"
+    ],
+    "kaynak": {
+      "ad": "Tuttosport",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/30-153580905/yildiz-psg_non_basta_convincere_la_juve_il_retroscena_sulla_famiglia_e_le_richieste_del_10"
+    },
+    "kaynak2": {
+      "ad": "Sky Sport Italia",
+      "url": "https://sport.sky.it/calciomercato/2026/12/30/yildiz-juventus-psg-calciomercato-news"
+    },
+    "video": ""
+  },
+  {
+    "id": "real-madrid-tatil-donusu-rodrygo-antrenman-huijsen-asensio-getafe",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "tarih": "2026-12-31",
+    "baslik": "Real Madrid tatilden döndü: Rodrygo takımla çalıştı, bugün antrenman taraftara açık",
+    "ozet": "Mourinho'nun takımı 9 günlük aradan sonra Valdebebas'ta toplandı. Pazar günü Getafe maçı var, Huijsen'in yetişmesi zor görünüyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, tatil bitti. Mourinho'nun Real Madrid'i 9 gün aradan sonra çarşamba akşamüstü Valdebebas'ta yeniden toplandı. Hedef pazar günkü Getafe maçı.",
+      "Günün en güzel haberi Rodrygo. Brezilyalı antrenmanın tamamında takımla çalıştı, sprintlerini de attı. Sahalara ne zaman döneceği ise henüz belli değil.",
+      "Sakatlarda durum karışık. Huijsen'in sağ dizinde bağ zorlanması var, Getafe'ye yetişmesi zor. Asensio'nun ise sağ bacağında yeni bir kırık çıktı. Dönüşü şubat sonunu ya da mart başını bulacak.",
+      "Bugün saat 10.30'da kulüp üyeleri takımı Alfredo Di Stéfano Stadı'nda izleyecek. 4 bin kişilik yer için 9.622 başvuru geldi, kura çekildi.",
+      "Real Bros notu: Rodrygo'ya hoş geldin diyoruz, Asensio'ya da geçmiş olsun. Getafe maçında Arda Güler'i ilk 11'de bekliyoruz. Yeni yıla galibiyetle başlayalım!"
+    ],
+    "kaynak": {
+      "ad": "Africa Soccer",
+      "url": "https://africasoccer.com/real-madrid-resume-training-as-mourinho-steps-up-preparations-for-getafe/"
+    },
+    "kaynak2": {
+      "ad": "Football España",
+      "url": "https://www.football-espana.net/2026/12/25/real-madrid-members-ask-for-9622-tickets-for-4000-places-at-31-december-open-session"
+    },
+    "video": ""
+  },
+  {
     "id": "kose-mbappe-arda-guler-ayrilmamasi-gereken-ikili",
     "gorsel": "",
     "kategori": "KÖŞE YAZISI",
