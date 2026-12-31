@@ -19,11 +19,16 @@ window.HABERLER = [
       "Jabari Smith de 28 sayıyla elinden geleni yaptı. Ama Houston son saniyelerde aradığı sayıyı bulamadı. Maç boyunca iki takım da farkı 7'nin üstüne çıkaramadı. Böyle maçı takım olan kazanır. Houston'da ise herkes ayrı telden çalıyor.",
       "Son saniyelerdeki basketi Alperen kaçırdı, evet. Ama bu basketbolda olağan bir şey, en büyük yıldızlar da kaçırır. Alperen'in yüksek performans verdiği maçları da takım olamayan Houston değerlendiremedi. Oklahoma City'ye karşı 36 sayı, 18 ribaund yaptı, Lakers'a 28 sayı attı, ikisi de yenilgiyle bitti. Şimdi suçu Alperen'e yüklemek bir o kadar yanlış.",
       "Biz günlerdir aynı şeyi söylüyoruz: bu takımda birlik yok. Bir gece savunma dağılıyor, bir gece son toplar girmiyor. Alperen'in keyfinin kaçması da bize göre buradan geliyor. Her gece yükü çek, sonra eli boş dön. Kimin hevesi kalır?",
+      "Alperen'e en güzel destek bizden gelsin: oy vermeyi unutmayalım dostlar! NBA All-Star oylaması Türkiye saatiyle 20 Ocak sabahı 07:59'a kadar açık. Oyların üç kat sayılacağı sıradaki gün 5 Ocak. Şimdiden teşekkürler, Alperen'i yalnız bırakmayalım.",
       "Real Bros notu: Moral, isteksizlik ve birlik konusu, maçı izleyen Real Bros'un kendi yorumudur. Udoka bu takımı bir an önce toparlamalı. Sırada Dallas var, maç Houston'da. Sizce sorun nerede: koçta mı, oyuncularda mı?"
     ],
     "kaynak": {
       "ad": "92.1 The Ticket (maç haberi)",
       "url": "https://www.921theticket.com/2026/12/30/brandon-williams-late-surge-lifts-warriors-to-victory-over-rockets/"
+    },
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
     },
     "video": ""
   },
