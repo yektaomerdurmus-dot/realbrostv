@@ -4,6 +4,10 @@ import json,subprocess,os,html
 from playwright.sync_api import sync_playwright
 K=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 v=json.loads(subprocess.check_output(["node","-e","global.window={};require('./haberler.js');require('./arsiv.js');const {UI}=require('./diller/arayuz.js');console.log(JSON.stringify({H:[...window.HABERLER,...window.ARSIV],C:require('./diller/haberler.js'),UI}))"],cwd=K,text=True))
+# Yabancı isimler Türkçe büyük harfte noktalı İ almasın (REAL MADRID, VINÍCIUS).
+import re
+YAB=re.compile(r"(?<!\w)(?:Madridista|Madrid|LaLiga|Vin[ií]cius|Vini|Thiago|Pitarch|Olise|Diomande|Militão|City|Philadelphia|Mourinho|Bellingham|Cristiano|Miguel|Racing|Riazor|Endrick|Gabriel|United|Athletic|Minera|Deportivo|Radio|Guardian|Woltemade|Kolo Muani|Lamine|Premier|Levante|Emirates|Sociedad|Bernabéu|Olimpico|Mario|Raphinha|Courtois|Hierro|Transfermarkt|Defensa Central|Goal|All-Star)(?!\w)")
+def ad_(s): return YAB.sub(lambda m:f'<span lang=es>{m[0]}</span>',s)
 def sayfa(d,kat,kay,bas):
     s=78 if len(bas)<62 else 66 if len(bas)<82 else 56
     if d in("ar","ru"): s-=8
@@ -18,7 +22,7 @@ def sayfa(d,kat,kay,bas):
 .a{{position:absolute;inset-inline-start:60px;bottom:105px;width:780px;font:400 {s}px/{1.45 if ar else 1.17} Anton,CairoAr,Kir;font-weight:{700 if ar else 800 if d=='ru' else 400};text-transform:uppercase;text-wrap:balance}}
 .f{{position:absolute;inset-inline-start:60px;bottom:47px;display:flex;gap:20px;align-items:center;color:#D4AF37;font-size:21px}}.f:before{{content:"";width:120px;height:6px;background:#E30A17}}
 img{{position:absolute;inset-inline-end:68px;top:180px;height:300px}}</style><div class=b></div><div class=rb>RB</div>
-<div class=u><b>{html.escape(kat)}</b><span>{html.escape(kay)}</span></div><div class=a>{html.escape(bas)}</div><div class=f><span>REAL BROS JOURNAL</span></div><img src="http://k/img/realbros-logo-320.png">"""
+<div class=u><b>{html.escape(kat)}</b><span>{html.escape(kay)}</span></div><div class=a>{ad_(html.escape(bas)) if d=='tr' else html.escape(bas)}</div><div class=f><span>REAL BROS JOURNAL</span></div><img src="http://k/img/realbros-logo-320.png">"""
 with sync_playwright() as p:
     b=p.chromium.launch();g=b.new_page(viewport={"width":1200,"height":675})
     g.route("http://k/**",lambda r:r.fulfill(path=K+r.request.url[8:],headers={"Access-Control-Allow-Origin":"*"}))
@@ -29,5 +33,5 @@ with sync_playwright() as p:
             if os.path.exists(f) or (d=="tr" and (h.get("gorsel") or h.get("video"))): continue
             os.makedirs(os.path.dirname(f),exist_ok=True)
             et="Kaynak" if d=="tr" else v["UI"][d]["kaynak"]
-            g.set_content(sayfa(d,h["kategori"],(et+": "+ad).replace("i","İ").upper() if d=="tr" else f"{et}: {ad}",h["baslik"] if d=="tr" else v["C"][i][d][0]));g.wait_for_timeout(250)
+            g.set_content(sayfa(d,h["kategori"],f"KAYNAK: {ad}" if d=="tr" else f"{et}: {ad}",h["baslik"] if d=="tr" else v["C"][i][d][0]));g.wait_for_timeout(250)
             print(d,i[:30],g.evaluate("Math.round(document.querySelector('.a').getBoundingClientRect().top)"));g.screenshot(path=f,type="jpeg",quality=86)

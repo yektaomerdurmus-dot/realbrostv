@@ -1085,7 +1085,7 @@ window.HABERLER = [
     "yazar": "Real Bros",
     "metin": [
       "Dostlar, Madrid'de 2027 yazının transfer dosyası şimdiden açıldı. İki isim konuşuluyor: Michael Olise ve Erling Haaland.",
-      "Defensa Central'a göre Florentino Pérez bu iki isimden birini ancak Vinícius ayrılırsa düşünecek. Kulüp, Vinícius takımdayken onunki kadar büyük bir maaş daha vermek istemiyor.",
+      "Defensa Central'e göre Florentino Pérez bu iki isimden birini ancak Vinícius ayrılırsa düşünecek. Kulüp, Vinícius takımdayken onunki kadar büyük bir maaş daha vermek istemiyor.",
       "Gazeteci Carlos Carpio'ya dayandırılan bir başka iddiaya göre Madrid, Olise'yi çok beğense de önceliği Haaland'a veriyor. Ama maaşıyla birlikte toplam maliyetin 310 milyon euroyu geçebileceği yazılıyor.",
       "Real Bros notu: İkisi de iddia, imza yok. Bizim asıl sorumuz şu: Kim gelirse gelsin, Arda Güler'e pası verecek adam mı, yoksa topu ondan alacak adam mı? Sizce Olise mi, Haaland mı?"
     ],
@@ -1574,7 +1574,7 @@ window.HABERLER = [
       "Maç pazar günü Türkiye saatiyle 23:00'te Abanca-Riazor'da.",
       "Real Bros notu: Rodrygo dönüyor, kanat kalabalıklaşıyor. Bu yüzden Arda'nın yeri kanat değil, merkez olmalı. Şimdiden söyleyelim."
     ],
-    kaynak: { ad: "Real Madrid (resmi)", url: "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/entrenamientos/el-equipo-se-esta-entrenando-18-12-2026" },
+    kaynak: { ad: "Real Madrid (resmî)", url: "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/entrenamientos/el-equipo-se-esta-entrenando-18-12-2026" },
     video: ""
   },
   {
@@ -1625,7 +1625,7 @@ window.HABERLER = [
       "Kulüp açıklamasında konuşmalarla ilgili bir alıntı paylaşılmadı. Sosyal medyada dolaşan 'Florentino Arda'ya şunu söyledi' haberleri ise eski yıllara ait, bu yılın yemeğiyle ilgisi yok.",
       "Real Bros notu: Masada herkes gülüyor. Sahada da aynı huzur olsun, pazar Riazor'da görelim."
     ],
-    kaynak: { ad: "Real Madrid (resmi)", url: "https://www.realmadrid.com/es-ES/noticias/club/actualidad/las-plantillas-de-futbol-y-baloncesto-celebran-la-comida-de-navidad-18-12-2026" },
+    kaynak: { ad: "Real Madrid (resmî)", url: "https://www.realmadrid.com/es-ES/noticias/club/actualidad/las-plantillas-de-futbol-y-baloncesto-celebran-la-comida-de-navidad-18-12-2026" },
     video: ""
   },
   {
@@ -1691,10 +1691,10 @@ window.HABERLER = [
     kategori: "ARDA GÜLER",
     tarih: "2026-12-15",
     baslik: "Arda Güler'in değeri 120 milyon euroya çıktı",
-    ozet: "Transfermarkt'ın La Liga güncellemesinde Arda Güler'in piyasa değeri 100 milyondan 120 milyon euroya yükseldi.",
+    ozet: "Transfermarkt'ın LaLiga güncellemesinde Arda Güler'in piyasa değeri 100 milyondan 120 milyon euroya yükseldi.",
     yazar: "Real Bros",
     metin: [
-      "Transfermarkt, 15 Aralık'taki La Liga güncellemesinde Arda Güler'in piyasa değerini 120 milyon euroya çıkardı.",
+      "Transfermarkt, 15 Aralık'taki LaLiga güncellemesinde Arda Güler'in piyasa değerini 120 milyon euroya çıkardı.",
       "Ekim ayında bu rakam 100 milyon euroydu. Yani iki ayda yüzde 20'lik bir artış.",
       "Real Bros yorumu: Bu rakamları biz yazmıyoruz, sahadaki performans yazıyor. 'Madrid seviyesinde değil' diyenler bu tabloya bir daha baksın."
     ],
@@ -1706,12 +1706,12 @@ window.HABERLER = [
     kategori: "ARDA GÜLER",
     tarih: "2026-12-14",
     baslik: "Osasuna'ya 5 gol: Arda gol attı, asist yaptı, maçın adamı oldu",
-    ozet: "Real Madrid, Bernabéu'da Osasuna'yı 5-0 yendi. Arda Güler bu sezon La Liga'da 6. kez maçın oyuncusu seçildi.",
+    ozet: "Real Madrid, Bernabéu'da Osasuna'yı 5-0 yendi. Arda Güler bu sezon LaLiga'da 6. kez maçın oyuncusu seçildi.",
     yazar: "Real Bros",
     metin: [
-      "Real Madrid, La Liga'nın 16. haftasında Santiago Bernabéu'da Osasuna'yı 5-0 mağlup etti.",
+      "Real Madrid, LaLiga'nın 16. haftasında Santiago Bernabéu'da Osasuna'yı 5-0 mağlup etti.",
       "Arda Güler 69. dakikada ceza yayının üzerinden attığı şutla skoru 3-0'a getirdi. İkinci yarıda Bernardo Silva'nın golünde de asisti yapan oydu.",
-      "Arda Güler maçın oyuncusu seçildi. Bu, bu sezon La Liga'da altıncı kez oluyor.",
+      "Arda Güler maçın oyuncusu seçildi. Bu, bu sezon LaLiga'da altıncı kez oluyor.",
       "FootballTransfers'ın analizine göre Arda bu sezon tüm kulvarlarda 21 maçta 6 gol, 12 asist üretti. Mourinho onu sağ kanatta oynatıyor, Arda içeri kat edip oyunu kuruyor.",
       "Real Bros yorumu: Biz bunu aylardır söylüyoruz. Arda'yı doğru yerde oynatırsan, maçı o kazandırır."
     ],
@@ -1723,11 +1723,11 @@ window.HABERLER = [
     id: "arda-sozlesme-2032",
     kategori: "ARDA GÜLER",
     tarih: "2026-11-18",
-    baslik: "Resmi: Arda Güler 2032'ye kadar Real Madrid'de",
+    baslik: "Resmî: Arda Güler 2032'ye kadar Real Madrid'de",
     ozet: "Real Madrid, Arda Güler'in sözleşmesini 30 Haziran 2032'ye kadar uzattığını açıkladı.",
     yazar: "Real Bros",
     metin: [
-      "Real Madrid, kasım ayında yaptığı resmi açıklamayla Arda Güler'in sözleşmesini uzattığını duyurdu.",
+      "Real Madrid, kasım ayında yaptığı resmî açıklamayla Arda Güler'in sözleşmesini uzattığını duyurdu.",
       "Yeni sözleşme 30 Haziran 2032'ye kadar geçerli. Kulüp açıklamasında maaş ya da serbest kalma bedeli paylaşılmadı.",
       "Real Bros yorumu: Kiralık, satış, 'gidiyor' haberleri yapanlara en net cevap bu imza oldu."
     ],
@@ -1754,14 +1754,14 @@ window.HABERLER = [
     kategori: "HATIRLADINIZ MI?",
     tarih: "2026-12-19",
     baslik: "6 Temmuz 2023: Arda Güler'in Madrid'e imza attığı gün",
-    ozet: "Real Madrid resmi açıklamayı yaptı, Arda Güler Fenerbahçe'den Bernabéu'ya geçti. O günden bugüne neler değişti?",
+    ozet: "Real Madrid resmî açıklamayı yaptı, Arda Güler Fenerbahçe'den Bernabéu'ya geçti. O günden bugüne neler değişti?",
     yazar: "Real Bros",
     metin: [
-      "6 Temmuz 2023'te Real Madrid resmi sitesinden açıklamayı yaptı: Arda Güler artık Real Madrid oyuncusu.",
+      "6 Temmuz 2023'te Real Madrid resmî sitesinden açıklamayı yaptı: Arda Güler artık Real Madrid oyuncusu.",
       "O gün herkes aynı soruyu sordu: Bu yaşta Madrid'de forma bulabilir mi? Bugün soru değişti. Artık konuşulan, ne kadar süre alacağı ve hangi mevkide oynatılması gerektiği.",
       "Real Bros olarak bizim cevabımız hep aynı: Arda'yı doğru yerde oynatın, gerisini o halleder."
     ],
-    kaynak: { ad: "Real Madrid (resmi)", url: "https://www.realmadrid.com/en-US/news/club/announcements/official-announcement-arda-guler-06-07-2023" },
+    kaynak: { ad: "Real Madrid (resmî)", url: "https://www.realmadrid.com/en-US/news/club/announcements/official-announcement-arda-guler-06-07-2023" },
     video: "https://youtu.be/q5hRZdpTmy4"
   },
   {

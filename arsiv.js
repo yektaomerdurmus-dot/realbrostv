@@ -83,13 +83,13 @@ window.ARSIV = [
   {
     id: "sayi-11-kupa-ardanin-sahnesi", sayi: 11, kategori: "KÖŞE YAZISI", tarih: "2026-12-16",
     baslik: "Kupa, Arda'nın sahnesi",
-    ozet: "İlk resmi maçı Kupa'da, 4. seviyeye 2 gol, Endrick parantezi ve Real Bros görüşü.",
+    ozet: "İlk resmî maçı Kupa'da, 4. seviyeye 2 gol, Endrick parantezi ve Real Bros görüşü.",
     yazar: "Real Bros",
     metin: [
-      "Kimsenin konuşmadığı detay: Ocak 2024'te Real Madrid'deki ilk resmi maçı Kupa'da, Arandina deplasmanı. Ocak 2025'te Kupa'da 4. seviyeden Minera'ya 28' ve 88' iki gol (5-0). 17 Aralık'ta rakip yine 4. seviyeden: Real Ávila. Bu sezon 21 maçta 18 gole doğrudan katkı.",
+      "Kimsenin konuşmadığı detay: Ocak 2024'te Real Madrid'deki ilk resmî maçı Kupa'da, Arandina deplasmanı. Ocak 2025'te Kupa'da 4. seviyeden Minera'ya 28' ve 88' iki gol (5-0). 17 Aralık'ta rakip yine 4. seviyeden: Real Ávila. Bu sezon 21 maçta 18 gole doğrudan katkı.",
       "Osasuna gecesi: 8 şut, 7 fırsat, Goal notu 9/10. 1 gol, 1 asist, maçın oyuncusu. Beklenen gol değeri 0,98 ile sahadaki en yüksek. 79. dakikada çıkarken Bernabéu ayağa kalktı. Ligde 5 gol, 7 asist: takımın asist lideri.",
       "Endrick parantezi: Mourinho \"Endrick kalacak. Kulüp kararını verdi.\" ve \"1 dakika, 90 dakika ya da 0 dakika: her gün çalışmak.\" dedi. Arda kenarda beklediği günlerde sesini çıkarmadı, çalıştı. 18 Kasım'da 2032'ye imza attı. Sabrın karşılığı sahada.",
-      "Ávila nasıl bir rakip? Kupa'da Unionistas'ı uzatmada, Getafe'yi 1-0 eledi. İki takım resmi maçta ilk kez karşılaşıyor. Stat küçük, saha dar, tribün yakın: tuzak maç.",
+      "Ávila nasıl bir rakip? Kupa'da Unionistas'ı uzatmada, Getafe'yi 1-0 eledi. İki takım resmî maçta ilk kez karşılaşıyor. Stat küçük, saha dar, tribün yakın: tuzak maç.",
       "Real Bros görüşü: Mourinho haklı, Kupa küçük maç değil. Ama rotasyon adalet ister. Arda Ávila'ya giderse Mbappé'siz, Bellingham'sız bir takımda oyunu kuracak isim o olur. Gitmezse pazar Riazor'da dinlenmiş bir Arda görmeliyiz, doksan dakika. Ya gerçek bir sahne, ya gerçek bir dinlenme. Arada kalmak Arda Güler'e yakışmaz.",
       "Kaynaklar: realmadrid.com, Defensa Central, El Desmarque, Jornada Perfecta, Madrid Zone, El Gol Digital, ESPN, Mynet, Goal, Fanatik, Turkish-Football, Haberler.com."
     ],
@@ -129,11 +129,11 @@ window.ARSIV = [
   {
     id: "sayi-09-hikaye-kupada-basladi", sayi: 9, kategori: "ARDA GÜLER", tarih: "2026-12-14",
     baslik: "Hikâye Kupa'da başladı. Perşembe Ávila: Arda Güler'in Kupa'yla randevusu",
-    ozet: "Real Madrid, Kral Kupası son 32 turunda tek maçta Real Ávila deplasmanına gidiyor. Arda Güler'in Real Madrid formasıyla ilk resmi maçı da bir Kupa gecesiydi.",
+    ozet: "Real Madrid, Kral Kupası son 32 turunda tek maçta Real Ávila deplasmanına gidiyor. Arda Güler'in Real Madrid formasıyla ilk resmî maçı da bir Kupa gecesiydi.",
     yazar: "Real Bros",
     metin: [
-      "Real Madrid, Kral Kupası son 32 turunda tek maçta Real Ávila deplasmanına gidiyor. Arda Güler'in Real Madrid formasıyla ilk resmi maçı da bir Kupa gecesiydi. Bir yıl sonra yine Kupa'da, aynı ligden bir rakibe karşı iki gol attı ve 90 dakika sahada kaldı.",
-      "Kupa karnesi: 2024'te Arandina 1-3 ile Real Madrid'de ilk resmi maç, 18. dakikada frikik direkten döndü. Ocak 2025'te Minera 0-5, iki gol, 90 dakika, Sofascore notu 10/10.",
+      "Real Madrid, Kral Kupası son 32 turunda tek maçta Real Ávila deplasmanına gidiyor. Arda Güler'in Real Madrid formasıyla ilk resmî maçı da bir Kupa gecesiydi. Bir yıl sonra yine Kupa'da, aynı ligden bir rakibe karşı iki gol attı ve 90 dakika sahada kaldı.",
+      "Kupa karnesi: 2024'te Arandina 1-3 ile Real Madrid'de ilk resmî maç, 18. dakikada frikik direkten döndü. Ocak 2025'te Minera 0-5, iki gol, 90 dakika, Sofascore notu 10/10.",
       "Mourinho: \"Ávila'ya rakibe ve turnuvaya saygı duyarak gidiyoruz.\"",
       "Rakip Real Ávila: 1923'te kuruldu, Segunda Federación 5. grupta. Ligde 17. sırada: 10 puan, 3 galibiyet, 1 beraberlik, 9 yenilgi. Ama Kupa'da başka takım: önce Unionistas'ı, sonra LaLiga ekibi Getafe'yi 1-0 eledi.",
       "Şehirde bayram: Tribuna de Ávila'ya göre maçın biletlerinden 48 saatte 6.000'den fazlası satıldı. Böyle maçlarda kazanan çoğu zaman en büyük isim değil, sahaya en çok isteyerek çıkan olur.",
@@ -152,7 +152,7 @@ window.ARSIV = [
       "Kimsenin konuşmadığı detay: 6 Ocak 2024, Arandina 1-3. İlk 11'de başladı, 18. dakikada frikik direkten döndü. 6 Ocak 2025, Deportiva Minera 0-5, 2 gol. Rakip, Ávila gibi Segunda Federación'dan. Minera gecesi 90 dakika, 95 topla buluşma, Sofascore 10/10. Bu sezon 90 dakikayı tamamladığı tek maç: Celta (Defensa Central).",
       "Rekor sayacı: Geçen sezon (2025/26) 6 gol, 14 asist, toplam 20. Bu sezon şimdiden 6 gol, 12 asist, toplam 18. 2 katkı geçen sezona eşitler, 3 katkı Arda'nın en üretken sezonu demek. 2026'da önünde iki maç var: Perşembe Real Ávila, Pazar Deportivo.",
       "Mourinho'nun hesabı: \"Aynı 11 oyuncuyla üst üste iki maç oynamak çok zor.\" \"İyi işleyen temel yapıyı koruyacağız.\" 8 puan için: \"Ne mümkün görüyorum ne imkânsız.\" Temel yapı çalışıyorsa, o yapının beyni kenarda bekletilmez.",
-      "Kupa küçük maç değil: Getafe'yi eleyen bir takım, 48 saatte 6.000'den fazla bilet ve tek maç. Kaybeden evine döner; ikinci şans yok. Arda bu sahneyi tanıyor: ilk resmi maçı da, ilk Kupa golleri de böyle gecelerde geldi.",
+      "Kupa küçük maç değil: Getafe'yi eleyen bir takım, 48 saatte 6.000'den fazla bilet ve tek maç. Kaybeden evine döner; ikinci şans yok. Arda bu sahneyi tanıyor: ilk resmî maçı da, ilk Kupa golleri de böyle gecelerde geldi.",
       "Real Bros görüşü: Ávila'da oynayacaksa kenarda değil, merkezde, 10 numarada oynasın. Kupa gecesi bir \"yedek kulübesi provası\" olmasın. Ve Pazar Riazor'da, 2026'nın son maçında, ilk çıkan isim yine o olmasın. Rekor sezona 3 adım kalmış bir oyuncu sahada tutulur. Hikâye Kupa'da başladı. Devamını sahada yazsın. Bunun altına imzamızı atarız.",
       "Kaynaklar: realmadrid.com, Flashscore, Tribuna de Ávila, GOAL Türkiye, ESPN, El Desmarque, EFE / Football España, Kantan News, Sports Illustrated, Tribuna, Defensa Central."
     ],
@@ -161,12 +161,12 @@ window.ARSIV = [
   {
     id: "sayi-08-iyilik-degil-hak", sayi: 8, kategori: "ARDA GÜLER", tarih: "2026-12-13",
     baslik: "Vini'ye \"hak etti\". 71 temaslı Arda'ya \"yeri kesin değil\"?",
-    ozet: "Mourinho, Londra'da tek dakika oynamayan Vinicius'un Osasuna maçında ilk 11'de olacağını açıkladı. Aynı gece Real Madrid'de topa en çok dokunan oyuncu Arda Güler'di.",
+    ozet: "Mourinho, Londra'da tek dakika oynamayan Vinícius'un Osasuna maçında ilk 11'de olacağını açıkladı. Aynı gece Real Madrid'de topa en çok dokunan oyuncu Arda Güler'di.",
     yazar: "Real Bros",
     metin: [
-      "Mourinho, Londra'da tek dakika oynamayan Vinicius'un bu akşam ilk 11'de olacağını açıkladı: \"İyilik değil, hak ettiği için oynuyor.\" Aynı gece Real Madrid'de topa en çok dokunan oyuncu Arda Güler'di. Bu sabahki ilk 11 tahminlerinde ise Arda ya yine sağ kanatta, ya da \"Diomandé ile aynı şansa\" sahip.",
+      "Mourinho, Londra'da tek dakika oynamayan Vinícius'un bu akşam ilk 11'de olacağını açıkladı: \"İyilik değil, hak ettiği için oynuyor.\" Aynı gece Real Madrid'de topa en çok dokunan oyuncu Arda Güler'di. Bu sabahki ilk 11 tahminlerinde ise Arda ya yine sağ kanatta, ya da \"Diomandé ile aynı şansa\" sahip.",
       "Londra karnesi (Arsenal 2-4 Real Madrid): 71 temas, takımda 1.; pas isabeti %91 (49/54); son üçte birde 12 pas, takımda 1.; ikili mücadele 6/9 (Defensa Central).",
-      "Mourinho basın toplantısında Vinicius için: \"Geldiğimden beri profesyonel davranışı kusursuz.\" Camavinga için: \"Pozisyonel bir altı numara değil.\" Arda'nın adı geçmedi.",
+      "Mourinho basın toplantısında Vinícius için: \"Geldiğimden beri profesyonel davranışı kusursuz.\" Camavinga için: \"Pozisyonel bir altı numara değil.\" Arda'nın adı geçmedi.",
       "İki ölçü: Hocanın oyuncusunu koruması normal. Soru şu: \"Hak etmek\" herkes için aynı ölçüyle mi ölçülüyor?",
       "Güncelleme (16:00 TR): Defensa Central, OKDIARIO ve Milliyet'in son tahminlerinde Arda ilk 11'de, Bellingham ve Vini'yle Mbappé'nin arkasında. Goal ve Claro Sports ise onu yine sağ kanatta görüyor.",
       "Maç kartı: LaLiga 16. hafta, Real Madrid – Osasuna, 23:00 TR, Bernabéu. Hakem Quintero González. Cezalı: Tchouaméni. Sakat: Rodrygo (Ocak), Asencio. Barça 11 puan önde.",
@@ -184,7 +184,7 @@ window.ARSIV = [
       "Real Bros önerisi: Bernardo ve Camavinga arkada, Arda 10 numarada, Bellingham yanında, Vini solda, Mbappé önde. Kilit ortadan açılır.",
       "Aynı ölçü: Vinícius Arsenal'de 0 dakika oynadı, bu akşam ilk 11: \"Hak ettiği için.\" Mourinho: \"Profesyonel davranışı kusursuz.\" Arda Güler Londra'da 71 temasla takımın 1 numarası. Bu sabah: \"Yeri kesin değil.\" Bir oyuncuyu korumak sadece sözle olmaz. Doğru yerde oynatmakla olur.",
       "Tchouaméni boşluğu: Fransız orta saha Athletic maçındaki kırmızı kart yüzünden cezalı. Defensa Central'e göre Bernardo, Tchouaméni'nin yerine giriyor. Barcelona dün Málaga'yı yendi; fark şimdilik 11 puan. Altı numara boşken oyunu kim kuracak? Londra'nın rakamları bir isim gösteriyor.",
-      "Real Bros görüşü: Vinicius iyi oynarsa alkışlarız; hak ederse oynasın. Ama Londra'da tek dakika oynamayan oyuncu \"hak etti\" diye sahadaysa, Londra'nın 1 numarası \"yazı tura\" diye yazılmamalı. Osasuna kapanacak. O kilit kenardan değil, ortadan açılır. Nerede oynarsa oynasın, Bernabéu onun adını yine söyleyecek. Bunun altına imzamızı atarız.",
+      "Real Bros görüşü: Vinícius iyi oynarsa alkışlarız; hak ederse oynasın. Ama Londra'da tek dakika oynamayan oyuncu \"hak etti\" diye sahadaysa, Londra'nın 1 numarası \"yazı tura\" diye yazılmamalı. Osasuna kapanacak. O kilit kenardan değil, ortadan açılır. Nerede oynarsa oynasın, Bernabéu onun adını yine söyleyecek. Bunun altına imzamızı atarız.",
       "Kaynaklar: Jornada Perfecta, ESPN Deportes, Defensa Central, Comuniate, Milliyet, Haber Global, Sports Mole, OKDIARIO, LaLiga.com."
     ],
     video: ""
@@ -192,10 +192,10 @@ window.ARSIV = [
   {
     id: "sayi-07-yorumlarima-ihtiyaci-yok", sayi: 7, kategori: "ARDA GÜLER", tarih: "2026-12-12",
     baslik: "\"Benim yorumlarıma ihtiyacı yok.\" Övgüye ihtiyacı yok. Dinlenmeye var mı?",
-    ozet: "Mourinho, Sociedad'daki 1 gol 2 asistlik geceden sonra Arda Güler için tek cümle kurdu. Vinicius ve Bernardo'ya ise \"yüzde yüz\" sözü verdi.",
+    ozet: "Mourinho, Sociedad'daki 1 gol 2 asistlik geceden sonra Arda Güler için tek cümle kurdu. Vinícius ve Bernardo'ya ise \"yüzde yüz\" sözü verdi.",
     yazar: "Real Bros",
     metin: [
-      "Mourinho, Sociedad'daki 1 gol 2 asistlik geceden sonra Arda Güler için tek cümle kurdu: \"Benim yorumlarıma ihtiyacı yok.\" Vinicius ve Bernardo'ya ise \"yüzde yüz\" sözü verdi. Arda son 7 maçın 7'sinde ilk 11'de. İspanyol basını yarın dinlenebileceğini yazıyor.",
+      "Mourinho, Sociedad'daki 1 gol 2 asistlik geceden sonra Arda Güler için tek cümle kurdu: \"Benim yorumlarıma ihtiyacı yok.\" Vinícius ve Bernardo'ya ise \"yüzde yüz\" sözü verdi. Arda son 7 maçın 7'sinde ilk 11'de. İspanyol basını yarın dinlenebileceğini yazıyor.",
       "Sezon karnesi: 18 maç (Sociedad dahil), 5 gol + 10 asist, 15 gole doğrudan katkı, son 7 maçta 7 kez ilk 11.",
       "Mourinho, Londra: \"Oyuncularım arasında muhteşem olmayan birini bulamıyorum.\" Herkes muhteşem. İsim isim söz alan ise iki kişi: Vini ve Bernardo. Arda'ya tek kelime?",
       "Sessiz övgü: OneFootball ve ESdiario'nun aktarımına göre Mourinho, Sociedad'dan sonra Arda'ya bireysel övgüden bilerek kaçındı. Dışarıda ise herkes konuşuyor. Rio Ferdinand: \"Onun futbol oynamasını her gün oturup izleyebilirim.\"",
@@ -224,12 +224,12 @@ window.ARSIV = [
   {
     id: "sayi-06-orta-saha-bos-anahtar-arda", sayi: 6, kategori: "ARDA GÜLER", tarih: "2026-12-11",
     baslik: "%93. Orta saha boş. Anahtar Arda'da.",
-    ozet: "Tchouaméni cezalı, Valverde'nin Aşil tendonu ağrıyor. Mourinho Londra'da iki isme \"yüzde yüz\" dedi: Vinicius ve Bernardo. Defensa Central'a göre Mourinho Arda'yı maçların %93'ünde oyundan alıyor.",
+    ozet: "Tchouaméni cezalı, Valverde'nin Aşil tendonu ağrıyor. Mourinho Londra'da iki isme \"yüzde yüz\" dedi: Vinícius ve Bernardo. Defensa Central'e göre Mourinho Arda'yı maçların %93'ünde oyundan alıyor.",
     yazar: "Real Bros",
     metin: [
-      "Tchouaméni cezalı, Valverde'nin Aşil tendonu ağrıyor. Mourinho Londra'da iki isme \"yüzde yüz\" dedi: Vinicius ve Bernardo. Emirates'te takımın en çok topa dokunan oyuncusu Arda Güler'di. Defensa Central'a göre Mourinho onu maçların %93'ünde oyundan alıyor.",
+      "Tchouaméni cezalı, Valverde'nin Aşil tendonu ağrıyor. Mourinho Londra'da iki isme \"yüzde yüz\" dedi: Vinícius ve Bernardo. Emirates'te takımın en çok topa dokunan oyuncusu Arda Güler'di. Defensa Central'e göre Mourinho onu maçların %93'ünde oyundan alıyor.",
       "Emirates karnesi: 71 topla buluşma (takımda 1.), pas isabeti %91 (49/54), ikili mücadele %67 (6/9), 12 son üçte bir pası (takımda 1.).",
-      "Mourinho, Londra: \"Pazar Bernardo oynuyor, yüzde yüz. Vinicius oynuyor, yüzde yüz.\" İki isim, iki söz. Aktarımlarda Arda Güler'in adı yok. Pazar günü yeri neresi?",
+      "Mourinho, Londra: \"Pazar Bernardo oynuyor, yüzde yüz. Vinícius oynuyor, yüzde yüz.\" İki isim, iki söz. Aktarımlarda Arda Güler'in adı yok. Pazar günü yeri neresi?",
       "Eksik orta saha: Tchouaméni San Mamés'teki kırmızı kart yüzünden cezalı. Valverde Londra'da Aşil ağrısıyla değişiklik istedi. Rodrygo ve Asencio sakat. FútbolFantasy'nin muhtemel 11'inde Camavinga, Bernardo, Bellingham ve Arda birlikte.",
       "Londra'daki iz: Arsenal 2-4 Real Madrid. Şampiyonlar Ligi'nde 18'de 18, son 16 bileti cepte. Arda 71 kez topla buluştu, 54 pasın 49'unu isabetle attı. Sonuç yine aynı: son dakikada tabela kalktı, yerine Trent girdi. Bir hafta önce Sociedad'da on numarada 12 dakikada 1 gol, 2 asist yapmıştı.",
       "Ön bakış: LaLiga 16. hafta, Real Madrid – Osasuna, Pazar 13.12, 23:00 TR, Bernabéu. Osasuna 19 puan, önde Budimir, Moi Gómez yok.",
@@ -248,7 +248,7 @@ window.ARSIV = [
       "Alavés, Bernabéu: Arda 60'ta çıktı, 61'de Alavés golü geldi: 1-2. EFE'ye göre tribün bu karara ıslıkla tepki gösterdi. Arsenal, Emirates: Takımın en çok topa dokunan oyuncusu. Son dakikada yine kenara: yerine Trent Alexander-Arnold.",
       "Mourinho, El Chiringuito: \"10 numara başlarsın, 8 ya da 6 numara bitirirsin.\" Mourinho, Arda için Modric ve Bernardo gibi bir yol çizdi. Altı numara cezalı, sekiz numara şüpheliyken bu yol neden pazar başlamasın? Takımın en çok topa dokunan oyuncusu altmışta çıkıyorsa, sorun oyuncuda değil, plandadır.",
       "Osasuna ne getiriyor? 19 puan, son maçta Elche'ye 2-0. Arrasate antrenmanda üç stoperli düzen denedi; önde Budimir var. Üç stoperin önündeki boşluk, çizgiler arası oyuncunun bölgesi. O bölgenin adı belli.",
-      "Real Bros görüşü: Vinicius dönüyorsa sola girsin, Bernardo dönüyorsa merkeze. Ama Arda sağ çizgiye hapsedilmesin. Tchouaméni yokken oyunu kuracak akıl lazım. Diomande Londra'da gol attı, Mourinho savunma işini övdü; Vini dönünce yerini kaybedecek gibi. Bu takımda formda olan mı oynuyor, adı büyük olan mı? Bunu soru olarak soruyoruz. Arda'yı körü körüne savunmuyoruz. Kötü oynadığı gün yazarız. Ama rakamlar ortada. Kalite kaliteden anlar. Arda'yı merkeze koyan, 90 dakika sahada tutan Real Madrid kazanır.",
+      "Real Bros görüşü: Vinícius dönüyorsa sola girsin, Bernardo dönüyorsa merkeze. Ama Arda sağ çizgiye hapsedilmesin. Tchouaméni yokken oyunu kuracak akıl lazım. Diomande Londra'da gol attı, Mourinho savunma işini övdü; Vini dönünce yerini kaybedecek gibi. Bu takımda formda olan mı oynuyor, adı büyük olan mı? Bunu soru olarak soruyoruz. Arda'yı körü körüne savunmuyoruz. Kötü oynadığı gün yazarız. Ama rakamlar ortada. Kalite kaliteden anlar. Arda'yı merkeze koyan, 90 dakika sahada tutan Real Madrid kazanır.",
       "Kaynaklar: FútbolFantasy, Defensa Central, UEFA, Sky Sports, Sözcü, Infobae/EFE, Takvim, Futbol Francés, El Periódico de Ceuta."
     ],
     video: ""
@@ -289,15 +289,15 @@ window.ARSIV = [
   {
     id: "sayi-04-vini-dogal-arda-sahte-kanat", sayi: 4, kategori: "ARDA GÜLER", tarih: "2026-12-09",
     baslik: "Vini'ye doğal pozisyon. Arda'ya sahte kanat.",
-    ozet: "Mourinho Emirates'te Vinicius'un ve Camavinga'nın doğal yerini savundu. İspanyol basını Arda'yı yine sağ kanada yazdı. Oysa Defensa Central'e göre Avrupa'nın en iyi asistçisi o: 5 asist, 90 dakikada 2,02.",
+    ozet: "Mourinho Emirates'te Vinícius'un ve Camavinga'nın doğal yerini savundu. İspanyol basını Arda'yı yine sağ kanada yazdı. Oysa Defensa Central'e göre Avrupa'nın en iyi asistçisi o: 5 asist, 90 dakikada 2,02.",
     yazar: "Real Bros",
     metin: [
-      "Mourinho Emirates'te Vinicius'un ve Camavinga'nın doğal yerini savundu. Bu sabah İspanyol basını Arda'yı yine sağ kanada yazdı. Oysa Defensa Central'e göre Avrupa'nın en iyi asistçisi o: 5 asist, 90 dakikada 2,02.",
+      "Mourinho Emirates'te Vinícius'un ve Camavinga'nın doğal yerini savundu. Bu sabah İspanyol basını Arda'yı yine sağ kanada yazdı. Oysa Defensa Central'e göre Avrupa'nın en iyi asistçisi o: 5 asist, 90 dakikada 2,02.",
       "Şampiyonlar Ligi asist / 90 dakika: Arda 2,02, Nico Paz 1,11. Toplam 5 asist. Defensa Central: \"Avrupa'nın en iyi asistçisi.\"",
-      "Mourinho, Emirates: Vinicius için \"Onu doğal pozisyonunda, sol kanatta daha çok seviyorum.\" Camavinga için: \"O bir altı değil.\" Ya Arda'nın doğal yeri?",
+      "Mourinho, Emirates: Vinícius için \"Onu doğal pozisyonunda, sol kanatta daha çok seviyorum.\" Camavinga için: \"O bir altı değil.\" Ya Arda'nın doğal yeri?",
       "15'te 15, ama… Mourinho Londra'da: \"Arsenal Şampiyonlar Ligi'nde 20 maçtır kaybetmiyor ama 15 puanın 15'i bizde. Ayrıcalıklı durumda olan biziz.\" \"Bu maçı belirleyiciymiş gibi oynamak istiyoruz.\" Arsenal'de Saka ve Zubimendi yok. Mbappé için: \"Olumsuz bir işaret vermezse oynar.\"",
-      "Kimsenin konuşmadığı: Herkes \"Arda oynayacak mı?\" diye soruyor. Asıl soru: nerede? Okdiario \"sağdan başlar\" diyor, Defensa Central \"yine sahte sağ kanat\". Vinicius'un doğal yeri korunuyor, Camavinga'nınki korunuyor. Arda'nınki \"çok yönlü\" kelimesinin arkasına saklanıyor. Çok yönlü olmak yetenek, ceza değil.",
-      "Maç: Şampiyonlar Ligi 6. hafta, Arsenal – Real Madrid, 23:00 TR / 21:00 İsviçre, Emirates. Real Madrid 15 puanla zirvede, Arsenal 11 puan. Real Madrid'in resmi maçta Arsenal galibiyeti: 0.",
+      "Kimsenin konuşmadığı: Herkes \"Arda oynayacak mı?\" diye soruyor. Asıl soru: nerede? Okdiario \"sağdan başlar\" diyor, Defensa Central \"yine sahte sağ kanat\". Vinícius'un doğal yeri korunuyor, Camavinga'nınki korunuyor. Arda'nınki \"çok yönlü\" kelimesinin arkasına saklanıyor. Çok yönlü olmak yetenek, ceza değil.",
+      "Maç: Şampiyonlar Ligi 6. hafta, Arsenal – Real Madrid, 23:00 TR / 21:00 İsviçre, Emirates. Real Madrid 15 puanla zirvede, Arsenal 11 puan. Real Madrid'in resmî maçta Arsenal galibiyeti: 0.",
       "Kaynaklar: realmadrid.com, Estrella Digital, Sports Mole, Defensa Central, Okdiario / Diario Madridista."
     ],
     video: "https://youtu.be/ZE9nptgyC70"
@@ -309,8 +309,8 @@ window.ARSIV = [
     yazar: "Real Bros",
     metin: [
       "Muhtemel 11'ler ne diyor? Okdiario ve Defensa Central Arda'yı sağ kanada yazdı. Oysa Anoeta'da 1 gol 2 asist yaptığı yer merkezdi. Defensa Central, 8 Aralık: \"Arda Güler, asistte Nico Paz'ı ikiye katlıyor.\"",
-      "Çifte standart, aynı hoca, üç oyuncu, iki ölçü: Vinicius (8 Aralık): \"Onu doğal pozisyonunda, sol kanatta daha çok seviyorum.\" Camavinga (8 Aralık): \"Israrla söylüyorum, o bir altı değil. Yanında biri olmalı.\" Arda (Ağustos): \"Çok yönlü bir oyuncu.\"",
-      "Mourinho 5 Aralık'ta Arda neden övülmedi sorusuna: \"Benim yorumlarıma ihtiyacı yok.\" 1 Aralık'ta Bernabéu'nun ıslıklarına: \"Kararları veren tek kişi benim.\" Vinicius'a doğal pozisyon hakkı varsa, Arda'ya neden yok? Bu bir taktik mi, yoksa bir hiyerarşi mi?",
+      "Çifte standart, aynı hoca, üç oyuncu, iki ölçü: Vinícius (8 Aralık): \"Onu doğal pozisyonunda, sol kanatta daha çok seviyorum.\" Camavinga (8 Aralık): \"Israrla söylüyorum, o bir altı değil. Yanında biri olmalı.\" Arda (Ağustos): \"Çok yönlü bir oyuncu.\"",
+      "Mourinho 5 Aralık'ta Arda neden övülmedi sorusuna: \"Benim yorumlarıma ihtiyacı yok.\" 1 Aralık'ta Bernabéu'nun ıslıklarına: \"Kararları veren tek kişi benim.\" Vinícius'a doğal pozisyon hakkı varsa, Arda'ya neden yok? Bu bir taktik mi, yoksa bir hiyerarşi mi?",
       "Merkezde ne oldu? Anoeta'da Bellingham yoktu, Arda merkeze geçti. Sonuç: bir gol, iki asist, maçın yıldızı. Sahte kanat üç iş ister: kanadı kapat, beke yardım et, oyunu kur. Kenara itilen oyuncu oyunun dışında kalır, sonra ilk değişiklik olur, sonra da \"kayboldu\" denir.",
       "Real Bros görüşü: Övgü istemiyoruz. Doğru yeri istiyoruz. Avrupa'nın asist tablosunun zirvesindeki Arda Güler bunu kenarda yapıyor. Merkezde ne yapar, siz düşünün. Kibrin Real Madrid'e kazandırdığı hiçbir şey yok. Bu kulüp büyüklüğünü sahadaki gerçeklerden alır. Gerçek de tabloda yazıyor. Çok yönlü olmak bir yetenektir. Ceza değil.",
       "Kaynaklar: realmadrid.com, Estrella Digital, Sports Mole, Defensa Central, Okdiario / Diario Madridista, Managing Madrid, ElDesmarque, Infobae / EFE."
@@ -340,10 +340,10 @@ window.ARSIV = [
     yazar: "Real Bros",
     metin: [
       "Arda'nın sahada kaldığı dakika: Alavés 60' (2-1 yenilgi), Bilbao 71' (1-1), Emirates 90'? Son iki deplasmanda ilk değişikliklerden biri Arda oldu (Sözcü). Mourinho, Arsenal'e karşı 23 maçta sadece 3 kez kaybetti (Sports Mole). Yenmeyi bilen bir hoca.",
-      "Mbappé'ye göre üç senaryo. 1) Mbappé gitmez: Hücumda oyunu kuracak isim Arda olur, Mourinho'nun Arda'ya sırtını dayaması gerekir. 2) Mbappé yedek: Maçın bir yerinde Mbappé girecek. Asıl soru: o değişiklikte kim çıkacak? Son iki deplasmanda cevap Arda'ydı. 3) Mbappé ilk 11'de: Arda'nın görevi daha da net: Mbappé'yi, Vinicius'u, Bellingham'ı besleyen paslar.",
+      "Mbappé'ye göre üç senaryo. 1) Mbappé gitmez: Hücumda oyunu kuracak isim Arda olur, Mourinho'nun Arda'ya sırtını dayaması gerekir. 2) Mbappé yedek: Maçın bir yerinde Mbappé girecek. Asıl soru: o değişiklikte kim çıkacak? Son iki deplasmanda cevap Arda'ydı. 3) Mbappé ilk 11'de: Arda'nın görevi daha da net: Mbappé'yi, Vinícius'u, Bellingham'ı besleyen paslar.",
       "Mourinho: \"Harika bir oyuncu. Benim yorumlarıma da ihtiyacı yok. Sizin söyledikleriniz ve sahada gösterdikleri yeterli.\" Yorumuna ihtiyacı yoksa, dakikaya da mı ihtiyacı yok?",
       "Kimsenin konuşmadığı detay: Duran top. 2025'te Declan Rice iki frikikle Real Madrid'i yıkmıştı. Şimdi frikik bizim tarafımızda da var: Real Sociedad'da 71. dakikada Arda'nın frikik golü. 12 dakikada 1 gol, 2 asist (DHA). Böyle bir silahı 60. dakikada kenara mı alırsın?",
-      "Real Bros görüşü: Mbappé oynasa da oynamasa da bu maçın anahtarı Arda. Real Madrid, Arsenal'i resmi maçta hiç yenemedi. O tarihi değiştirmek istiyorsan, en yaratıcı oyuncunu 90 dakika sahada tutarsın. Mbappé hazırsa oynasın. Ama hazır olmayan birini sahada tutmak için hazır olanı kenara almayın. Skor ne olursa olsun, ilk değişiklik refleks olarak Arda olmasın. Kalite kaliteden anlar. İnşallah Emirates'te de anlaşılacak.",
+      "Real Bros görüşü: Mbappé oynasa da oynamasa da bu maçın anahtarı Arda. Real Madrid, Arsenal'i resmî maçta hiç yenemedi. O tarihi değiştirmek istiyorsan, en yaratıcı oyuncunu 90 dakika sahada tutarsın. Mbappé hazırsa oynasın. Ama hazır olmayan birini sahada tutmak için hazır olanı kenara almayın. Skor ne olursa olsun, ilk değişiklik refleks olarak Arda olmasın. Kalite kaliteden anlar. İnşallah Emirates'te de anlaşılacak.",
       "Kaynaklar: Sözcü, El Desmarque, DHA / sondakika.com, Sports Mole, FútbolFantasy, Mundiario."
     ],
     video: "https://youtu.be/dgDQFx_HHDw"
@@ -351,10 +351,10 @@ window.ARSIV = [
   {
     id: "sayi-02-arsenali-hic-yenemedik", sayi: 2, kategori: "ARDA GÜLER", tarih: "2026-12-08",
     baslik: "Arsenal'i hiç yenemedik. Anahtar Arda'da.",
-    ozet: "Real Madrid, Arsenal'le oynadığı 4 resmi maçta 1 beraberlik, 3 yenilgi aldı. Emirates'te bu tabloyu değiştirebilecek isim, Bilbao'da bir kez daha maçın oyuncusu seçilen Arda Güler.",
+    ozet: "Real Madrid, Arsenal'le oynadığı 4 resmî maçta 1 beraberlik, 3 yenilgi aldı. Emirates'te bu tabloyu değiştirebilecek isim, Bilbao'da bir kez daha maçın oyuncusu seçilen Arda Güler.",
     yazar: "Real Bros",
     metin: [
-      "Real Madrid, Arsenal'le oynadığı 4 resmi maçta 1 beraberlik, 3 yenilgi aldı (ESPN). Çarşamba gecesi Emirates'te bu tabloyu değiştirebilecek isim, Bilbao'da bir kez daha maçın oyuncusu seçilen Arda Güler.",
+      "Real Madrid, Arsenal'le oynadığı 4 resmî maçta 1 beraberlik, 3 yenilgi aldı (ESPN). Çarşamba gecesi Emirates'te bu tabloyu değiştirebilecek isim, Bilbao'da bir kez daha maçın oyuncusu seçilen Arda Güler.",
       "Şampiyonlar Ligi tablosu: 5 maçta 5 galibiyet, 15 puan, averaj 18–8. Puan kaybetmeyen tek takım. Ama 5 maçta 8 gol yendi, henüz gol yemeden biten maç yok.",
       "Mourinho, Mbappé için: \"Ancak 20 dakika kadar oynayabilirdi.\" Mbappé 76 Şampiyonlar Ligi golünde. 28 yaşından önce rekor Messi'de: 77. ESPN: Çarşamba son şans. Rekor mu, takım mı?",
       "Yaralı ama aç Arsenal: Arsenal son altı maçında beş beraberlik aldı. Saka ve Zubimendi yok. Arteta, Arsenal'in başında İspanyol takımlarına karşı Şampiyonlar Ligi'nde 9 maçta yenilmedi: 8 galibiyet, 1 beraberlik.",
@@ -373,7 +373,7 @@ window.ARSIV = [
       "Defensa Central verisi (Milliyet'in aktarımı): Sağ kanatta 4 gol, 2 asist. Merkezde 3 gol, 7 asist. Arda merkezde oynadığında asist sayısı üç katına çıkıyor. Anoeta'da, Real Sociedad 0-4 Real Madrid maçında forvetin arkasında oynayan Arda, 1 gol 2 asist yaptı.",
       "İspanya ne diyor? COPE'den Manolo Lama: \"Güler çizgiye yapıştığında tek gözü kör gibi kalıyor.\" \"Anoeta'da kendini en rahat hissettiği yerde, forvetin hemen arkasında oynadı.\" Marca: sağ tarafta birkaç klas dokunuş, gerçek etki yok. Mundo Deportivo: kanat rolü etkisini sınırladı. AS: San Mamés'te Anoeta'ya göre daha geride kaldı.",
       "Rekor mu, takım mı? Mbappé Bilbao'da kas sorunu nedeniyle yedek başladı. Mourinho: \"Ancak 20 dakika kadar oynayabilirdi.\" ESPN'e göre Çarşamba, 28 yaşından önceki rekor için son şansı. Kası sızlayan bir oyuncu rekor uğruna 90 dakika oynatılırsa, bedelini kim ödeyecek? Real Madrid, bir oyuncunun rekorundan büyüktür.",
-      "Kimsenin konuşmadığı detay: Real Madrid, Arsenal'i resmi maçta hiç yenemedi: 4 maç, 1 beraberlik, 3 yenilgi. Bizim tarafta da sorun var: 5 maçta 8 gol yedik. Bu maç sadece golle kazanılmaz. Topu ayağında tutacak, oyunu kuracak birine ihtiyaç var.",
+      "Kimsenin konuşmadığı detay: Real Madrid, Arsenal'i resmî maçta hiç yenemedi: 4 maç, 1 beraberlik, 3 yenilgi. Bizim tarafta da sorun var: 5 maçta 8 gol yedik. Bu maç sadece golle kazanılmaz. Topu ayağında tutacak, oyunu kuracak birine ihtiyaç var.",
       "Real Bros görüşü: Arda'yı çizgiye yapıştırma. Arda ve Bellingham birlikte, oyunun merkezinde: Mourinho ikisi için bir sistem bulmak zorunda. Mbappé hazırsa oynasın, hazır değilse rekor beklesin. 60. dakikada ilk değişiklik yine Arda olursa, bunu sormak bizim hakkımız: maçın oyuncusunu neden çıkarıyorsun? Kalite kaliteden anlar. Londra'da topu Arda'ya veren Real Madrid kazanır.",
       "Kaynaklar: ESPN, Sports Mole, beIN Sports, Yahoo Sports, CNN Türk, Türkiye Today, Milliyet (COPE, Marca, Mundo Deportivo, AS, Defensa Central aktarımı), The Football Faithful, World Soccer Talk."
     ],

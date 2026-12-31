@@ -24,7 +24,7 @@ exports.uret=(kok,H,css,gorsel)=>{
     const sayfa=(id,baslik,ozet,img,ic,ek="")=>`<!doctype html><html lang="${d}"${d==="ar"?' dir="rtl"':""}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${e(baslik)}</title><meta name="description" content="${e(ozet)}"><link rel="canonical" href="${SITE}${yol(d,id)}">
 ${exports.hreflang(id)}
-<meta property="og:type" content="${id?"article":"website"}"><meta property="og:site_name" content="Real Bros Journal"><meta property="og:title" content="${e(baslik)}"><meta property="og:description" content="${e(ozet)}"><meta property="og:image" content="${e(img)}"><meta property="og:url" content="${SITE}${yol(d,id)}"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="${id?"article":"website"}"><meta property="og:site_name" content="Real Bros TV"><meta property="og:title" content="${e(baslik)}"><meta property="og:description" content="${e(ozet)}"><meta property="og:image" content="${e(img)}"><meta property="og:url" content="${SITE}${yol(d,id)}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/realbros-logo-160.png"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0B1438"><link rel="apple-touch-icon" href="/uygulama/ikon-180.png">
 <link href="/yazitipi/yazitipi.css" rel="stylesheet"><link href="/uygulama.css?v=2415" rel="stylesheet">${ek}
 <style>${css}</style><link href="/diller/diller.css?v=2412" rel="stylesheet"></head><body>
@@ -44,7 +44,7 @@ document.getElementById("macListe").innerHTML=MACLAR.filter(m=>+new Date(m.bas)+
 ${L.length>3?`<div class="bolum"><span>${e(u.gundem)}</span></div><div class="izgara">${L.slice(3).map(h=>kart(h)).join("")}</div>`:""}
 <div class="bolum" id="maclar"><span>${e(u.sira)}</span></div><p class="meta" style="margin:0 0 10px;font-size:14px;color:var(--soluk)">${e(u.saatNot)}</p><div class="blok macBuyuk" id="macListe"></div>
 <div class="tvBant"><div><h3>Real Bros <span>TV</span></h3><p>${e(u.kanal)}</p></div><a href="https://www.youtube.com/@REALBROS07" target="_blank" rel="noopener">${e(u.git)}</a></div></div>${macJs}`;
-    fs.writeFileSync(path.join(kok,d,"index.html"),sayfa("",`Real Bros Journal – ${u.nabiz}`,u.tanim,SITE+"/img/realbros-logo.png",ana));adres.push([yol(d,""),L[0]&&L[0].tarih]);
+    fs.writeFileSync(path.join(kok,d,"index.html"),sayfa("",`Real Bros TV – ${u.nabiz}`,u.tanim,SITE+"/img/realbros-logo.png",ana));adres.push([yol(d,""),L[0]&&L[0].tarih]);
     for(const h of L){
       const [bas,oz,...p]=C[h.id][d],g=gorsel(h);
       const ks=[h.kaynak,h.kaynak2].filter(Boolean).map(k=>`<a href="${e(k.url)}" target="_blank" rel="noopener"><bdi>${e(k.ad)}</bdi></a>`).join(" · ");

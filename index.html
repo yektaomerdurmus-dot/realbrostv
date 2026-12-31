@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Real Bros Journal – Real Madrid ve Arda Güler</title>
-<meta name="description" content="Real Bros Journal: Real Madrid ve Arda Güler gündemi her gün Türkçe. Haber, analiz, köşe yazısı. Kimseden korkmuyoruz.">
-<meta property="og:title" content="Real Bros Journal">
+<title>Real Bros TV – Real Madrid ve Arda Güler</title>
+<meta name="description" content="Real Bros TV ve Real Bros Journal: Real Madrid ve Arda Güler gündemi her gün Türkçe. Haber, analiz, köşe yazısı ve canlı yayın.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Real Bros TV"><meta property="og:title" content="Real Bros TV – Real Madrid ve Arda Güler">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://realbrostv.com/#site", "name": "Real Bros TV", "alternateName": ["Real Bros", "Real Bros Journal", "REAL BRO'S", "realbrostv", "realbrostv.com"], "url": "https://realbrostv.com/", "inLanguage": "tr", "publisher": {"@id": "https://realbrostv.com/#rb"}}, {"@type": "Organization", "@id": "https://realbrostv.com/#rb", "name": "Real Bros TV", "alternateName": ["Real Bros", "REAL BRO'S"], "url": "https://realbrostv.com/", "logo": "https://realbrostv.com/img/realbros-logo.png", "sameAs": ["https://www.youtube.com/@REALBROS07", "https://www.instagram.com/realbros07/"]}]}</script>
 <meta property="og:image" content="https://realbrostv.com/img/realbros-logo.png">
 <meta property="og:url" content="https://realbrostv.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -128,7 +129,7 @@ aside .blok{margin-bottom:18px}
 <div class="menuBar"><div class="wrap"><nav id="menu">
     <a href="#/" data-k="">Manşet</a>
     <a href="#/k/ARDA GÜLER" data-k="ARDA GÜLER">Arda Güler</a>
-    <a href="#/k/REAL MADRID" data-k="REAL MADRID">Real Madrid</a>
+    <a href="#/k/REAL MADRID" data-k="REAL MADRID" lang="es">Real Madrid</a>
     <a href="#/k/KENAN YILDIZ" data-k="KENAN YILDIZ">Kenan Yıldız</a>
     <a href="#/k/NBA" data-k="NBA">Alperen Şengün</a>
     <a href="#/k/KÖŞE YAZISI" data-k="KÖŞE YAZISI">Köşe Yazısı</a>
@@ -141,7 +142,7 @@ aside .blok{margin-bottom:18px}
 <div class="sonDk"><div class="wrap" id="sonDk"></div></div>
 <main id="sayfa"></main>
 <footer><div class="wrap">
-  <div><div class="slogan">Real Madrid'i sadece izlemiyoruz.</div>Analiz yapıyoruz, yorum yapıyoruz, sizlere sunuyoruz.</div>
+  <div><div class="slogan"><span lang="es">Real Madrid</span>'i sadece izlemiyoruz.</div>Analiz yapıyoruz, yorum yapıyoruz, sizlere sunuyoruz.</div>
   <div>Derleyen: <b>REAL BRO'S</b><br>© <span id="yil"></span> Tüm hakları Real Bros'a aittir.<br><a href="/gizlilik.html" style="text-decoration:underline">Gizlilik</a></div>
 </div></footer>
 <script>document.write(`<script src="haberler.js?v=${Date.now()}"><\/script>`)</script>
@@ -188,7 +189,7 @@ function macKart(m){
   const d=new Date(m.bas),g=d.toLocaleDateString("tr-TR",{timeZone:"Europe/Istanbul",day:"numeric",month:"long",weekday:"long"});
   return `<div class="macKart" style="--r:${TUR(m.tur)}"><div class="mkUst"><b>${e(m.tur)}</b><span>${e(g)}</span></div><h3>${e(m.mac)}</h3><p>${e(m.yer)}</p>${m.saatBelli===false?'<div class="mkSaat"><div>Saat açıklanacak</div></div>':`<div class="mkSaat"><div>Türkiye <b>${saat(d,"Europe/Istanbul")}</b></div><div>Avrupa <b>${saat(d,"Europe/Zurich")}</b></div></div>`}</div>`;
 }
-const maclar=()=>`<div class="wrap" style="max-width:780px"><div class="bolum"><span>Real Madrid maçları</span></div><div class="mkler">${siradaki().map(macKart).join("")||"Takvim yakında güncellenecek."}</div>${nbaMaclar(99)}</div>`;
+const maclar=()=>`<div class="wrap" style="max-width:780px"><div class="bolum"><span><i lang="es" style="font-style:normal">Real Madrid</i> maçları</span></div><div class="mkler">${siradaki().map(macKart).join("")||"Takvim yakında güncellenecek."}</div>${nbaMaclar(99)}</div>`;
 // Alperen Şengün'ün sıradaki maçları (NBA sayfası ve maç takvimi).
 function nbaMaclar(n){const l=siradaki(window.MACLAR_NBA).slice(0,n);return l.length?`<div class="bolum"><span>Alperen Şengün · Houston maçları</span></div><div class="mkler">${l.map(macKart).join("")}${n<99?'<a href="#/maclar" class="etiket" style="padding-top:10px">Tüm takvim ›</a>':""}</div>`:""}
 const TV=[{id:"XA1lWIK-lyo",baslik:"Arda Güler Yılın Futbolcusu Oylamasında Dünya Yıldızlarına Rakip!"},{id:"dlwOHN3A4P0",baslik:"Arda Güler'in Rekor Performansı Dünya Basınında | Deportivo 0-3"},{id:"ReJ5Bu9Diyo",baslik:"Arda Güler - Yamal Kıyaslaması Gündem Oldu!"},{id:"q5hRZdpTmy4",baslik:"Arda Güler Neden Barcelona'yı Değil Real Madrid'i Seçti?"}];
@@ -227,7 +228,7 @@ function anasayfa(kat){
     return `<div class="wrap">${ust}<div class="bolum"><span>${e(kat==="NBA"?"Real Bros NBA · Alperen Şengün":kat)}</span></div><div class="izgara">${l.map(kart).join("")}</div></div>`;
   }
   const futbol = sirali.filter(h=>h.kategori!=="NBA"); const yeni = futbol.slice(0,6); const ilk = yeni.find(h=>h.video) || futbol[0]; const kalan = futbol.filter(h=>h!==ilk);
-  const yan = [...kalan.filter(h=>h.video).slice(0,1), ...kalan.filter(h=>!h.video)].slice(0,2);
+  const yan = [...kalan.filter(h=>h.video&&yeni.includes(h)).slice(0,1), ...kalan.filter(h=>!h.video)].slice(0,2);
   const okunan = sirali.filter(h=>h.kategori==="ARDA GÜLER").slice(0,5);
   const kul = new Set([ilk,...yan].map(h=>h.id));
   const k = ad => sirali.filter(h => h.kategori === ad && !kul.has(h.id));
@@ -280,7 +281,7 @@ function yonlendir(){
   if (yol.startsWith("/haber/")) s.innerHTML = makale(H.find(h => h.id === yol.slice(7)));
   else if (yol === "/maclar") { kat = "maclar"; document.title = "Maç takvimi – Real Bros Journal"; s.innerHTML = maclar(); }
   else if (yol.split("/")[1] === "y") { kat = yol; document.title = yol.slice(3) + " haberleri – Real Bros Journal"; s.innerHTML = yildizSayfa(yol.slice(3)); }
-  else { kat = yol.split("/")[1] === "k" ? yol.slice(3) : ""; document.title = "Real Bros Journal – Real Madrid ve Arda Güler"; s.innerHTML = anasayfa(kat); }
+  else { kat = yol.split("/")[1] === "k" ? yol.slice(3) : ""; document.title = kat ? (kat==="NBA"?"Alperen Şengün":kat==="ARDA GÜLER"?"Arda Güler":kat==="REAL MADRID"?"Real Madrid":kat==="KENAN YILDIZ"?"Kenan Yıldız":kat==="KÖŞE YAZISI"?"Köşe yazıları":kat==="HATIRLADINIZ MI?"?"Hatırladınız mı?":kat)+" – Real Bros Journal" : "Real Bros TV – Real Madrid ve Arda Güler"; s.innerHTML = anasayfa(kat); }
   document.querySelectorAll("#menu a[data-k]").forEach(a => a.classList.toggle("aktif", !yol.startsWith("/haber/") && a.dataset.k === kat));
   window.rbKurKutu && rbKurKutu();
   window.scrollTo(0,0);
