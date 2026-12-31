@@ -6,6 +6,27 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "kose-ne-oluyor-houstonda-yaprak-dokumu-alperen-sengun-warriors",
+    "gorsel": "",
+    "kategori": "KÖŞE YAZISI",
+    "tarih": "2026-12-31",
+    "baslik": "Real Bros köşesi: Ne oluyor Houston'da? Yaprak dökümü sürüyor, takımda birlik yok",
+    "ozet": "Houston, Golden State'e 106-105 kaybetti, üst üste üçüncü yenilgisini aldı. Alperen Şengün isteksiz göründü ama yine mücadele etti: 17 sayı, 10 ribaund, 9 asist.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Houston'da yaprak dökümü sürüyor. Önce Oklahoma City, sonra Lakers, bu gece de Golden State: 106-105. Üst üste üçüncü yenilgi bu. Üstelik rakipte Stephen Curry yoktu. Houston'da da Kevin Durant dinlendirildi.",
+      "Alperen Şengün bu maçta bize biraz isteksiz göründü. Ama yine de mücadeleyi bırakmadı: 17 sayı, 10 ribaund, 9 asist. Triple-double'a tek asist kaldı. Dürüst olalım, bitime 4 saniye kala potanın dibinden maçı kazandıracak topu da kaçırdı.",
+      "Kabahat tek bir topta değil. Jabari Smith 28 sayı attı, o da son saniyede kaçırdı. Maç boyunca iki takım da farkı 7'nin üstüne çıkaramadı. Böyle maçı takım olan kazanır. Houston'da ise herkes ayrı telden çalıyor.",
+      "Biz günlerdir aynı şeyi söylüyoruz: bu takımda birlik yok. Bir gece savunma dağılıyor, bir gece son toplar girmiyor. Alperen'in keyfinin kaçması da bize göre buradan geliyor. Her gece yükü çek, sonra eli boş dön. Kimin hevesi kalır?",
+      "Real Bros notu: İsteksizlik ve birlik konusu, maçı izleyen Real Bros'un kendi yorumudur. Udoka bu takımı bir an önce toparlamalı. Sırada Dallas var, maç Houston'da. Sizce sorun nerede: koçta mı, oyuncularda mı?"
+    ],
+    "kaynak": {
+      "ad": "92.1 The Ticket (maç haberi)",
+      "url": "https://www.921theticket.com/2026/12/30/brandon-williams-late-surge-lifts-warriors-to-victory-over-rockets/"
+    },
+    "video": ""
+  },
+  {
     "id": "arda-guler-2026-yilin-oyuncusu-madridista-hoy-okurlari",
     "gorsel": "",
     "kategori": "ARDA GÜLER",
