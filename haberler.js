@@ -103,6 +103,34 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "alperen-sengun-sag-el-burkulmasi-warriors-macinda-oynadi",
+    "gorsel": "",
+    "kategori": "NBA",
+    "tarih": "2026-12-31",
+    "baslik": "Alperen Şengün maça sakat elle çıkmış: Sağ elinde burkulma var",
+    "ozet": "Warriors maçında oynayıp oynamayacağı son 45 dakikaya kadar belli değildi. Alperen yine de sahaya çıktı: 17 sayı, 10 ribaund, 9 asist.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, dün geceki Golden State maçının bir de perde arkası var. Alperen Şengün'ün sağ elinde burkulma varmış. NBA'in sakat listesinde maç günü \"şüpheli\" yazıyordu.",
+      "Sports Illustrated'ın Rockets sayfasına göre oynayıp oynamayacağı maça yaklaşık 45 dakika kalana kadar belli olmadı. Sonra oynayabilir denildi. Kevin Durant ise üst üste iki gece maç olduğu için dinlendirildi.",
+      "Alperen o elle 17 sayı, 10 ribaund, 9 asist yaptı. Houston 106-105 kaybetti ama helal olsun, takımı yalnız bırakmadı. Elini nasıl incittiği okuduğumuz haberlerde yazmıyor.",
+      "Real Bros notu: Bu sabahki köşede Alperen bize biraz isteksiz göründü demiştik. Elindeki sakatlığı da hesaba katmak lazım. Oyununu ne kadar etkiledi, onu bilemeyiz. Sırada Dallas var, elinin durumunu takip edeceğiz. Sizce bir maç dinlenmeli mi?"
+    ],
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "kaynak": {
+      "ad": "NBC Sports",
+      "url": "https://nbcsports.com/fantasy/basketball/player-news/2026-12-30/alperen-sengun-hand-questionable-vs-warriors"
+    },
+    "kaynak2": {
+      "ad": "Sports Illustrated (Rockets)",
+      "url": "https://www.si.com/nba/rockets/onsi/rockets-make-call-on-sengun-rest-durant-at-golden-state-warriors-preview-starters-injuries-how-to-watch-01mb4zd1txar"
+    },
+    "video": ""
+  },
+  {
     "id": "kose-mbappe-arda-guler-ayrilmamasi-gereken-ikili",
     "gorsel": "",
     "kategori": "KÖŞE YAZISI",
