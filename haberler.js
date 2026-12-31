@@ -17,6 +17,7 @@ window.HABERLER = [
       "Dostlar, Houston'da yaprak dökümü sürüyor. Önce Oklahoma City, sonra Lakers, bu gece de Golden State: 106-105. Üst üste üçüncü yenilgi bu. Üstelik rakipte Stephen Curry yoktu. Houston'da da Kevin Durant dinlendirildi.",
       "Alperen Şengün bu maçta moralsiz bir takımın içindeydi, bize biraz isteksiz göründü. Ama yine de mücadeleyi bırakmadı: 17 sayı, 10 ribaund, 9 asist. Triple-double'a tek asist kaldı.",
       "Jabari Smith de 28 sayıyla elinden geleni yaptı. Ama Houston son saniyelerde aradığı sayıyı bulamadı. Maç boyunca iki takım da farkı 7'nin üstüne çıkaramadı. Böyle maçı takım olan kazanır. Houston'da ise herkes ayrı telden çalıyor.",
+      "Son saniyelerdeki basketi Alperen kaçırdı, evet. Ama bu basketbolda olağan bir şey, en büyük yıldızlar da kaçırır. Alperen'in yüksek performans verdiği maçları da takım olamayan Houston değerlendiremedi. Oklahoma City'ye karşı 36 sayı, 18 ribaund yaptı, Lakers'a 28 sayı attı, ikisi de yenilgiyle bitti. Şimdi suçu Alperen'e yüklemek bir o kadar yanlış.",
       "Biz günlerdir aynı şeyi söylüyoruz: bu takımda birlik yok. Bir gece savunma dağılıyor, bir gece son toplar girmiyor. Alperen'in keyfinin kaçması da bize göre buradan geliyor. Her gece yükü çek, sonra eli boş dön. Kimin hevesi kalır?",
       "Real Bros notu: Moral, isteksizlik ve birlik konusu, maçı izleyen Real Bros'un kendi yorumudur. Udoka bu takımı bir an önce toparlamalı. Sırada Dallas var, maç Houston'da. Sizce sorun nerede: koçta mı, oyuncularda mı?"
     ],
