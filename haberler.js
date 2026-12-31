@@ -53,6 +53,30 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "courtois-sag-ayak-bilegi-burkulmasi-getafe-lunin-real-madrid",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "tarih": "2026-12-31",
+    "baslik": "Resmî: Courtois antrenmanda sakatlandı, sağ ayak bileği burkuldu",
+    "ozet": "Real Madrid'in kalecisi, taraftara açık antrenmanı yarıda bıraktı. Pazar günkü Getafe maçı şüpheli, yerine Andriy Lunin hazır bekliyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, yılın son antrenmanından kötü haber geldi. Thibaut Courtois bugün Alfredo Di Stéfano Stadı'nda, yaklaşık 4 bin taraftarın önünde sakatlandı. Ayağını ters bastı, yere düştü ve topallayarak sahadan çıktı.",
+      "Kulüp sağlık raporunu aynı gün açıkladı: sağ ayak bileğinde burkulma. Ne kadar süre yok, onu yazmadılar. Durumu günden güne takip edilecek.",
+      "Real Madrid pazar günü, 3 Ocak'ta Bernabéu'da Getafe ile oynuyor. Courtois resmen kadro dışı değil ama yetişmesi zor görünüyor. Yetişmezse kaleye büyük ihtimalle Andriy Lunin geçecek.",
+      "Real Bros notu: Geçmiş olsun Courtois! Tam tatil dönüşü, tam yeni yıl öncesi, hiç sırası değildi. Lunin'e güveniyoruz, Arda Güler ve arkadaşları da önde işi erken bitirsin. Sizce Courtois riske edilmeli mi?"
+    ],
+    "kaynak": {
+      "ad": "beIN Sports",
+      "url": "https://www.beinsports.com/es-us/football/la-liga/articles/-jugar%C3%A1-thibaut-courtois-ante-el-getafe-el-real-madrid-confirma-la-lesi%C3%B3n-del-portero-belga-2026-12-31"
+    },
+    "kaynak2": {
+      "ad": "Archysport",
+      "url": "https://www.archysport.com/2026/12/courtois-injured-real-madrids-open-door-training-session/"
+    },
+    "video": ""
+  },
+  {
     "id": "kenan-yildiz-psg-maas-aile-gorusme-tuttosport-sky-iddia",
     "gorsel": "",
     "kategori": "KENAN YILDIZ",
