@@ -26,6 +26,34 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "alperen-sengun-fiba-2026-yilin-avrupali-oyuncusu",
+    "gorsel": "",
+    "kategori": "NBA",
+    "tarih": "2027-01-01",
+    "baslik": "Alperen Şengün, Avrupa'da yılın oyuncusu seçildi",
+    "ozet": "FIBA sonucu duyurdu: 2026'nın en iyi Avrupalı basketbolcusu Alperen Şengün. Sekiz aday arasından taraftar oylarıyla birinci çıktı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, yeni yıla bundan güzel başlanmaz! Alperen Şengün, 2026'nın en iyi Avrupalı oyuncusu seçildi. Haberi Uluslararası Basketbol Federasyonu FIBA, sosyal medya hesaplarından duyurdu.",
+      "Oylama FIBA'nın sitesinde yapıldı. 28 Aralık'ta sekiz adayla başladı, yılın son günü bitti. Kararı taraftarlar verdi. Yani bu ödülde oy veren herkesin payı var.",
+      "Rakamlar da ortada: Alperen bu sezon Houston formasıyla 30 maçta ortalama 23 sayı, 9,2 ribaund ve 7,3 asist yaptı. Kasımda Utah'a 43 sayı attı.",
+      "Real Bros notu: Houston üst üste kaybederken Alperen'in morali bozuktu, bu ödül tam zamanında geldi. Helal olsun Alperen, gurur duyuyoruz! Şimdi sıra All-Star'da, oylar 5 Ocak'ta üç kat sayılacak. Oyunuzu verdiniz mi?"
+    ],
+    "kaynak": {
+      "ad": "NTV Spor (AA)",
+      "url": "https://www.ntv.com.tr/sporskor/alperen-2026nin-yilinin-en-iyi-avrupali-oyuncusu-secildi-1758202"
+    },
+    "kaynak2": {
+      "ad": "Onedio",
+      "url": "https://onedio.com/haber/alperen-sengun-un-de-aday-oldugu-fiba-yilin-avrupali-oyuncusu-odulunun-sahibi-belli-oldu-1407233"
+    },
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "video": ""
+  },
+  {
     "id": "endrick-ayak-tarak-kemigi-ameliyat-dort-ay-real-madrid",
     "gorsel": "",
     "kategori": "REAL MADRID",
