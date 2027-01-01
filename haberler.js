@@ -6,6 +6,68 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "arda-guler-yeni-yil-mesaji-2027-tum-kupalar-real-madrid",
+    "gorsel": "",
+    "kategori": "ARDA GÜLER",
+    "tarih": "2027-01-01",
+    "baslik": "Arda Güler'den yeni yıl mesajı: \"Umarım 2027'de tüm kupaları kazanırız\"",
+    "ozet": "Arda Güler yılın son günü Real Madrid taraftarına seslendi. Hedefi büyük koydu: bütün kupalar.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, mutlu yıllar! 2027'nin ilk haberi de tabii ki Arda Güler'den. Arda yeni yıla girerken Real Madrid taraftarlarına bir mesaj gönderdi.",
+      "Yeniçağ'ın haberine göre sözü kısa ve net: \"Umarım 2027'de tüm kupaları kazanırız.\" Taraftarı çok sevdiğini söyledi, herkese sağlık ve mutluluk diledi.",
+      "Yılın ilk sınavı da hemen kapıda. Real Madrid pazar günü, 3 Ocak'ta Bernabéu'da Getafe ile oynuyor. Üç gün sonra da Kupa'da Europa deplasmanı var.",
+      "Real Bros notu: Hedef böyle konur işte! Lig, Kupa, Şampiyonlar Ligi, hepsini istiyoruz. Hepinize sağlıklı, mutlu, bol gollü bir yıl diliyoruz dostlar. Sizce Arda 2027'de kaç kupa kaldırır?"
+    ],
+    "kaynak": {
+      "ad": "Yeniçağ",
+      "url": "https://www.yenicaggazetesi.com/real-madridde-arda-gulerden-yeni-yil-mesaji-umarim-tum-kupalari-kazaniriz-1100867h.htm"
+    },
+    "video": ""
+  },
+  {
+    "id": "endrick-ayak-tarak-kemigi-ameliyat-dort-ay-real-madrid",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "tarih": "2027-01-01",
+    "baslik": "Endrick ameliyat olacak: Ayağında kırık var, yaklaşık 4 ay yok",
+    "ozet": "Real Madrid'in genç forveti antrenmanda darbe aldı, tetkiklerde tarak kemiğinde kırık çıktı. Mourinho baharı beklemek zorunda, ocakta transfer kapısı da kapandı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Real Madrid yılı kötü kapattı. Courtois'nın yanına Endrick de eklendi. Genç forvet çarşamba günkü antrenmanda ayağına darbe aldı, perşembe idmanına çıkamadı.",
+      "İlk başta bilekte ufak bir sorun sanıldı. Ama tetkiklerde ayak tarak kemiğinde kırık çıktı. Ameliyat olacak. Ameliyatın günü haberde yazmıyor.",
+      "Bernabéu Digital yaklaşık 4 ay yok diyor. İtalyan gazeteci Ivan Zazzaroni ise 4 ile 6 ay arası bir süreden söz ediyor. Yani bahardan önce dönmesi beklenmiyor.",
+      "Milan başta olmak üzere onu isteyen kulüpler vardı. Bu sakatlıkla ocak transferi de rafa kalktı.",
+      "Real Bros notu: Geçmiş olsun Endrick! Daha çok oynamak istiyordu, tam o sırada bu geldi. Genç, güçlü, döner. Mbappé'nin yedeği azaldı, Mourinho'nun işi zorlaştı. Sizce yerine kim şans bulmalı?"
+    ],
+    "kaynak": {
+      "ad": "Bernabéu Digital",
+      "url": "https://www.bernabeudigital.com/primer-plano/oficial-endrick-operarse-metatarso-meses-baja-350168"
+    },
+    "video": ""
+  },
+  {
+    "id": "bellingham-2032-sozlesme-imza-iddiasi-real-madrid",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2027-01-01",
+    "baslik": "Bellingham için imza iddiası: 2032'ye kadar Real Madrid'de",
+    "ozet": "AS'a dayanan habere göre Jude Bellingham yeni sözleşmeyi imzaladı, açıklama ocağın ilk günlerinde bekleniyor. Kulüpten henüz ses yok.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Bellingham dosyasında iş imzaya gelmiş olabilir. Dorsal16'nın AS gazetesine dayandırdığı habere göre İngiliz yıldız 2032'ye kadar imzayı attı.",
+      "Bugünkü sözleşmesi 2029'da bitiyor. Yani üç yıl daha ekleniyor. Açıklamanın ocak ayının ilk günlerinde gelmesi bekleniyor.",
+      "Ama dikkat, kulüp daha bir şey açıklamadı. Tarihlerde de bir karışıklık var: Cadena SER geçen hafta 2033 demişti. Resmî yazı gelene kadar bu bir iddia.",
+      "Real Bros notu: Arda Güler 2032'ye kadar zaten imzaladı. Bellingham da aynı yıla imza attıysa orta saha yıllarca emin ellerde. Siz bu ikiliyi uzun yıllar yan yana görmek ister misiniz?"
+    ],
+    "kaynak": {
+      "ad": "Dorsal16 (AS'tan aktarım)",
+      "url": "https://www.dorsal16.com/renovacion-jude-bellingham-real-madrid-2032/"
+    },
+    "video": ""
+  },
+  {
     "id": "kose-ne-oluyor-houstonda-yaprak-dokumu-alperen-sengun-warriors",
     "gorsel": "",
     "kategori": "KÖŞE YAZISI",
