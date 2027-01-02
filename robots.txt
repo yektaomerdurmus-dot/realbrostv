@@ -2,5 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /index_ESKI_2212.html
 Disallow: /onizleme.html
-Disallow: /analiz/
 Sitemap: https://realbrostv.com/sitemap.xml

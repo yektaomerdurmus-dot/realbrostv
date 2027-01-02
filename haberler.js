@@ -33,6 +33,36 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "kose-vinicius-cene-ameliyati-dusus-iki-yil-once-basladi",
+    "gorsel": "",
+    "kategori": "KÖŞE YAZISI",
+    "tarih": "2027-01-02",
+    "baslik": "Herkes Vini'nin çenesine bakıyor, biz oyununa: Düşüş iki yıl önce başladı",
+    "ozet": "Ameliyat 2026 yazında oldu, ıslıklar ondan aylar önce başlamıştı. Real Bros'a göre çene bahane, asıl mesele oyun ve takım düzeni.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, dünya hâlâ Vinícius'un çenesini konuşuyor. Yapay zekâyla videolar yapıyorlar, klonlarını çıkarıyorlar, \"Onu kaçırdılar, yerine başkası geldi\" diye dalga geçiyorlar. Çünkü insanlar bir süperyıldızın bu kadar düşebileceğine inanmak istemiyor.",
+      "Takvime bakalım. Çene ameliyatı 2026 yazında, Dünya Kupası'ndan sonra oldu. Peki ıslıklar ne zaman başladı? Aralık 2025'te Vini 14 maçtır gol atamıyordu, Sevilla maçında kendi tribünü onu ıslıkladı. Ocakta Levante maçında adı okunur okunmaz yuhalandı. AP haber ajansı da düşüşü 2024 Ballon d'Or gecesinden sonrasına koyuyor. Yani ortada daha ameliyat yokken sorun vardı!",
+      "Kimi de çıkıp \"Çene kulağı etkiler, kulak dengeyi bozar\" diyor, boksörün çeneye yumruk yiyince bayılmasını örnek veriyor. Ya nereye tutturuyorsunuz? Boksörü bayıltan, yumruğun başı sarsması. Ameliyatı yapan doktor Alarcão yüz bağlarını toparladığını, çene ucunu düzelttiğini anlatıyor. Konuşmasında oyuna zarar verir diye bir söz görmedik. Biz doktor değiliz, ama bu iddianın kanıtını da bulamadık.",
+      "Bu adamın ayağındaki kası, beynindeki futbolu değiştirmediler ki! Bizce Vini'nin kendi kişisel sorunu iki yıl önce başladı, bazı futbolcularda olur bu. Başka bir şeye bağlamak absürt, saçmalık! Yetenek doğallıktan gelir. Çenene dokunurlar, çalımın yine sende kalır.",
+      "İnsanlar çabuk unutuyor. Bernabéu'da \"Bu kadar para kazanıyorsun, hakkını ver\" diyen taraftarı unuttuk mu? Mayısta sıra Mbappé'ye geldi. \"Mbappé gitsin\" kampanyasında sayaç 70 milyona dayandı. Gerçi o sitede imzalar doğrulanmıyordu, aynı kişi defalarca basabilirdi. Ama öfke gerçekti.",
+      "Asıl mesele düzen. Galácticos deyip marka isimleri insanların beynine kazıdılar. Peki başarı nerede? Yıldız toplamakla takım olmuyor. Herkes yerini, görevini bilecek, forma isme değil oyuna verilecek.",
+      "Real Bros notu: Vini'nin yüzü bizi ilgilendirmez, o onun özel hayatı. Bizi sahadaki Vini ilgilendirir. İki Şampiyonlar Ligi finalinde gol atmış adam bu, isterse döner. Yarın Getafe maçı var, cevabı ayağıyla versin! Sizce Vini'nin düşüşünün sebebi ne: takım düzeni mi, özgüven mi, tribün baskısı mı? Yorumlara yazın dostlar."
+    ],
+    "gomme": [
+      "https://twitter.com/FabrizioRomano/status/2002516775175696394"
+    ],
+    "kaynak": {
+      "ad": "AP / TSN (ıslıklar ve düşüş)",
+      "url": "https://www.tsn.ca/soccer/la-liga/article/how-vinicius-went-from-hero-to-villain-for-many-real-madrid-fans/"
+    },
+    "kaynak2": {
+      "ad": "El Español (doktorun anlattıkları)",
+      "url": "https://www.elespanol.com/ciencia/20260722/alessandro-medico-opero-vinicius-objetivo-paciente-vea-guapo-joven-descansado/1003744329093_0.html"
+    },
+    "video": ""
+  },
+  {
     "id": "kose-dikkat-real-madrid-turkce-bilen-sosyal-medya-arda-guler-taraftar",
     "gorsel": "",
     "kategori": "KÖŞE YAZISI",
