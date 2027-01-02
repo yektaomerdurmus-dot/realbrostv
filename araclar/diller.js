@@ -12,7 +12,7 @@ const var_=(d,id)=>d==="tr"||!!(C[id]&&C[id][d]);
 // Dil çubuğu: haberin o dilde çevirisi varsa oraya, yoksa o dilin ana sayfasına gider.
 exports.dilBar=(aktif,id)=>`<nav class="dilBar" aria-label="Dil / Language"><div class="wrap">${DILLER.map(([k,ad])=>`<a href="${yol(k,id&&var_(k,id)?id:"")}" lang="${k}" hreflang="${k}"${k===aktif?' class="aktif" aria-current="true"':""}>${ad}</a>`).join("")}</div></nav>`;
 exports.hreflang=id=>[...kodlar.filter(k=>!id||var_(k,id)).map(k=>`<link rel="alternate" hreflang="${k}" href="${SITE}${yol(k,id)}">`),`<link rel="alternate" hreflang="x-default" href="${SITE}${yol("tr",id)}">`].join("");
-exports.uret=(kok,H,css,gorsel)=>{
+exports.uret=(kok,H,css,gorsel,gomme,boy)=>{
   const adres=[];
   const tur=gorsel;
   for(const d of kodlar.slice(1)){
@@ -49,7 +49,7 @@ ${L.length>3?`<div class="bolum"><span>${e(u.gundem)}</span></div><div class="iz
       const [bas,oz,...p]=C[h.id][d],g=gorsel(h);
       const ks=[h.kaynak,h.kaynak2].filter(Boolean).map(k=>`<a href="${e(k.url)}" target="_blank" rel="noopener"><bdi>${e(k.ad)}</bdi></a>`).join(" · ");
       const ld=JSON.stringify({"@context":"https://schema.org","@type":"NewsArticle",inLanguage:d,headline:bas,description:oz,image:[g],datePublished:h.tarih,author:{"@type":"Organization",name:"Real Bros"},publisher:{"@type":"Organization",name:"Real Bros Journal"},mainEntityOfPage:SITE+yol(d,h.id)});
-      fs.writeFileSync(path.join(klasor,h.id+".html"),sayfa(h.id,`${bas} | Real Bros Journal`,oz,g,`<article class="makale">${etiket(h)}<h1>${e(bas)}</h1><div class="ozet">${e(oz)}</div>${meta(h)}<img class="kapakImg" src="${e(g)}" alt=""><div class="govde">${p.map(x=>`<p>${e(x)}</p>`).join("")}</div>${ks?`<div class="kutu">${e(u.kaynak)}: ${ks}</div>`:""}<div class="butonlar"><a class="btn k" href="https://www.youtube.com/@REALBROS07?sub_confirmation=1">${e(u.abone)}</a><a class="btn" href="/${d}/">${e(u.tum)}</a></div></article>`,`<script type="application/ld+json">${ld}</script>`));
+      fs.writeFileSync(path.join(klasor,h.id+".html"),sayfa(h.id,`${bas} | Real Bros Journal`,oz,g,`<article class="makale">${etiket(h)}<h1>${e(bas)}</h1><div class="ozet">${e(oz)}</div>${meta(h)}<img class="kapakImg" src="${e(g)}" alt=""><div class="govde">${p.map((x,i)=>`<p>${e(x)}</p>${i===0?gomme(h.gomme,false).replace("&lang=tr","&lang="+d):""}`).join("")}</div>${ks?`<div class="kutu">${e(u.kaynak)}: ${ks}</div>`:""}<div class="butonlar"><a class="btn k" href="https://www.youtube.com/@REALBROS07?sub_confirmation=1">${e(u.abone)}</a><a class="btn" href="/${d}/">${e(u.tum)}</a></div></article>`,`<script type="application/ld+json">${ld}</script>${h.gomme?`<script>${boy}</script>`:""}`));
       adres.push([yol(d,h.id),h.tarih]);
     }
   }

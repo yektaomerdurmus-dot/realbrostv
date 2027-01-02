@@ -13,10 +13,10 @@ const ay=["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos",
 const tr=d=>{const[y,m,g]=d.split("-");return `${+g} ${ay[m-1]} ${y}`};
 const yt=u=>(String(u||"").match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/)||[])[1];
 const gorsel=h=>h.gorsel?h.gorsel:(yt(h.video)?`https://i.ytimg.com/vi/${yt(h.video)}/maxresdefault.jpg`:`${SITE}/img/k_${h.id}.jpg`);
-function gomme(l){return (l||[]).map(u=>{const y=(String(u).match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/)||[])[1],x=(String(u).match(/(?:x|twitter)\.com\/\w+\/status\/(\d+)/)||[])[1],g=(String(u).match(/instagram\.com\/(?:p|reel)\/([\w-]+)/)||[])[1];
+function gomme(l,tr=true){return (l||[]).map(u=>{const y=(String(u).match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/)||[])[1],x=(String(u).match(/(?:x|twitter)\.com\/\w+\/status\/(\d+)/)||[])[1],g=(String(u).match(/instagram\.com\/(?:p|reel)\/([\w-]+)/)||[])[1];
   if(y)return `<iframe class="video" src="https://www.youtube.com/embed/${y}" allowfullscreen loading="lazy" title="Video"></iframe>`;
   if(!x&&!g)return "";
-  return `<div class="gomX"><iframe ${x?`data-x="${x}" `:""}src="${x?`https://platform.twitter.com/embed/Tweet.html?id=${x}&lang=tr&dnt=true`:`https://www.instagram.com/p/${g}/embed/`}" allowfullscreen loading="lazy" title="${x?"X paylaşımı":"Instagram paylaşımı"}"></iframe><a href="${u}" target="_blank" rel="noopener">Videoyu ${x?"X":"Instagram"}'${x?"te":"da"} aç ›</a></div>`}).join("")}
+  return `<div class="gomX"><iframe ${x?`data-x="${x}" `:""}src="${x?`https://platform.twitter.com/embed/Tweet.html?id=${x}&lang=tr&dnt=true`:`https://www.instagram.com/p/${g}/embed/`}" allowfullscreen loading="lazy" title="${x?"X paylaşımı":"Instagram paylaşımı"}"></iframe><a href="${u}" target="_blank" rel="noopener">${tr?`Videoyu ${x?"X'te":"Instagram'da"} aç`:`▶ ${x?"X":"Instagram"}`} ›</a></div>`}).join("")}
 const boy=`addEventListener("message",m=>{if(m.origin!=="https://platform.twitter.com")return;const t=m.data&&m.data["twttr.embed"];if(!t||t.method!=="twttr.private.resize")return;const b=t.params&&t.params[0]&&t.params[0].height;if(b>0)document.querySelectorAll(".gomX iframe[data-x]").forEach(f=>{if(f.contentWindow===m.source)f.style.height=b+"px"})});`;
 fs.mkdirSync(path.join(kok,"haber"),{recursive:true});
 for(const h of H){
@@ -54,7 +54,7 @@ ${h.gomme?`<script>${boy}</script>`:""}<script src="/uygulama.js?v=2415"></scrip
 </body></html>`;
   fs.writeFileSync(path.join(kok,"haber",h.id+".html"),html);
 }
-const dilAdres=dil.uret(kok,H,css,gorsel);
+const dilAdres=dil.uret(kok,H,css,gorsel,gomme,boy);
 const bugun=new Date().toISOString().slice(0,10);
 const sm=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>${SITE}/</loc><lastmod>${bugun}</lastmod><changefreq>daily</changefreq></url>\n<url><loc>${SITE}/kanal.html</loc></url>\n<url><loc>${SITE}/gizlilik.html</loc></url>\n`+H.map(h=>`<url><loc>${SITE}/haber/${h.id}.html</loc><lastmod>${h.tarih}</lastmod></url>`).join("\n")+"\n"+dilAdres.map(([y,t])=>`<url><loc>${SITE}${y}</loc>${t?`<lastmod>${t}</lastmod>`:""}</url>`).join("\n")+"\n</urlset>\n";
 fs.writeFileSync(path.join(kok,"sitemap.xml"),sm);
