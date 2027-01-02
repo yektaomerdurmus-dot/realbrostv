@@ -169,6 +169,34 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "kose-jj-gabriel-ariel-ortega-benzetmesi-real-madrid",
+    "gorsel": "",
+    "kategori": "KÖŞE YAZISI",
+    "tarih": "2027-01-02",
+    "baslik": "Real Bros köşesi: J.J. Gabriel'i izledik, aklımıza Ariel Ortega geldi",
+    "ozet": "Real Madrid'in 16 yaşındaki yeni transferi topla oynayışıyla eski Fenerbahçeli Ariel Ortega'yı andırıyor. Yetenek tamam, şimdi sabır zamanı.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, J.J. Gabriel'i Real Bros olarak izledik. Yalan yok, maşallah çok iyi! Seyrederken aklımıza hemen biri geldi: Ariel Ortega.",
+      "Arkadan baktığınızda boyu, fiziği, ayak oynatışı aynı onu andırıyor. Aralardan geçişi, topu döndürüşü, sonra tekrar dışarı çıkarışı da öyle. Stil olarak Ortega'yı hatırlayan herkes ne dediğimizi anlar.",
+      "Ortega 2002'de Fenerbahçe'ye büyük umutlarla gelmişti, bonservisi 7,5 milyon dolardı. Ligde 14 maçta 5 gol attı. Sonra 2003 başında milli takımdan dönmedi, iş FIFA'ya gitti. 11 milyon dolar tazminat ve yıl sonuna kadar men cezası aldı. Futbola 2004'te Newell's ile döndü ama o büyük kariyer yara aldı.",
+      "Gabriel'in önünde ise tertemiz bir yol var. Kulüp onu altyapıya aldı. İspanyol futbol basınına göre A takım antrenmanlarına da düzenli çıkması planlanıyor.",
+      "Real Bros notu: Yetenek kapıyı açar, içeride tutan akıldır, sabırdır. Gabriel acele etmesin, iyi insanlarla çalışsın. Ortega'nın ayağı onda olsun, kaderi olmasın! Ortega'yı izleyen dostlar, siz de benzettiniz mi?"
+    ],
+    "kaynak": {
+      "ad": "Get Spanish Football News",
+      "url": "https://getfootballnewsspain.com/real-madrids-first-team-plans-for-jj-gabriel-revealed/"
+    },
+    "kaynak2": {
+      "ad": "Wikipedia (Ortega)",
+      "url": "https://en.wikipedia.org/wiki/Ariel_Ortega"
+    },
+    "gomme": [
+      "https://www.instagram.com/p/DhnufifIfCe/"
+    ],
+    "video": ""
+  },
+  {
     "id": "richarlison-trabzonspor-ilk-antrenman-gol-transfer",
     "gorsel": "",
     "kategori": "DÜNYA FUTBOLU",
