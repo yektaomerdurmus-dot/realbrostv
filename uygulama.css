@@ -58,3 +58,5 @@
 .kart:nth-child(3n+2){--k:#2F4BB8}.kart:nth-child(3n){--k:#E30A17}
 .meta{color:#0B7285!important;font-size:13px;font-weight:700}
 @media(max-width:560px){.kart{border-bottom:0;border-inline-start:6px solid var(--k,#14A6B8)}.kart h3{font-size:21px}}
+
+.dilOner{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;background:#0E8296;padding:10px 16px}.dilOner a{background:#fff;color:#0B1438;font-weight:800;padding:10px 16px;border-radius:6px;text-decoration:none}.dilOner button{background:none;border:1px solid #fff;color:#fff;font:inherit;font-weight:600;padding:9px 14px;border-radius:6px;cursor:pointer}

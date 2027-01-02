@@ -10,6 +10,11 @@ const aktif=()=>{const p=location.pathname.replace(/index\.html$/,""),h=decodeUR
   n.querySelectorAll("a").forEach(a=>{const g=decodeURI(a.getAttribute("href"));a.classList.toggle("aktif",dy?g===p+location.hash:p==="/"?g==="/"+h:g===p)})};
 addEventListener("hashchange",aktif);aktif();
 const da=document.querySelector(".dilBar .aktif");if(da){const k=da.parentElement;k.scrollLeft+=da.getBoundingClientRect().left-k.getBoundingClientRect().left-(k.clientWidth-da.offsetWidth)/2}
+// Türkçe sayfada, telefonu başka dilde olan ziyaretçiye kendi dilini önerir. Zorlamaz; yurt dışındaki Türkler Türkçede kalabilsin.
+const OD={en:"Read in English",es:"Leer en español",ar:"اقرأ بالعربية",de:"Auf Deutsch lesen",ru:"Читать по-русски",nl:"Lees in het Nederlands",fr:"Lire en français",pt:"Ler em português",it:"Leggi in italiano"};
+const tl=(navigator.languages||[navigator.language||""]).map(x=>x.slice(0,2).toLowerCase()).find(x=>x==="tr"||OD[x]);
+if(dk==="tr"&&tl&&tl!=="tr"&&!sakla("rb-dil")){const l=document.querySelector(`.dilBar a[hreflang="${tl}"]`);if(l){const o=document.createElement("div");o.className="dilOner";
+  const g=document.createElement("a");g.href=l.getAttribute("href");g.lang=tl;g.dir="auto";g.textContent=OD[tl]+" ›";const t=document.createElement("button");t.textContent="Türkçe devam et";t.onclick=()=>{sakla("rb-dil","tr");o.remove()};o.append(g,t);document.querySelector(".dilBar").after(o)}}
 if("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(()=>{});
 const kurulu=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
 const ios=/iPhone|iPad|iPod/.test(navigator.userAgent);
