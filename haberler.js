@@ -58,6 +58,32 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "kose-kenan-yildiz-psg-arsenal-luis-enrique-dogru-secim",
+    "gorsel": "",
+    "kategori": "KÖŞE YAZISI",
+    "tarih": "2027-01-02",
+    "baslik": "Real Bros köşesi: Kenan Yıldız, bekleme! PSG de Arsenal de doğru adres",
+    "ozet": "Fransız basınına göre Kenan Yıldız'ın gönlü PSG'de, Luis Enrique'yle de konuşmuş. Real Bros'un görüşü net: Juventus'tan bir an önce ayrıl, önüne bak.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Kenan Yıldız için PSG ile Arsenal'in baskısı artıyor. Fransız Foot Mercato'nun iddiasına göre Kenan, Luis Enrique'yle konuştu bile. Gönlü PSG'de, Arsenal'i düşünmüyor. Juventus ise 100 milyon eurodan fazla istiyor. Ortada imza yok, bunu da söyleyelim.",
+      "Real Bros olarak baktığımız zaman iki takım da çok güçlü. Lig olarak La Liga'dan sonra İngiltere çok kuvvetli, orası gelişmene katkı sağlar. Kendini sürekli aktif, tempolu bir ligde tutmak istiyorsan doğru adres Arsenal.",
+      "Ama işin bir de perdenin diğer tarafı var: Luis Enrique. Bir futbolcunun çalışmak isteyeceği en önemli hocalardan biri. PSG yıllarca Şampiyonlar Ligi'ni kazanamadı. Mbappé gittikten sonra Luis Enrique güzel bir takım kurdu ve kupayı üst üste iki kez aldı.",
+      "Oyuncularına değer katan bir hoca bu. Kişisel becerilerini ortaya çıkartıyor, maçta da kullanıyor. Yani \"sadece PSG\" iddiası doğruysa Kenan, sen doğru seçimi zaten yapmışsın.",
+      "Belki bu laf Juventus'tan kurtulma lafıdır, onu bilemeyiz. Ama bize göre de bir an önce ayrıl. İtalya Ligi eskisi kadar güçlü değil. Juventus bu sezon Şampiyonlar Ligi'nde de yok. Orada sakatlıklardan bir türlü kurtulamadın.",
+      "Real Bros notu: Gençlik geri gelmez Kenan! Oynayamadığın, sakat geçirdiğin her gün aleyhine işler. Şampiyonlar Ligi'nde oynayacağın, kupa kaldıracağın bir yere git. Nereye gidersen git arkandayız. Siz olsanız PSG mi derdiniz, Arsenal mi?"
+    ],
+    "kaynak": {
+      "ad": "Get French Football News (Foot Mercato'dan)",
+      "url": "https://www.getfootballnewsfrance.com/2027/psg-target-kenan-yildiz-rejects-arsenal-move/"
+    },
+    "kaynak2": {
+      "ad": "LiveScore",
+      "url": "https://www.livescore.com/en/news/football/serie-a/kenan-yildiz-reportedly-turns-down-arsenal-as-juventus-star-sets-sights-on-psg-move-after-talks-with-luis-enrique-goal/"
+    },
+    "video": ""
+  },
+  {
     "id": "alperen-sengun-once-aynaya-bakmaliyiz-dallas-houston-114-104",
     "gorsel": "",
     "kategori": "NBA",
@@ -78,6 +104,35 @@ window.HABERLER = [
     "kaynak2": {
       "ad": "Yahoo Sports",
       "url": "https://sports.yahoo.com/nba/articles/rockets-lose-fourth-row-another-050230160.html"
+    },
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "video": ""
+  },
+  {
+    "id": "kose-alperen-sengun-takimi-tutuyor-houston-dagildi-sutor-yok",
+    "gorsel": "",
+    "kategori": "KÖŞE YAZISI",
+    "tarih": "2027-01-02",
+    "baslik": "Real Bros köşesi: Alperen Şengün takımı tutmaya çalışıyor, Houston dağılmış",
+    "ozet": "Dallas maçını canlı izledik. Houston'ın en büyük eksiği şutör, en büyük derdi de ferdilik. Alperen takımı bir arada tutmaya çalışıyor ama tek başına olmuyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Houston - Dallas maçını yine canlı izledik. Skor 104-114, üst üste dördüncü yenilgi. Açık konuşalım: biz artık kopmuş, dağılmış bir takım seyrediyoruz.",
+      "En büyük eksiklik şutör. Sayı üreten, üçlük atabilecek oyuncu az. Dallas maçında bunu rakam da söylüyor: Houston 37 üçlük denedi, sadece 11'i girdi. Yedeklerden 29 sayı geldi, Dallas'ın yedeklerinden 60.",
+      "İkinci sorun ferdilik. Oyuncular birbirinin açığını kapatamıyor, herkes kendi oyununu oynuyor. Basketbol böyle kazanılmaz.",
+      "Alperen Şengün ise takımı bir arada tutmaya çalışıyor. 21 sayıyla yine en skorer oydu. Maçtan sonra da \"önce aynaya bakmamız gerekiyor\" dedi. Ama bir oyuncu tek başına bir takımı taşıyamaz.",
+      "Real Bros notu: Bunlar maçı izleyen Real Bros'un kendi yorumudur. Houston'a şutör lazım, ondan da önce takım olmak lazım. Alperen elinden geleni yapıyor, sıra diğerlerinde. Sizce Houston'ın ilk çözmesi gereken sorun hangisi: şutör mü, birlik mi?"
+    ],
+    "kaynak": {
+      "ad": "ESPN (maç)",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910239"
+    },
+    "kaynak2": {
+      "ad": "Eurohoops (Alperen'in sözleri)",
+      "url": "https://www.eurohoops.net/tr/nba-news-tr/2058284/alperen-sengun-sahada-soylenmeyi-birakip-aynaya-bakmaliyiz/"
     },
     "buton": {
       "ad": "Alperen'e oy ver",
