@@ -1,0 +1,10 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>RB Analytics ekran</title>
+<style>@font-face{font-family:"RB Montserrat";src:url(montserrat.woff2) format("woff2");font-weight:100 900}html,body{margin:0;height:100%;background:#04122e;overflow:hidden}#e{width:100vw;height:100vh}</style></head><body><div id="e"></div>
+<script src="cizim.js?v=1"></script><script>
+const q=new URLSearchParams(location.search);let son="";
+function bak(){let d=null;try{d=JSON.parse(localStorage.getItem(RB.ANAHTAR))}catch(e){}
+ if(!d)d=RB.bos();
+ const b=["dikey","yatay","kare"].includes(q.get("boyut"))?q.get("boyut"):"kare",m=b+JSON.stringify(d);if(m!==son){son=m;document.getElementById("e").innerHTML=RB.ciz(d,b)}}
+try{const k=new BroadcastChannel(RB.ANAHTAR);k.onmessage=e=>{if(e.data&&e.data.biz){try{localStorage.setItem(RB.ANAHTAR,JSON.stringify(e.data))}catch(x){}bak()}};k.postMessage("ver")}catch(e){}
+addEventListener("storage",bak);setInterval(bak,700);bak();
+</script></body></html>

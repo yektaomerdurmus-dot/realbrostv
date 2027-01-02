@@ -1,0 +1,47 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>RB Analytics panel</title>
+<style>
+@font-face{font-family:"RB Montserrat";src:url(montserrat.woff2) format("woff2");font-weight:100 900}
+*{box-sizing:border-box}body{margin:0;background:#04122e;color:#fff;font:600 16px/1.35 "RB Montserrat",sans-serif;padding:14px 16px 40px}
+main{max-width:1200px;margin:auto;display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}@media(min-width:900px){main{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+h1{font-size:24px;font-weight:900;margin:0 0 12px}h2{font-size:17px;font-weight:800;margin:0 0 8px;color:#19d3d6}section{margin-bottom:20px}
+button,input,select{font:inherit;color:#fff;background:#123a8c;border:2px solid transparent;border-radius:8px;padding:10px 12px;min-height:44px}button{cursor:pointer}button:disabled{opacity:.45}input,select{background:#0a2260;border-color:#2b4f9e;width:100%}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #fff;outline-offset:1px}
+.s{display:flex;flex-wrap:wrap;gap:8px}.s button.a{background:#19d3d6;color:#04122e}.s button.k{background:#8e1421}.s button.k.a{background:#e3263a;color:#fff}
+#saha{display:block;width:100%;aspect-ratio:1040/674;touch-action:manipulation;cursor:crosshair}.iki{display:grid;grid-template-columns:1fr 1fr;gap:8px}.kad{display:grid;grid-template-columns:52px minmax(0,1fr) 62px;gap:6px;margin-bottom:6px}
+#on{aspect-ratio:1;max-width:520px}p{margin:6px 0;color:#cfe0ff}label{display:block;color:#cfe0ff}#son{min-height:22px;color:#fff}details summary{cursor:pointer;padding:10px 0;font-weight:800}
+</style></head><body><h1>RB Analytics panel</h1><main><div>
+<section><h2>Ekranda ne görünsün?</h2><div class="s" id="ek"></div></section>
+<section><h2>1. Oyuncu ve yarı</h2><div class="iki"><select id="sec" aria-label="Oyuncu"></select><div class="s" id="ya"></div></div></section>
+<section><h2>2. Ne yaptı?</h2><div class="s" id="ey"></div></section>
+<section><h2>3. Nerede yaptı? Sahaya bas</h2><div id="saha"></div><p id="son" role="status"></p><div class="s"><button id="geri">Son kaydı geri al</button><button id="ters"></button></div><p id="yon"></p></section>
+</div><div>
+<section><h2>Yayında görünen</h2><div id="on"></div></section>
+<section><h2>Maç</h2><div class="iki"><label>Bizim takım<input id="bizAd"></label><label>Rakip<input id="rakipAd"></label><label>Bizim topa sahip olma, %<input id="top" type="number" min="0" max="100" inputmode="numeric"></label><label>Sonuç cümlesi<input id="not" maxlength="34"></label></div></section>
+<section><h2>RB puanı</h2><label>Kaç dakika oynadı?<input id="dk" type="number" min="1" max="130" inputmode="numeric"></label><p id="on2"></p><div class="s"><button id="ver">Bu puanı ver</button><button id="al">Puanı kaldır</button></div></section>
+<details><summary>İlk 11'i ve puanları yaz</summary><div class="iki"><div id="kb"></div><div id="kr"></div></div></details>
+<section><h2>Başlangıç</h2><div class="s"><button id="yeni">Yeni maç</button><button id="orn">Örnek göster</button></div><p id="uy"></p></section>
+</div></main>
+<script src="cizim.js?v=1"></script><script>
+const $=i=>document.getElementById(i),EK=[["logo","Sadece logo"],["kadro","İlk 11"],["rakip","Rakip 11"],["top","Topa sahip olma"],["isi","Isı haritası"],["yari","İlk yarı"],["dosya","Oyuncu dosyası"],["etki","Takıma etkisi"]];
+let d,ey="dok";try{d=JSON.parse(localStorage.getItem(RB.ANAHTAR))}catch(e){}d=d||RB.bos();
+let kanal=null;try{kanal=new BroadcastChannel(RB.ANAHTAR);kanal.onmessage=e=>{if(e.data==="ver")kanal.postMessage(d)}}catch(e){}
+const yaz=()=>{if(kanal)kanal.postMessage(d);try{localStorage.setItem(RB.ANAHTAR,JSON.stringify(d))}catch(e){$("uy").textContent="Kayıt yapılamadı, tarayıcı izin vermiyor."}};
+const dug=(k,l,sec,f,kir)=>{k.replaceChildren(...l.map(([a,m,iyi])=>{const b=document.createElement("button");b.textContent=m;b.className=(a===sec?"a ":"")+(kir&&!iyi?"k":"");b.setAttribute("aria-pressed",a===sec);b.onclick=()=>f(a);return b}))};
+function goster(){yaz();dug($("ek"),EK,d.ekran,a=>{d.ekran=a;goster()});dug($("ya"),[[1,"1. yarı"],[2,"2. yarı"]],d.yari,a=>{d.yari=a;goster()});dug($("ey"),RB.EYLEM,ey,a=>{ey=a;goster()},1);
+ $("sec").replaceChildren(...d.biz.map((p,i)=>new Option((p.no||"")+" "+p.ad,i,false,i===d.sec)));
+ const kendi=RB.ciz({...d,ekran:"isi"},"kare").replace('viewBox="0 0 1080 1080"','viewBox="20 285 1040 674"');$("saha").innerHTML=kendi;$("saha").style.transform=d.ters?"rotate(180deg)":"";
+ $("on").innerHTML=RB.ciz(d,"kare");{const o=RB.oner(d,d.sec),p=d.biz[d.sec];$("on2").textContent=p.ad+": "+(o?"formülün önerisi "+o:d.sec?"daha kayıt yok":"kaleci için formül yok")+". Yayındaki puanı: "+(p.puan||"yok")+". Kendin vermek istersen aşağıdaki listeye yaz.";$("ver").disabled=!o;if(document.activeElement!==$("dk"))$("dk").value=p.dk||90}
+ $("ters").textContent="Yönü çevir";$("yon").textContent="Takımımız televizyonda "+(d.ters?"sola":"sağa")+" hücum ediyorsa doğru. Değilse yönü çevir.";}
+// iki çizim aynı sayfada: kimlikler çakışmasın
+const eski=RB.ciz;let cz=0;RB.ciz=(a,b)=>{const o="p"+(cz++%2)+"_";return eski(a,b).replace(/id="/g,'id="'+o).replace(/url\(#/g,"url(#"+o).replace(/href="#/g,'href="#'+o)};
+$("saha").onclick=e=>{if(d.ornek){$("son").textContent="Önce Yeni maç'a bas. Şu an örnek açık.";return}const r=$("saha").getBoundingClientRect();let x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;if(d.ters){x=1-x;y=1-y}
+ d.olay.push({o:d.sec,e:ey,h:d.yari,x:+x.toFixed(3),y:+y.toFixed(3)});const m=RB.EYLEM.find(a=>a[0]===ey)[1];goster();$("son").textContent=d.biz[d.sec].ad+": "+m+". Toplam "+RB.say(d.olay.filter(a=>a.o===d.sec)).dok+" dokunuş."};
+$("geri").onclick=()=>{if(d.ornek)return;const a=d.olay.pop();goster();$("son").textContent=a?"Son kayıt silindi.":"Silinecek kayıt yok."};
+$("ters").onclick=()=>{d.ters=!d.ters;goster()};$("sec").onchange=e=>{d.sec=+e.target.value;goster()};
+function alan(){["bizAd","rakipAd","top","not"].forEach(k=>{$(k).value=d[k]||"";$(k).oninput=e=>{d[k]=k==="top"?+e.target.value:e.target.value;goster()}});
+ [["kb","biz"],["kr","rakip"]].forEach(([k,t])=>$(k).replaceChildren(...d[t].map((p,i)=>{const s=document.createElement("div");s.className="kad";["no","ad","puan"].forEach(a=>{const n=document.createElement("input");n.value=p[a]||"";if(a==="puan"){n.placeholder="Puan";n.inputMode="decimal"}n.style.padding="10px 8px";n.setAttribute("aria-label",(t==="biz"?"Bizim ":"Rakip ")+(i+1)+({no:" numara",ad:" isim",puan:" puan"})[a]);n.oninput=e=>{p[a]=e.target.value;goster()};s.append(n)});return s})))}
+$("dk").oninput=e=>{d.biz[d.sec].dk=+e.target.value||90;goster()};
+$("ver").onclick=()=>{d.biz[d.sec].puan=RB.oner(d,d.sec);alan();goster()};$("al").onclick=()=>{delete d.biz[d.sec].puan;alan();goster()};
+let sor=0;const sil=(f,b)=>{if(d.olay.length&&!d.ornek&&Date.now()-sor>4000){sor=Date.now();$("uy").textContent="Bu maçın kayıtları silinecek. Eminsen bir daha bas.";return}sor=0;d=f();ey="dok";$("uy").textContent="";$("son").textContent="";alan();goster()};
+$("yeni").onclick=()=>sil(RB.bos);$("orn").onclick=()=>sil(RB.ornek);alan();goster();
+</script></body></html>
