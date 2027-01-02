@@ -6,6 +6,58 @@
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
+    "id": "arda-guler-getafe-muhtemel-11-sag-kanat-real-madrid",
+    "gorsel": "",
+    "kategori": "ARDA GÜLER",
+    "iddia": true,
+    "tarih": "2027-01-02",
+    "baslik": "Yarın Getafe var: Arda Güler'in ilk 11'de, sağda başlaması bekleniyor",
+    "ozet": "İspanyol FútbolFantasy'nin muhtemel 11'inde Arda Güler sağ kanatta, Bellingham ortada, Mbappé önde. Real Madrid'de beş sakat var, son kararı Mourinho verecek.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, tatil bitti, yarın maç var! Real Madrid pazar günü Bernabéu'da Getafe'yi ağırlıyor. Türkiye saatiyle 18:15, İsviçre saatiyle 16:15.",
+      "İspanyol FútbolFantasy sitesinin muhtemel 11'inde Arda Güler var. Yeri sağ kanat. Bellingham forvet arkasında, Mbappé en önde. Sol kanat için Diomande ile Vinícius yarışıyor.",
+      "Arda ligdeki son üç maçta 1 gol attı, 2 asist yaptı. Yani tatile formda girmişti.",
+      "Eksikler çok: Courtois, Endrick, Huijsen, Alexander-Arnold ve Asencio cuma günü takımla çalışmadı. Kalede Lunin bekleniyor. Rodrygo antrenmanda ama doktordan son onayı bekliyor.",
+      "Real Bros notu: Bu bir tahmin, son sözü Mourinho söyler. Biz Arda'yı en çok ortada, Mbappé'nin arkasında seviyoruz. Ama sağda da olsa sahada olsun, topu ona verin yeter! Sizce yarın Arda nerede oynamalı?"
+    ],
+    "kaynak": {
+      "ad": "FútbolFantasy (muhtemel 11)",
+      "url": "https://www.futbolfantasy.com/laliga/noticias/158674-posibles-alineaciones-y-previa-fantasy-del-real-madrid-getafe"
+    },
+    "kaynak2": {
+      "ad": "FútbolFantasy (sakatlar)",
+      "url": "https://www.futbolfantasy.com/laliga/noticias/159209-el-real-madrid-comienza-el-ano-con-cinco-bajas-y-pendiente-del-alta-de-rodrygo"
+    },
+    "video": ""
+  },
+  {
+    "id": "kenan-yildiz-bologna-juventus-yedek-nico-gonzalez",
+    "gorsel": "",
+    "kategori": "KENAN YILDIZ",
+    "iddia": true,
+    "tarih": "2027-01-02",
+    "baslik": "Kenan Yıldız yarın Bologna'ya karşı yedek başlayabilir, rakibi Nico González",
+    "ozet": "İtalyan TuttoMercatoWeb'in muhtemel 11'inde Kenan Yıldız yok ama kapı açık. Transfer tarafında Juventus'un 100 milyon eurodan fazla istediği yazılıyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Kenan Yıldız'ın dönüş günü yaklaştı. Juventus yarın Bologna deplasmanında. Maç Türkiye saatiyle 22:45'te, İsviçre saatiyle 20:45'te.",
+      "TuttoMercatoWeb'e göre Spalletti'nin ilk 11'inde Kenan şimdilik görünmüyor. Forvet Woltemade'nin arkasında Kolo Muani ile Nico González yazılmış. Ama aynı haber, Kenan'ın Nico González'in yerini zorlayabileceğini de söylüyor.",
+      "Kenan bu sezon sadece iki maça çıkabildi. O yüzden maça yedek başlayıp sonradan girmesi kimseyi şaşırtmasın.",
+      "Transfer dedikodusu da bitmiyor. İtalyan ilSussidiario, PSG'yi önde, Arsenal'i de yarışın içinde gösteriyor. La Gazzetta dello Sport'a dayanan habere göre Juventus 100 milyon eurodan fazla istiyor. Ortada biten bir iş yok.",
+      "Real Bros notu: Acele yok, önce sağlık. Ama bir 30 dakika alsın, farkını gösterir. Arda'nın maçı 18:15'te, Kenan'ınki 22:45'te: pazar günümüz dolu dostlar! Siz olsanız Kenan'ı ilk 11'de başlatır mıydınız?"
+    ],
+    "kaynak": {
+      "ad": "TuttoMercatoWeb",
+      "url": "https://www.tuttomercatoweb.com/probabili-formazioni/bologna-juventus-probabili-formazioni-occhio-yildiz-insidiare-nico-gonzalez-2308668"
+    },
+    "kaynak2": {
+      "ad": "ilSussidiario",
+      "url": "https://www.ilsussidiario.net/news/calciomercato-juventus-news-per-yildiz-non-ce-solo-il-psg-asta-in-vista-oggi-venerdi-1-gennaio-2027/3036576/"
+    },
+    "video": ""
+  },
+  {
     "id": "arda-guler-yeni-yil-mesaji-2027-tum-kupalar-real-madrid",
     "gorsel": "",
     "kategori": "ARDA GÜLER",
