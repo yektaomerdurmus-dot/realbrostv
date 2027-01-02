@@ -64,6 +64,86 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "kose-real-madrid-dokuntuleri-cirpip-atmali-defans-kaleci-mourinho",
+    "gorsel": "",
+    "kategori": "KÖŞE YAZISI",
+    "tarih": "2027-01-02",
+    "baslik": "Real Bros köşesi: Real Madrid üzerindeki döküntüleri çırpıp atmalı",
+    "ozet": "İleride fazla oyuncu var, arkada duvar yok. Real Madrid'e lazım olan belli: iki genç ve sert stoper, geriden oyun kuracak biri, bir de güvenilir ikinci kaleci.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Real Madrid artık bir silkelenmeli, kendine gelmeli. Üzerindeki döküntüleri çırpıp atmalı. Yıla sakatlıklarla giriyoruz, kadroda da büyük bir dengesizlik var.",
+      "Real Bros olarak şunu söylüyoruz: bu takımın ileride yeni birine ihtiyacı yok. Lazım olan iki tane genç ama sert, duvar gibi stoper. Bir de topu arkadan öne taşıyacak bir oyun kurucu.",
+      "Defansa bakın. Rüdiger yaşlandı, ferdi hataları çok, Real Madrid gibi bir takımı taşıyacak durumda değil. Asencio bir iyi bir kötü, şimdi de sakat. Militão sakatlıklardan bir türlü kurtulamıyor. Huijsen çok ferdi hata yapıyor, kırmızı karta giden hareketleri var.",
+      "Hakkını da verelim: ligde en az gol yiyen takım şu an Real Madrid, 14 gol. Ama o kalede Courtois vardı. Şimdi 3-4 hafta yok deniyor. Ya uzarsa? Şampiyonlar Ligi var. Bu yüzden güvenilir bir ikinci kaleci şart.",
+      "Mourinho ligi bir kenara bıraksa bile Şampiyonlar Ligi'ni bırakamaz. Bu sezon da büyük kupa gelmezse işler hiç hoş olmaz.",
+      "Olise'yi istiyorlar mesela. Güzel oyuncu ama alınmasının bir anlamı olmalı. Defansını sağlamadan ileriye kimi alırsan al, kontratağı yediğin zaman o golcü gelip arkayı kapatmayacak. Akıllı, planlı gitmek lazım.",
+      "Kullanılmayan oyuncularla da yollar ayrılmalı. OKDiario'nun iddiasına göre kulüp, yazın Mendy ile sözleşmeyi karşılıklı bitirmeye sıcak bakıyor. Ne kadar doğru bilmiyoruz ama bize göre doğru yol bu: oynamayan, gönüllü olarak önünü açsın.",
+      "Endrick'e de yazık oldu. Bu sezon sadece 262 dakika oynattılar, tam Milan konuşulurken ayağı kırıldı. Aylarca yok. Şimdi sakat oyuncuyu kim alacak?",
+      "Real Bros notu: Transfer olan yere değil, olmayan yere yapılır. Önce kale, sonra defans, sonra orta sahada bir beyin. İleriye Arda, Mbappé, Bellingham yeter de artar! Siz olsanız önce kimi alır, kimi gönderirdiniz?"
+    ],
+    "kaynak": {
+      "ad": "Bernabéu Digital (Mendy)",
+      "url": "https://www.bernabeudigital.com/primer-plano/real-madrid-dispuesto-pactar-rescision-contrato-mendy-verano-350137"
+    },
+    "kaynak2": {
+      "ad": "SportAragón (sakatlar ve rakamlar)",
+      "url": "https://www.sportaragon.com/futbol-aragon/lesion-courtois-cuanto-tiempo-estara-baja-que-partidos-pierde/20270101193049165184.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "courtois-sakatlik-iki-hafta-donus-lunin-kaleci-real-madrid",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "tarih": "2027-01-02",
+    "baslik": "Courtois \"iki hafta\" diyor, basın 3-4 hafta: Real Madrid'in kalesi Lunin'e kaldı",
+    "ozet": "Belçikalı kaleci en az beş maç kaçırabilir. Yeni kaleci alınacağına dair şu an bir haber yok, kulüp Lunin'le devam ediyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Courtois'nın sakatlığında süre tartışması var. AS, sağ ayak bileğinde ikinci derece burkulma ve 3-4 hafta diyor. Courtois ise sosyal medyadan \"sadece korkuttu\" deyip yaklaşık iki haftada dönmek istediğini söyledi.",
+      "Basının dediği olursa kaçıracağı maçlar: Getafe, kupada Europa, Levante, Málaga ve Şampiyonlar Ligi'nde LASK.",
+      "Peki yeni kaleci gelir mi? İspanyol basınında şu an somut bir isim görmedik. Yazılan tek plan Lunin. Onun arkasında da altyapıdan Fran Mestre var.",
+      "Real Bros notu: İşte bizim derdimiz bu. Courtois düşünce arkası boş kalıyor. Dileğimiz kendi dediği gibi iki haftada dönmesi. Ama Real Madrid gibi kulüp şansa bırakmaz, ikinci kaleciyi sağlam tutar. Sizce ocakta kaleci alınmalı mı?"
+    ],
+    "kaynak": {
+      "ad": "La Nueva Tendencia",
+      "url": "https://www.lanuevatendencia.es/2027/01/01/courtois-esguince-tobillo-real-madrid-baja/"
+    },
+    "kaynak2": {
+      "ad": "SportAragón",
+      "url": "https://www.sportaragon.com/futbol-aragon/lesion-courtois-cuanto-tiempo-estara-baja-que-partidos-pierde/20270101193049165184.html"
+    },
+    "video": ""
+  },
+  {
+    "id": "endrick-yerine-kim-abraham-mastantuono-amad-diallo-rodrygo-transfer",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2027-01-02",
+    "baslik": "Endrick'in yerine kim? Abraham, Mastantuono ve Amad Diallo konuşuluyor",
+    "ozet": "Ayağı kırılan Endrick aylarca yok, Milan transferi de askıda. İspanyol basını üç transfer ismi yazdı, Mourinho'nun elinde ise Rodrygo var.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Endrick'in sakatlığı transfer masasını karıştırdı. Sol ayağında tarak kemiği kırık, ameliyat olacak. Süre için 4 ay diyen de var, 6 ay diyen de. Onu isteyen Milan şimdi yeniden düşünüyor.",
+      "Tammy Abraham: Defensa Central'a göre Aston Villa'da az oynayan İngiliz forvet sezon sonuna kadar kiralanabilir. Mourinho onu Roma'dan tanıyor.",
+      "Franco Mastantuono: Bernabéu Digital'e göre Fiorentina'daki kiralığı yarıda kesilip geri çağrılabilir. Karar verilmiş değil.",
+      "Amad Diallo: Manchester United'ın kanat oyuncusunun Real Madrid'e önerildiği yazılıyor. Milan da onu istiyor.",
+      "Bir de evdeki çözüm var: Rodrygo dönmek üzere. Yazılanlara göre Mourinho onu yedek forvet olarak da düşünüyor.",
+      "Real Bros notu: Endrick'e geçmiş olsun, 262 dakika oynayıp böyle sakatlanmak çok acı. Ama yerine adam aramaya gerek yok, ileride oyuncu dolu. O parayı defansa ve kaleye harcayın! Sizce bu isimlerden biri gelmeli mi?"
+    ],
+    "kaynak": {
+      "ad": "Defensa Central",
+      "url": "https://defensacentral.com/actualidad/tammy-abraham-posibles-sustitutos-endrick-si-madrid-acude-mercado-lesion-brasileno_348888_102.html"
+    },
+    "kaynak2": {
+      "ad": "Bernabéu Digital",
+      "url": "https://www.bernabeudigital.com/mercado/lesion-endrick-abre-puerta-regreso-mastantuono-real-madrid-350175"
+    },
+    "video": ""
+  },
+  {
     "id": "kose-real-madrid-lunin-trent-orta-saha-mourinho-vitinha",
     "gorsel": "",
     "kategori": "KÖŞE YAZISI",
