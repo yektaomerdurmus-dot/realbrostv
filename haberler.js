@@ -43,14 +43,21 @@ window.HABERLER = [
     "yazar": "Real Bros",
     "metin": [
       "Dostlar, dün gece canlı yayınımızda bir konuyu konuştuk. Real Madrid'in sosyal medyada çalışacak, Türkçe bilen kişiler alacağı söyleniyor. Resmî bir ilanı biz görmedik, o yüzden iddia diye yazıyoruz.",
-      "İlk bakışta güzel haber: milyonlarca Türk taraftara kendi dilinde seslenmek. Ama biz bir de diğer tarafından bakıyoruz. Çeviri için artık yapay zekâ var, İspanyolcayı saniyede Türkçe yapıyor. O zaman bu kişiler ne yapacak? Türklerin yazdıklarını mı takip edecek?",
-      "Yayınımıza katılan abonelerimiz ve izleyicilerimiz aynı şeyi anlatıyor: \"Arda'yı savunan yorum yazdık, bizi engellediler.\" Bunu biz doğrulayamayız, ama bu kadar kişi söylüyorsa sormak hakkımız.",
-      "Peki insanlar ne yazıyor? \"Arda neden yedek? Böyle bir yetenek neden kenarda? Neden az kazandığı konuşuluyor da kimse açık bir şey söylemiyor? Arda'ya iyi davranın, Real Madrid Arda'yı hak etmiyor.\" Hakaret yoksa bunların hepsi taraftarın en doğal hakkı.",
-      "Real Bros notu: Eğer amaç Türk taraftarı dinlemekse helal olsun, kapımız açık. Ama amaç sesimizi kısmaksa yanlış yoldasınız. Engellemek çözüm değil, çözüm Arda'yı oynatmak! Siz de Real Madrid'in sayfasına yazdınız mı, başınıza böyle bir şey geldi mi? Yorumlarda anlatın dostlar."
+      "Bunu iyi yönde mi alalım, kötü yönde mi? İyi tarafı şu: milyonlarca Türk taraftara kendi dilinde seslenmek istiyor olabilirler. Ama Arda hakkında ne yazıldığını merak ediyorlarsa bunun için adam almaya gerek yok. Instagram'da da X'te de çeviri tuşu var, basıyorsun, kendi dilinde okuyorsun.",
+      "Kötü tarafı da şu: yoksa itirazları kontrol altına mı almak istiyorlar? Arda oyundan erken çıkıyor, bazen hiç oynamıyor, yerine giren de onun verdiği katkıyı vermiyor. Taraftar da bunu yazıyor.",
+      "Yayınımıza katılan abonelerimiz ve izleyicilerimiz aynı şeyi anlatıyor: \"Arda'yı savunan yorum yazdık, bizi engellediler.\" Bunu biz doğrulayamayız, ama bu kadar kişi söylüyorsa sormak hakkımız. Hakaret yoksa \"Arda neden yedek?\" demek taraftarın en doğal hakkı.",
+      "Bu ilk değil. 2024 başında da Arda paylaşımlarının sadece Türkiye'de göründüğü yazılmıştı. Yurt dışında yaşayan izleyicilerimiz de bize \"biz görmüyoruz\" diyordu. Şikâyetler artınca Arda'nın başka ülkelerde de daha çok paylaşıldığını gördük. Demek ki taraftarın sesi işe yarıyor!",
+      "Uyarımız Real Madrid yönetimine. İyi niyetliyseniz çeviri sistemi zaten elinizin altında. Arda'nın reklamını yapmaksa amaç, onu Türk halkı zaten fazlasıyla yapıyor. Yok, niyet susturmaksa bu Real Madrid'e yakışmaz. Sosyal medyada kaç kişiyi kapatabilirsiniz ki?",
+      "Şunu da unutmayın: Türk halkı cahil değil. İngilizce bileni var, Almanca bileni var, İspanyolca bileni var, İtalyanca bileni var. Ne yazıldığını da, ne yapıldığını da gayet iyi anlıyoruz.",
+      "Real Bros notu: Engellemek çözüm değil, çözüm Arda'yı oynatmak! Sizce niyetleri ne, Türk taraftarı dinlemek mi, susturmak mı? Siz de yazıp engellendiyseniz yorumlarda anlatın dostlar."
     ],
     "kaynak": {
       "ad": "Real Bros canlı yayını",
       "url": "https://www.youtube.com/@REALBROS07/streams"
+    },
+    "kaynak2": {
+      "ad": "Haber7 (2024, Arda paylaşımları)",
+      "url": "https://spor.haber7.com/avrupa-ligleri/haber/3383352-tum-turkiyeyi-kandirmislar-paylasimlarin-altindan-baska-bir-sey-cikti"
     },
     "video": ""
   },
