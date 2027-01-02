@@ -118,6 +118,9 @@ aside .blok{margin-bottom:18px}
 .aboneKutu{background:var(--kirmizi);color:#fff;border-radius:6px;padding:18px;text-align:center}
 .aboneKutu h4{margin:0 0 6px;font-family:'Barlow Condensed';font-size:26px;text-transform:uppercase}
 .aboneKutu a{display:inline-block;margin-top:10px;background:#fff;color:var(--kirmizi);padding:10px 16px;border-radius:6px;font-weight:800}
+.gomX{margin:10px auto 22px;max-width:550px}.gomX iframe{width:100%;height:620px;border:0;display:block}.gomX a{display:block;font-size:14px;font-weight:700;color:var(--kirmizi);padding:8px 2px}
+.kisa{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:0 0 26px}.kisa>div{min-width:0}.kisa button{display:block;width:100%;padding:0;border:0;background:#0B1438;border-radius:8px;overflow:hidden;position:relative;aspect-ratio:9/16;cursor:pointer}.kisa img{width:100%;height:100%;object-fit:cover;display:block}.kisa button:after{content:"";position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px;border-radius:50%;background:#E30A17 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Cpath d='M20 15l18 11-18 11z' fill='%23fff'/%3E%3C/svg%3E")}.kisa iframe{width:100%;aspect-ratio:9/16;border:0;border-radius:8px;display:block}.kisa b{display:block;font-size:14px;line-height:1.3;margin-top:8px}
+@media(max-width:900px){.kisa{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}.kisa>div{flex:0 0 150px;scroll-snap-align:start}}
 </style>
 </head>
 <body>
@@ -219,6 +222,12 @@ function yildizSayfa(ad){
   const nba=ad==="Alperen Şengün";
   return `<div class="wrap"><div style="margin-top:22px">${yildizlar(ad)}</div>${nba?oyBant()+nbaMaclar(3):""}<div class="bolum"><span${YAB(ad)}>${e(ad)}</span></div><div class="izgara">${l.map(kart).join("")||"Bu bölümde yakında haber olacak."}</div></div>`;
 }
+// Kendi Short'larımız: sitede oynar. Liste videolar.js'ten, en yeniler "durum" dalından kendiliğinden gelir.
+let yeniKisa=[];
+function kisalar(){const b=(window.VIDEOLAR||[]).find(b=>b.dik);if(!b)return "";const g=new Set(),l=[...yeniKisa,...b.v].filter(v=>/^[\w-]{11}$/.test(v.id)&&!g.has(v.id)&&g.add(v.id)).slice(0,6);
+  return `<section id="kisalar"><div class="bolum"><span>Real Bros Short</span><a href="kanal.html#v-${b.k}">Tümü ›</a></div><div class="kisa">${l.map(v=>`<div><button data-s="${v.id}" aria-label="${e(v.baslik)} oynat"><img src="https://i.ytimg.com/vi/${v.id}/oardefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v.id}/hqdefault.jpg'" alt="" loading="lazy"></button><b>${e(v.baslik)}</b></div>`).join("")}</div></section>`;}
+document.addEventListener("click",x=>{const b=x.target.closest&&x.target.closest("[data-s]");if(!b)return;const f=document.createElement("iframe");f.src="https://www.youtube.com/embed/"+b.dataset.s+"?autoplay=1&playsinline=1";f.allow="autoplay; encrypted-media; picture-in-picture";f.allowFullscreen=true;f.title="Real Bros Short";b.replaceWith(f)});
+fetch("https://raw.githubusercontent.com/yektaomerdurmus-dot/realbrostv/durum/durum.json").then(r=>r.ok?r.json():{}).then(d=>{yeniKisa=(d.shortlar||[]).map(v=>({id:v.id,baslik:v.baslik.replace(/\s*#[^\s#]+/g,"")}));const k=document.getElementById("kisalar");if(k&&yeniKisa.length&&!k.querySelector("iframe"))k.outerHTML=kisalar()}).catch(()=>{});
 function anasayfa(kat){
   const sirali = [...H].sort((a,b)=> b.tarih.localeCompare(a.tarih));
   if (kat){
@@ -236,6 +245,7 @@ function anasayfa(kat){
   <section class="ust3">${lead(ilk)}<div class="yanKol">${yan.map(kart).join("")}</div></section>
   ${yildizlar()}${bolumler()}
   ${oyBant()}
+  ${kisalar()}
   <div id="kurYeri"></div>
   <section class="ust3" style="padding-top:0"><div class="iki">${bolum("ARDA GÜLER", k("ARDA GÜLER"))}${bolum("NBA", k("NBA"))}${bolum("REAL MADRID", k("REAL MADRID"))}</div>
    <aside><div class="yanSticky" style="margin-top:26px">
@@ -257,6 +267,11 @@ function ytEmbed(u){
   const m = String(u||"").match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/);
   return m ? `<iframe class="video" src="https://www.youtube.com/embed/${m[1]}" allowfullscreen loading="lazy"></iframe>` : "";
 }
+function gomme(l){return (l||[]).map(u=>{const y=(String(u).match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/)||[])[1],x=(String(u).match(/(?:x|twitter)\.com\/\w+\/status\/(\d+)/)||[])[1],g=(String(u).match(/instagram\.com\/(?:p|reel)\/([\w-]+)/)||[])[1];
+  if(y)return `<iframe class="video" src="https://www.youtube.com/embed/${y}" allowfullscreen loading="lazy" title="Video"></iframe>`;
+  if(!x&&!g)return "";
+  return `<div class="gomX"><iframe ${x?`data-x="${x}" `:""}src="${x?`https://platform.twitter.com/embed/Tweet.html?id=${x}&lang=tr&dnt=true`:`https://www.instagram.com/p/${g}/embed/`}" allowfullscreen loading="lazy" title="${x?"X paylaşımı":"Instagram paylaşımı"}"></iframe><a href="${u}" target="_blank" rel="noopener">Videoyu ${x?"X":"Instagram"}'${x?"te":"da"} aç ›</a></div>`}).join("")}
+addEventListener("message",m=>{if(m.origin!=="https://platform.twitter.com")return;const t=m.data&&m.data["twttr.embed"];if(!t||t.method!=="twttr.private.resize")return;const b=t.params&&t.params[0]&&t.params[0].height;if(b>0)document.querySelectorAll(".gomX iframe[data-x]").forEach(f=>{if(f.contentWindow===m.source)f.style.height=b+"px"})});
 function makale(h){
   if (!h) return `<div class="makale"><h1>Haber bulunamadı</h1><a class="btn" href="#/">Manşete dön</a></div>`;
   document.title = h.baslik + " – Real Bros Journal";
@@ -265,7 +280,7 @@ function makale(h){
   return `<article class="makale">${etiketler(h)}<h1>${e(h.baslik)}</h1><div class="ozet">${e(h.ozet)}</div>
   <div class="meta" style="margin-top:12px">${tr(h.tarih)} · ${e(h.yazar||"Real Bros")}</div>
   ${h.video ? ytEmbed(h.video) : kapak(h)}${h.fotoKredi ? `<div class="meta" style="margin-top:-12px">${e(h.fotoKredi)}</div>` : ""}
-  <div class="govde">${(h.metin||[]).map(p=>`<p>${e(p)}</p>`).join("")}</div>${h.buton?`<p><a class="btn k" href="${e(h.buton.url)}" target="_blank" rel="noopener">${e(h.buton.ad)}</a></p>`:""}${kaynak}
+  <div class="govde">${(h.metin||[]).map((p,i)=>`<p>${e(p)}</p>${i===0?gomme(h.gomme):""}`).join("")}</div>${h.buton?`<p><a class="btn k" href="${e(h.buton.url)}" target="_blank" rel="noopener">${e(h.buton.ad)}</a></p>`:""}${kaynak}
   <div class="butonlar"><button class="btn k" onclick="paylas()">Paylaş</button><a class="btn" href="https://www.youtube.com/@REALBROS07/videos" target="_blank" rel="noopener">Videoları izle</a><a class="btn" href="#/">Manşete dön</a></div></article>`;
 }
 function paylas(){

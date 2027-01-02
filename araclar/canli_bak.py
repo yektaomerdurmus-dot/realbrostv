@@ -16,7 +16,11 @@ def canli(s):
         return {"id":v["videoId"],"baslik":v.get("title",""),"basladi":lb.get("startTimestamp","")}
 def son(kid):
     A={"a":"http://www.w3.org/2005/Atom","y":"http://www.youtube.com/xml/schemas/2015"}
-    e=ET.fromstring(ac("https://www.youtube.com/feeds/videos.xml?channel_id="+kid)).find("a:entry",A)
+    kok=ET.fromstring(ac("https://www.youtube.com/feeds/videos.xml?channel_id="+kid))
+    for x in kok.findall("a:entry",A):
+        l=x.find("a:link",A)
+        if l is not None and "/shorts/" in l.get("href",""): d["shortlar"].append({"id":x.find("y:videoId",A).text,"baslik":x.find("a:title",A).text or ""})
+    e=kok.find("a:entry",A)
     if e is None: return None
     b=e.find("a:title",A).text or ""; l=e.find("a:link",A)
     tur="short" if l is not None and "/shorts/" in l.get("href","") else "analiz" if "analiz" in b.lower() else "video"
@@ -24,7 +28,7 @@ def son(kid):
 s=ac(KANAL+"/live")
 m=re.search(r'"(?:externalId|externalChannelId|channelId)":"(UC[\w-]{22})"',s)
 if not m: sys.exit("YouTube sayfası okunamadı, durum değiştirilmedi")
-d={"canli":canli(s),"video":None}
+d={"canli":canli(s),"video":None,"shortlar":[]}
 try: d["video"]=son(m[1])
 except Exception as h: print("Video listesi okunamadı:",h)
 json.dump(d,open(sys.argv[1],"w",encoding="utf-8"),ensure_ascii=False,indent=1)

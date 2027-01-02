@@ -3,6 +3,7 @@
 // kategori: "ARDA GÜLER" | "REAL MADRID" | "KÖŞE YAZISI" | "HATIRLADINIZ MI?" | "KENAN YILDIZ" | "NBA" | "DÜNYA FUTBOLU"
 // buton: { ad, url } verilirse yazının altında kırmızı düğme çıkar (ör. oy linki).
 // gorsel: kendi fotoğraflarınız (ör. "img/stud.jpg"). Boş bırakılırsa kapak tasarımla oluşur.
+// gomme: ["link", ...] YouTube, X ya da Instagram linki; yazının içine oynatılır halde gömülür. Kapak aynı kalır.
 // iddia: true ise başlığın üstünde "İDDİA" etiketi çıkar (doğrulanmamış haber).
 window.HABERLER = [
   {
@@ -28,6 +29,190 @@ window.HABERLER = [
     "kaynak2": {
       "ad": "FútbolFantasy (sakatlar)",
       "url": "https://www.futbolfantasy.com/laliga/noticias/159209-el-real-madrid-comienza-el-ano-con-cinco-bajas-y-pendiente-del-alta-de-rodrygo"
+    },
+    "video": ""
+  },
+  {
+    "id": "kose-real-madrid-lunin-trent-orta-saha-mourinho-vitinha",
+    "gorsel": "",
+    "kategori": "KÖŞE YAZISI",
+    "tarih": "2027-01-02",
+    "baslik": "Real Bros köşesi: Mourinho, Trent'ten orta saha olmaz! Real Madrid'in ihtiyacı belli",
+    "ozet": "Yeni yıla sakatlıklarla giren bir Real Madrid var. Kalede Lunin'e güvenmiyoruz, orta sahada Trent fikrini anlamıyoruz. Çözüm Vitinha gibi bir oyuncu.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, yeni yıla sakatlıklarla boğuşan bir Real Madrid giriyor. Courtois yok, basındaki tahmin 3-4 hafta. Endrick ameliyat olacak. Kale Lunin'e kalıyor.",
+      "Biz Real Bros olarak hep söyledik: Lunin'in bazı maçlarda güzel hareketleri var ama Real Madrid'i ileriye götürecek kaleci değil. Geçen sezon Şampiyonlar Ligi'ndeki 4-3'lük Bayern maçını hatırlayın. Daha 6. dakikada kornere yanlış çıktı, golü yedik. Futbol oynamış biri o hatanın büyüklüğünü anlar.",
+      "Hakkını da verelim, 2023-24'te 31 maç oynadı. Ama ondan sonra hep Courtois'nın arkasında kaldı, bu sezon sadece iki maça çıktı. Antrenmanda oynamak başkadır, maçta oynamak başkadır. Maç eksiği çok fazla.",
+      "Gelelim orta sahaya. Mourinho, Trent Alexander-Arnold'u bu sezon iki maçta orta sahada denedi. Birkaç iyi orta yapacak diye onu oraya koymak bize göre akıl tutulması. Defansı zayıf, koşusu zayıf, ikili mücadelesi zayıf. Takımda o ortayı en iyi yapacak oyuncu zaten Arda Güler. Ondan sonra Bernardo Silva var. Defansif yönden de Camavinga ile Tchouaméni'yi geçemez.",
+      "Orta sahada o kadar çok insan var ki! Bize göre bu kadroyu baştan kurmak, her oyuncunun gerçek bir alternatifini bulmak gerekiyor. Lazım olan iki isim belli: orta sahaya top ulaştıracak biri, bir de Rodri tipinde defansif bir orta saha.",
+      "Mesela Vitinha. İspanyol basınının iddiasına göre yazın 90 milyon euroya ayrılabileceği bir madde var. PSG ise onu dokunulmaz görüyor, oyuncunun kendi ağzından da bir şey duyulmadı. Ama kapı açılırsa Vitinha'yı her takım ister.",
+      "Real Bros notu: Bunlar bizim kendi görüşümüz. Trent sağ bekte kalsın, orta saha Arda'nın etrafında kurulsun. Yarın Getafe maçında Lunin bizi utandırırsa ilk biz alkışlarız! Sizce Real Madrid'in önce neye ihtiyacı var: kaleci mi, orta saha mı?"
+    ],
+    "kaynak": {
+      "ad": "SportAragón (Courtois ve Lunin)",
+      "url": "https://www.sportaragon.com/futbol-aragon/lesion-courtois-cuanto-tiempo-estara-baja-que-partidos-pierde/20270101193049165184.html"
+    },
+    "kaynak2": {
+      "ad": "Bernabéu Digital (Vitinha)",
+      "url": "https://www.bernabeudigital.com/mercado/real-madrid-estudia-fichar-vitinha-clausula-90-millones-abre-puerta-verano-350180"
+    },
+    "gomme": [
+      "https://www.youtube.com/watch?v=7pP7gKDExag"
+    ],
+    "video": ""
+  },
+  {
+    "id": "mbappe-gol-kralligi-raphinha-7-gol-fark-laliga",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "tarih": "2027-01-02",
+    "baslik": "Mbappé gol krallığında 7 gol geride: Raphinha 24, Mbappé 17",
+    "ozet": "LaLiga'da yılı Raphinha önde kapattı. Ama Mbappé daha önce de büyük fark kapattı, yarın Getafe karşısında kovalamaca başlıyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, LaLiga gol krallığında bu kez Mbappé kovalayan taraf. Barcelonalı Raphinha 24 golde, Mbappé 17'de. Arada tam 7 gol var.",
+      "Mbappé kötü mü oynuyor? Hayır. Bütün kulvarlarda 25 maçta 25 gol attı. Sıkıntı onda değil, Raphinha bu sezon bambaşka oynuyor.",
+      "Mbappé bu işi daha önce de yaptı. Real Madrid'deki ilk sezonunda Lewandowski'nin 6 gol gerisine düşmüş, sonra farkı kapatmıştı.",
+      "Real Bros notu: 7 gol çok ama sezonun yarısı duruyor. Arda Güler pası verir, Mbappé vurur, o fark erir. Videoda Mbappé'nin iki gol attığı Deportivo maçının yorumumuz var. Sizce yakalar mı?"
+    ],
+    "kaynak": {
+      "ad": "GOAL (Yahoo)",
+      "url": "https://es-us.noticias.yahoo.com/deportes/busca-remontada-raphinha-pone-mbapp%C3%A9-090505201.html"
+    },
+    "kaynak2": {
+      "ad": "Bernabéu Digital",
+      "url": "https://www.bernabeudigital.com/noticias/mbappe-apunta-alto-2027-balon-oro-champions-real-madrid-350077"
+    },
+    "gomme": [
+      "https://www.youtube.com/watch?v=dlwOHN3A4P0"
+    ],
+    "video": ""
+  },
+  {
+    "id": "vinicius-getafe-ilk-11-donus-diomande-yarisi",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "iddia": true,
+    "tarih": "2027-01-02",
+    "baslik": "Vinícius için 2027'nin ilk sınavı: Getafe maçında ilk 11'e dönebilir",
+    "ozet": "Yılı yedek kulübesinde kapatan Vinícius'un yarın başlaması bekleniyor. Ama Diomande de kenarda durmuyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Vinícius yeni yıla bir fırsatla girebilir. AfricaSoccer'ın muhtemel 11'inde Brezilyalı yarın Getafe karşısında sol kanatta başlıyor. Önünde Mbappé var, Diomande de sahada.",
+      "İspanyol FútbolFantasy ise o kadar emin değil: sol kanat için Diomande ile Vinícius yarışıyor diyor. Yani son söz yine Mourinho'da.",
+      "El Español, Diomande'nin çıkışıyla Vinícius'un hiç beklemediği bir duruma düştüğünü yazıyor. Son maçlarda yedekti. Mourinho ise onu övmeye devam ediyor.",
+      "Real Bros notu: Vini iyi oynadığında hakkını veririz, ilk biz alkışlarız. Ama forma isimle değil oyunla alınır. Arda'nın yeri de bu yarışa kurban gitmesin! Siz yarın sol kanatta kimi başlatırdınız?"
+    ],
+    "kaynak": {
+      "ad": "AfricaSoccer",
+      "url": "https://africasoccer.com/real-madrid-v-getafe-vinicius-junior-in-line-for-a-start-as-probable-teams-revealed/"
+    },
+    "kaynak2": {
+      "ad": "El Español",
+      "url": "https://elespanol.com/deportes/futbol/20261230/real-madrid-viene-champions-falta-mourinho-volver-desbancar-barca-puzle-vinicius/1003744510744_0.html"
+    },
+    "gomme": [
+      "https://www.youtube.com/watch?v=ReJ5Bu9Diyo"
+    ],
+    "video": ""
+  },
+  {
+    "id": "bellingham-2026-27-rakamlar-9-gol-8-asist-resmi-aciklama-bekleniyor",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "tarih": "2027-01-02",
+    "baslik": "Bellingham'ın yarım sezonu: 9 gol, 8 asist. Şimdi gözler resmî açıklamada",
+    "ozet": "İngiliz yıldız LaLiga ve Şampiyonlar Ligi'nde 23 maça çıktı. 2032'ye kadar imza iddiası için kulübün açıklaması bekleniyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Bellingham yılı dolu kapattı. LaLiga'da 17 maçta 6 gol, 7 asist. Şampiyonlar Ligi'nde 6 maçta 3 gol, 1 asist. Toplam 9 gol, 8 asist ediyor.",
+      "Bu arada sözleşme işi de sonuna geldi deniyor. GOAL'ün AS'a dayandırdığı habere göre imza 2032'ye kadar atıldı, açıklama ocağın ilk günlerinde gelecek. Kulüp daha bir şey duyurmadı.",
+      "Real Bros notu: Bu rakamları yerinde oynamadan yapıyor. Biz hâlâ aynı şeyi söylüyoruz: Bellingham'ın en iyi yeri ön değil, defansif orta saha. Orayı ona verin, önü de Arda'ya bırakın. Siz olsanız Bellingham'ı nerede oynatırdınız?"
+    ],
+    "kaynak": {
+      "ad": "VAVEL (istatistik)",
+      "url": "https://www.vavel.com/mx/data/jude-bellingham/estadisticas/"
+    },
+    "kaynak2": {
+      "ad": "GOAL",
+      "url": "https://www.goal.com/en/news/bellingham-renews-real-madrid-contract-as-date-set-for-official-announcement/blt05c8380d12bab582"
+    },
+    "video": ""
+  },
+  {
+    "id": "jj-gabriel-real-madrid-resmi-transfer-manchester-united",
+    "gorsel": "",
+    "kategori": "REAL MADRID",
+    "tarih": "2027-01-02",
+    "baslik": "Resmî: J.J. Gabriel Real Madrid'de! Manchester United'la anlaşma tamam",
+    "ozet": "23 Aralık'ta \"almaya yakın\" diye yazmıştık, transfer açıklandı. 16 yaşındaki kanat oyuncusu altyapıya katılıyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, yılın ilk transferi resmen açıklandı. Real Madrid, Manchester United'la anlaştığını ve J.J. Gabriel'in altyapıya katıldığını duyurdu.",
+      "Gabriel Londra doğumlu, 16 yaşında bir kanat oyuncusu. İngiliz basını üç yıllık sözleşme yazıyor. İkinci takımda oynaması bekleniyor.",
+      "Bedeli kulüp açıklamadı. İspanyol basını 360 bin euro yetiştirme bedeli diyor. Sky News ise United'ın bunun çok üstünde para beklediğini, sonraki satıştan da pay alacağını yazdı.",
+      "İlk mesajı da güzel: \"Bu armanın ne anlama geldiğini biliyorum.\"",
+      "Real Bros notu: Hoş geldin Gabriel! Acele yok, önce altyapıda pişsin. Biz Arda'dan biliyoruz, bu kulüpte sabır şart. Sizce kaç yılda A takımda görürüz?"
+    ],
+    "kaynak": {
+      "ad": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football"
+    },
+    "kaynak2": {
+      "ad": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/soccer/articles/know-badge-means-real-madrid-121940706.html"
+    },
+    "gomme": [
+      "https://www.instagram.com/p/DhnufifIfCe/"
+    ],
+    "video": ""
+  },
+  {
+    "id": "richarlison-trabzonspor-ilk-antrenman-gol-transfer",
+    "gorsel": "",
+    "kategori": "DÜNYA FUTBOLU",
+    "tarih": "2027-01-02",
+    "baslik": "Richarlison Trabzon'da: İlk antrenmanında golünü attı",
+    "ozet": "Trabzonspor'un 8 milyon euroluk transferi şehre indi, taraftar havalimanında karşıladı. Gözler 5 Ocak'taki Fenerbahçe maçında.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, ocak transferinin bizim taraftaki en büyük ismi işe başladı. Richarlison Trabzon'a geldi, taraftar onu havalimanında karşıladı.",
+      "İlk antrenmanında da golünü attı. Kulüp bu golü \"Richy Mode: ON\" notuyla paylaştı.",
+      "Brezilyalı forvet Tottenham'dan 8 milyon euroya geldi. Trabzonspor transferi 24 Aralık'ta açıklamıştı.",
+      "5 Ocak'ta İzmir'de Süper Kupa yarı finali var, rakip Fenerbahçe. Oynayıp oynamayacağı daha belli değil.",
+      "Real Bros notu: Süper Lig'e böyle isimler gelsin, seyir zevki artsın. Sizce ilk golünü Fenerbahçe'ye mi atar?"
+    ],
+    "kaynak": {
+      "ad": "Haber61",
+      "url": "https://haber61.net/trabzonspor/trabzonspor-da-richarlison-ruzg-ri-ilk-antrenmaninda-golunu-atti/654603"
+    },
+    "kaynak2": {
+      "ad": "beIN SPORTS",
+      "url": "https://beinsports.com.tr/haber/trabzonspordan-richarlison-icin-resmi-aciklama"
+    },
+    "video": ""
+  },
+  {
+    "id": "ocak-transfer-turu-garnacho-roma-quansah-ngumoha-chiesa",
+    "gorsel": "",
+    "kategori": "DÜNYA FUTBOLU",
+    "iddia": true,
+    "tarih": "2027-01-02",
+    "baslik": "Ocak transfer turu: Garnacho Roma'ya mı, Ngumoha Bayern'e mi?",
+    "ozet": "Transfer penceresi açıldı, dedikodular başladı. Günün öne çıkan iddialarını tek sayfada topladık.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, transfer dönemi açıldı. Günün iddiaları burada, hepsi basından, resmî olan yok.",
+      "Garnacho: Aston Villa'da kiralık oynuyor, Roma görüşmeleri olumlu gidiyormuş. Türkiye'den ve Suudi Arabistan'dan da ilgi var deniyor.",
+      "Ngumoha: Alman basınına göre Bayern, Liverpool'un gencini istiyor. Liverpool ise \"görüşme yok\" diyor.",
+      "Quansah: Manchester United sordu, Leverkusen ocakta satmam dedi.",
+      "Lloyd Kelly: Juventus, 40 milyon euroluk maddenin altına da razıymış. Chiesa da Liverpool'dan ayrılmak istiyor.",
+      "Real Bros notu: Ocakta çok konuşulur, az imza atılır. Resmîleşen olursa buraya yazarız. Sizce Türkiye'den biri Garnacho'yu kapar mı?"
+    ],
+    "kaynak": {
+      "ad": "FootballTransfers",
+      "url": "https://footballtransfers.com/en/transfer-news/uk-premier-league/2027/01/transfer-rumours-2-january-arsenal-chelsea-man-utd-jarell-quansah-lloyd-kelly-rio-ngumoha"
     },
     "video": ""
   },
@@ -109,6 +294,9 @@ window.HABERLER = [
       "ad": "Alperen'e oy ver",
       "url": "https://vote.nba.com/"
     },
+    "gomme": [
+      "https://x.com/SpaceCityHN/status/2139229742570357008"
+    ],
     "video": ""
   },
   {
@@ -124,6 +312,7 @@ window.HABERLER = [
       "En büyük eksiklik şutör. Sayı üreten, üçlük atabilecek oyuncu az. Dallas maçında bunu rakam da söylüyor: Houston 37 üçlük denedi, sadece 11'i girdi. Yedeklerden 29 sayı geldi, Dallas'ın yedeklerinden 60.",
       "İkinci sorun ferdilik. Oyuncular birbirinin açığını kapatamıyor, herkes kendi oyununu oynuyor. Basketbol böyle kazanılmaz.",
       "Alperen Şengün ise takımı bir arada tutmaya çalışıyor. 21 sayıyla yine en skorer oydu. Maçtan sonra da \"önce aynaya bakmamız gerekiyor\" dedi. Ama bir oyuncu tek başına bir takımı taşıyamaz.",
+      "Koç Ime Udoka da maçtan önce Alperen'i övdü. Özgüveninin ve şutunun çok geliştiğini, rakiplerin önlem listesinde en başta onun olduğunu söyledi. Madem öyle, takım da ona göre oynasın!",
       "Real Bros notu: Bunlar maçı izleyen Real Bros'un kendi yorumudur. Houston'a şutör lazım, ondan da önce takım olmak lazım. Alperen elinden geleni yapıyor, sıra diğerlerinde. Sizce Houston'ın ilk çözmesi gereken sorun hangisi: şutör mü, birlik mi?"
     ],
     "kaynak": {
@@ -138,6 +327,9 @@ window.HABERLER = [
       "ad": "Alperen'e oy ver",
       "url": "https://vote.nba.com/"
     },
+    "gomme": [
+      "https://x.com/SpaceCityHN/status/2139229742570357008"
+    ],
     "video": ""
   },
   {

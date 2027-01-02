@@ -13,6 +13,11 @@ const ay=["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos",
 const tr=d=>{const[y,m,g]=d.split("-");return `${+g} ${ay[m-1]} ${y}`};
 const yt=u=>(String(u||"").match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/)||[])[1];
 const gorsel=h=>h.gorsel?h.gorsel:(yt(h.video)?`https://i.ytimg.com/vi/${yt(h.video)}/maxresdefault.jpg`:`${SITE}/img/k_${h.id}.jpg`);
+function gomme(l){return (l||[]).map(u=>{const y=(String(u).match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/)||[])[1],x=(String(u).match(/(?:x|twitter)\.com\/\w+\/status\/(\d+)/)||[])[1],g=(String(u).match(/instagram\.com\/(?:p|reel)\/([\w-]+)/)||[])[1];
+  if(y)return `<iframe class="video" src="https://www.youtube.com/embed/${y}" allowfullscreen loading="lazy" title="Video"></iframe>`;
+  if(!x&&!g)return "";
+  return `<div class="gomX"><iframe ${x?`data-x="${x}" `:""}src="${x?`https://platform.twitter.com/embed/Tweet.html?id=${x}&lang=tr&dnt=true`:`https://www.instagram.com/p/${g}/embed/`}" allowfullscreen loading="lazy" title="${x?"X paylaşımı":"Instagram paylaşımı"}"></iframe><a href="${u}" target="_blank" rel="noopener">Videoyu ${x?"X":"Instagram"}'${x?"te":"da"} aç ›</a></div>`}).join("")}
+const boy=`addEventListener("message",m=>{if(m.origin!=="https://platform.twitter.com")return;const t=m.data&&m.data["twttr.embed"];if(!t||t.method!=="twttr.private.resize")return;const b=t.params&&t.params[0]&&t.params[0].height;if(b>0)document.querySelectorAll(".gomX iframe[data-x]").forEach(f=>{if(f.contentWindow===m.source)f.style.height=b+"px"})});`;
 fs.mkdirSync(path.join(kok,"haber"),{recursive:true});
 for(const h of H){
   const url=`${SITE}/haber/${h.id}.html`, g=gorsel(h);
@@ -40,12 +45,12 @@ for(const h of H){
 <h1>${e(h.baslik)}</h1><div class="ozet">${e(h.ozet)}</div><div class="meta">${tr(h.tarih)} · ${e(h.yazar||"Real Bros")}</div>
 ${v?`<iframe class="video" src="https://www.youtube.com/embed/${v}" allowfullscreen loading="lazy" title="${e(h.baslik)}"></iframe>`:`<img class="kapakImg" src="${e(g)}" alt="${e(h.baslik)}">`}
 ${h.fotoKredi?`<div class="meta" style="margin-top:-12px">${e(h.fotoKredi)}</div>`:""}
-<div class="govde">${(h.metin||[]).map(p=>`<p>${e(p)}</p>`).join("")}</div>
+<div class="govde">${(h.metin||[]).map((p,i)=>`<p>${e(p)}</p>${i===0?gomme(h.gomme):""}`).join("")}</div>
 ${h.buton?`<p><a class="btn k" href="${e(h.buton.url)}" target="_blank" rel="noopener">${e(h.buton.ad)}</a></p>`:""}
 ${ks?`<div class="kutu">Kaynak: ${ks}</div>`:""}
 <div class="butonlar"><a class="btn k" href="https://www.youtube.com/@REALBROS07?sub_confirmation=1">Abone ol</a><a class="btn" href="/">Tüm haberler</a></div></article>
 <footer><div class="wrap"><div><div class="slogan"><span lang="es">Real Madrid</span>'i sadece izlemiyoruz.</div>Analiz yapıyoruz, yorum yapıyoruz, sizlere sunuyoruz.</div><div>Derleyen: <b>REAL BRO'S</b><br>© 2026 Tüm hakları Real Bros'a aittir.<br><a href="/gizlilik.html" style="text-decoration:underline">Gizlilik</a></div></div></footer>
-<script src="/uygulama.js?v=2415"></script>
+${h.gomme?`<script>${boy}</script>`:""}<script src="/uygulama.js?v=2415"></script>
 </body></html>`;
   fs.writeFileSync(path.join(kok,"haber",h.id+".html"),html);
 }
