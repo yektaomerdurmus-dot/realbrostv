@@ -180,8 +180,10 @@ window.HABERLER = [
       "Dostlar, J.J. Gabriel'i Real Bros olarak izledik. Yalan yok, maşallah çok iyi! Seyrederken aklımıza hemen biri geldi: Ariel Ortega.",
       "Arkadan baktığınızda boyu, fiziği, ayak oynatışı aynı onu andırıyor. Aralardan geçişi, topu döndürüşü, sonra tekrar dışarı çıkarışı da öyle. Stil olarak Ortega'yı hatırlayan herkes ne dediğimizi anlar.",
       "Ortega 2002'de Fenerbahçe'ye büyük umutlarla gelmişti, bonservisi 7,5 milyon dolardı. Ligde 14 maçta 5 gol attı. Sonra 2003 başında milli takımdan dönmedi, iş FIFA'ya gitti. 11 milyon dolar tazminat ve yıl sonuna kadar men cezası aldı. Futbola 2004'te Newell's ile döndü ama o büyük kariyer yara aldı.",
+      "Basında ona \"yeni Neymar\" diyenler var. Bunda biraz menajer lafı da olabilir. Biz kendi gözümüzle baktık: Neymar'dan çok Ortega. Yetenek bazen kesilmiş görüntülerde değil, maça girdiği zaman belli olur.",
+      "Hazır adı geçmişken, Neymar da ayrı bir ders. Çalımı kestirilemeyen, kendine has bir kalite. Barcelona'dan PSG'ye 222 milyon euroya, oradan 90 milyona Al Hilal'e gitti. Suudi Arabistan'da çapraz bağı koptu, bir buçuk yılda sadece 7 maç oynadı, yolları 2025 başında ayrıldı, Santos'a döndü. Sakatlıkların payı büyük, kabul. Ama bize göre saha dışındaki hayatı da futbolunun önüne geçti. Çok daha üstlerde kalabilirdi.",
       "Gabriel'in önünde ise tertemiz bir yol var. Kulüp onu altyapıya aldı. İspanyol futbol basınına göre A takım antrenmanlarına da düzenli çıkması planlanıyor.",
-      "Real Bros notu: Yetenek kapıyı açar, içeride tutan akıldır, sabırdır. Gabriel acele etmesin, iyi insanlarla çalışsın. Ortega'nın ayağı onda olsun, kaderi olmasın! Ortega'yı izleyen dostlar, siz de benzettiniz mi?"
+      "Real Bros notu: Yetenek kapıyı açar, içeride tutan akıldır, sabırdır. Gabriel acele etmesin, iyi insanlarla çalışsın. Ortega'nın ayağı onda olsun, kaderi olmasın! Neymar'dan da dersini alsın. Ortega'yı izleyen dostlar, siz de benzettiniz mi?"
     ],
     "kaynak": {
       "ad": "Get Spanish Football News",
