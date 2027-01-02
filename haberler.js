@@ -313,6 +313,31 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "canli-altyazi-yayini-kendi-dilinde-takip-et-android",
+    "gorsel": "",
+    "kategori": "REAL BROS TV",
+    "tarih": "2027-01-02",
+    "baslik": "Yayınımızı kendi dilinizde takip edin: Canlı Altyazı nasıl açılır?",
+    "ozet": "Türkçe bilmeyen arkadaşınız da canlı yayınımızı okuyarak takip edebilir. Android telefondaki küçük bir ayar yetiyor.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, yayınımıza farklı ülkelerden katılanlar var. \"Türkçe bilmiyorum, nasıl takip edeceğim?\" diyenler için bir yol var: Android'deki Canlı Altyazı.",
+      "Nasıl açılır? Telefonun ses tuşuna basın, çıkan küçük altyazı simgesine dokunun. Simge yoksa Ayarlar, Erişilebilirlik, Canlı Altyazı yolunu deneyin. Telefonda ne konuşuluyorsa ekrana yazı olarak gelir.",
+      "Çeviri her telefonda yok. Google'a göre Türkçe konuşmayı Pixel 6 ve sonrası ile Android 16 yüklü bazı telefonlar yazıya döküyor. Başka dile çeviri için Pixel 6 ve sonrası gerekiyor, Canlı Çeviri de açık olmalı.",
+      "YouTube'un kendi otomatik canlı altyazısı şimdilik sadece İngilizce yayınlarda çalışıyor. O yüzden bu iş telefonun kendi özelliğiyle oluyor.",
+      "Real Bros notu: Hangi ülkeden olursanız olun yeriniz hazır. Aynı takımı, aynı futbolu seviyoruz. Sizin telefonunuzda var mı, hangi dilde izliyorsunuz? Yorumlara yazın!"
+    ],
+    "kaynak": {
+      "ad": "Google (Canlı Altyazı)",
+      "url": "https://support.google.com/accessibility/android/answer/9350862"
+    },
+    "kaynak2": {
+      "ad": "YouTube Yardım",
+      "url": "https://support.google.com/youtube/answer/6373554"
+    },
+    "video": ""
+  },
+  {
     "id": "richarlison-trabzonspor-ilk-antrenman-gol-transfer",
     "gorsel": "",
     "kategori": "DÜNYA FUTBOLU",
