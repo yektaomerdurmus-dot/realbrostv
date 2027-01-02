@@ -58,6 +58,34 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "alperen-sengun-once-aynaya-bakmaliyiz-dallas-houston-114-104",
+    "gorsel": "",
+    "kategori": "NBA",
+    "tarih": "2027-01-02",
+    "baslik": "Alperen Şengün'den takıma özeleştiri: \"Önce aynaya bakmalıyız\"",
+    "ozet": "Houston evinde Dallas'a 114-104 kaybetti, üst üste dördüncü yenilgi. Alperen 21 sayıyla takımının en skoreri oldu, maçtan sonra da lafını esirgemedi.",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, Houston gece yine yıkıldı. Kendi sahasında Dallas'a 114-104 kaybetti. Bu üst üste dördüncü yenilgi. Üstelik Dallas'ta Cooper Flagg ve Kyrie Irving yoktu.",
+      "Alperen Şengün 21 sayı, 7 ribaund, 3 asistle Houston'ın en skoreri oldu. Ama onun da 4 top kaybı var, bunu da söyleyelim. Maç ilk yarıda koptu: devre 64-47 bitti. Houston 18 top kaybetti, Dallas bunlardan 31 sayı buldu.",
+      "Maçtan sonra Alperen açık konuştu. Takımın kimyası hâlâ iyi, saha dışında sorun yok diyor. Sıkıntı maçta işler ters gidince başlıyormuş: oyuncular birbirine söyleniyor. Çözümü de belli: \"Önce aynaya bakmamız gerekiyor.\" Yani herkes suçu önce kendinde arayacak.",
+      "Real Bros notu: Helal olsun Alperen, lider böyle konuşur! Kimseyi hedef göstermedi, \"biz\" dedi. Ama bu iş sadece oyuncuyla çözülmez, Udoka da o aynaya baksın. Sırada Cleveland var: 4 Ocak Pazartesi, Türkiye saatiyle 03:00, İsviçre saatiyle 01:00. Sizce Houston'da aynaya ilk kim bakmalı?"
+    ],
+    "kaynak": {
+      "ad": "Eurohoops",
+      "url": "https://www.eurohoops.net/tr/nba-news-tr/2058284/alperen-sengun-sahada-soylenmeyi-birakip-aynaya-bakmaliyiz/"
+    },
+    "kaynak2": {
+      "ad": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/rockets-lose-fourth-row-another-050230160.html"
+    },
+    "buton": {
+      "ad": "Alperen'e oy ver",
+      "url": "https://vote.nba.com/"
+    },
+    "video": ""
+  },
+  {
     "id": "arda-guler-yeni-yil-mesaji-2027-tum-kupalar-real-madrid",
     "gorsel": "",
     "kategori": "ARDA GÜLER",
