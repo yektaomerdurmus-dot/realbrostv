@@ -33,6 +33,28 @@ window.HABERLER = [
     "video": ""
   },
   {
+    "id": "kose-dikkat-real-madrid-turkce-bilen-sosyal-medya-arda-guler-taraftar",
+    "gorsel": "",
+    "kategori": "KÖŞE YAZISI",
+    "iddia": true,
+    "tarih": "2027-01-02",
+    "baslik": "Dikkat! Real Madrid sosyal medyaya Türkçe bilen kişiler mi alıyor?",
+    "ozet": "Dün gece canlı yayında konuştuk: kulübün sosyal medyada çalışacak, Türkçe bilen kişiler alacağı söyleniyor. Arda Güler'i savunan taraftarın sorusu belli: neden şimdi?",
+    "yazar": "Real Bros",
+    "metin": [
+      "Dostlar, dün gece canlı yayınımızda bir konuyu konuştuk. Real Madrid'in sosyal medyada çalışacak, Türkçe bilen kişiler alacağı söyleniyor. Resmî bir ilanı biz görmedik, o yüzden iddia diye yazıyoruz.",
+      "İlk bakışta güzel haber: milyonlarca Türk taraftara kendi dilinde seslenmek. Ama biz bir de diğer tarafından bakıyoruz. Çeviri için artık yapay zekâ var, İspanyolcayı saniyede Türkçe yapıyor. O zaman bu kişiler ne yapacak? Türklerin yazdıklarını mı takip edecek?",
+      "Yayınımıza katılan abonelerimiz ve izleyicilerimiz aynı şeyi anlatıyor: \"Arda'yı savunan yorum yazdık, bizi engellediler.\" Bunu biz doğrulayamayız, ama bu kadar kişi söylüyorsa sormak hakkımız.",
+      "Peki insanlar ne yazıyor? \"Arda neden yedek? Böyle bir yetenek neden kenarda? Neden az kazandığı konuşuluyor da kimse açık bir şey söylemiyor? Arda'ya iyi davranın, Real Madrid Arda'yı hak etmiyor.\" Hakaret yoksa bunların hepsi taraftarın en doğal hakkı.",
+      "Real Bros notu: Eğer amaç Türk taraftarı dinlemekse helal olsun, kapımız açık. Ama amaç sesimizi kısmaksa yanlış yoldasınız. Engellemek çözüm değil, çözüm Arda'yı oynatmak! Siz de Real Madrid'in sayfasına yazdınız mı, başınıza böyle bir şey geldi mi? Yorumlarda anlatın dostlar."
+    ],
+    "kaynak": {
+      "ad": "Real Bros canlı yayını",
+      "url": "https://www.youtube.com/@REALBROS07/streams"
+    },
+    "video": ""
+  },
+  {
     "id": "kose-real-madrid-lunin-trent-orta-saha-mourinho-vitinha",
     "gorsel": "",
     "kategori": "KÖŞE YAZISI",
